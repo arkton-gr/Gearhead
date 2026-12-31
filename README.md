@@ -6,6 +6,7 @@
 
 - `index.html`: το παιχνίδι
 - `questions.js`: οι ερωτήσεις
+- `sound.js`: ο ήχος του κινητήρα, παράγεται στον browser
 - `img/`: φωτορεαλιστικές εικόνες αυτοκινήτου και κινητήρων
 - `logo.png`: το λογότυπο
 - `tools/render_logo.py`, `tools/make_logo.py`: το λογότυπο

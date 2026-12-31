@@ -177,7 +177,7 @@
 "category": "eng",
 "question": "Ποια εταιρεία βοήθησε τη Mercedes στην κυλινδροκεφαλή της 190 E 2.3-16;",
 "answer": "Cosworth",
-"checked": false
+"checked": true
 },
 {
 "category": "pic",
@@ -375,7 +375,7 @@
 "category": "tech",
 "question": "Τι σημαίνει DOHC;",
 "answer": "Δύο εκκεντροφόροι επικεφαλής",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -399,7 +399,7 @@
 "category": "tech",
 "question": "Ποιον κύκλο λειτουργίας χρησιμοποιεί ο βενζινοκινητήρας του Toyota Prius;",
 "answer": "Atkinson",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -435,13 +435,13 @@
 "category": "race",
 "question": "Τι σημαίνει η κίτρινη σημαία;",
 "answer": "Κίνδυνος, απαγορεύεται το προσπέρασμα",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
 "question": "Ποιος αγώνας του WRC γίνεται στην Ελλάδα;",
 "answer": "Ράλι Ακρόπολις",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -639,7 +639,7 @@
 "category": "hist",
 "question": "Τι έφτιαχνε πρώτα η BMW;",
 "answer": "Κινητήρες αεροπλάνων",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
@@ -657,7 +657,7 @@
 "category": "hist",
 "question": "Τι έφτιαχνε η οικογενειακή επιχείρηση Toyoda πριν από τα αυτοκίνητα;",
 "answer": "Αργαλειούς",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
@@ -699,13 +699,13 @@
 "category": "model",
 "question": "Τι σημαίνει GTI στο Golf;",
 "answer": "Grand Touring Injection",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
 "question": "Από ποια χώρα είναι η Koenigsegg;",
 "answer": "Σουηδία",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -765,7 +765,7 @@
 "category": "model",
 "question": "Ποια BMW είναι η E39;",
 "answer": "Σειρά 5",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -783,13 +783,13 @@
 "category": "model",
 "question": "Από ποια χώρα είναι η Rimac;",
 "answer": "Κροατία",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
 "question": "Από ποια ομάδα F1 πήρε όνομα ειδική έκδοση του πρώτου Renault Clio;",
 "answer": "Williams",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -843,7 +843,7 @@
 "category": "num",
 "question": "Πού κάθεται ο οδηγός στο McLaren F1;",
 "answer": "Στη μέση",
-"checked": false
+"checked": true
 },
 {
 "category": "num",
@@ -2847,7 +2847,7 @@
 "category": "tech",
 "question": "Τι κάνει το διαφορικό;",
 "answer": "Αφήνει τους τροχούς να γυρίζουν με άλλη ταχύτητα",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2859,7 +2859,7 @@
 "category": "tech",
 "question": "Τι φορτίζει την μπαταρία όσο δουλεύει ο κινητήρας;",
 "answer": "Το δυναμό",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2895,7 +2895,7 @@
 "category": "tech",
 "question": "Τι κάνει ένα διαφορικό περιορισμένης ολίσθησης;",
 "answer": "Στέλνει ροπή και στον τροχό με πρόσφυση",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2925,7 +2925,7 @@
 "category": "tech",
 "question": "Τι είναι η αναγεννητική πέδηση;",
 "answer": "Το φρενάρισμα φορτίζει την μπαταρία",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2949,19 +2949,19 @@
 "category": "tech",
 "question": "Τι είναι το redline;",
 "answer": "Το όριο στροφών του κινητήρα",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το knock (πυράκια);",
 "answer": "Ανεξέλεγκτη ανάφλεξη μέρους του μείγματος",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι σημαίνει κινητήρας «square»;",
 "answer": "Διάμετρος και διαδρομή είναι ίσες",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2985,7 +2985,7 @@
 "category": "tech",
 "question": "Τι δουλειά κάνει το σύστημα anti-lag;",
 "answer": "Κρατά το turbo σε στροφές χωρίς γκάζι",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2997,6 +2997,366 @@
 "category": "tech",
 "question": "Πόσοι κύλινδροι ανάβουν σε κάθε στροφή του στροφάλου σε έναν τετράχρονο V8;",
 "answer": "4",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Silverstone;",
+"answer": "Βρετανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Monza;",
+"answer": "Ιταλία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους στη Formula 1 έχει ο Lewis Hamilton;",
+"answer": "7",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους στη Formula 1 πήρε ο Ayrton Senna;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Kimi Räikkönen;",
+"answer": "Φινλανδία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Fernando Alonso;",
+"answer": "Ισπανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια ομάδα έχει τους περισσότερους τίτλους κατασκευαστών στη Formula 1;",
+"answer": "Ferrari",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Mustang;",
+"answer": "Ford",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Celica;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Twingo;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Delta με την έκδοση Integrale;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Σε λάστιχο 205/55 R16, τι δείχνει το 205;",
+"answer": "Πλάτος σε χιλιοστά",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ένας τετρακύλινδρος έχει 4 βαλβίδες ανά κύλινδρο. Πόσες έχει συνολικά;",
+"answer": "16",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσους κυλίνδρους έχει κάθε σειρά ενός V8;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα km/h είναι περίπου τα 100 μίλια την ώρα;",
+"answer": "161 km/h",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Aventador;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει η Porsche Taycan;",
+"answer": "Ηλεκτρικό",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει κίνηση στους πίσω τροχούς;",
+"answer": "Mazda MX-5",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Smart Fortwo",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Aventador;",
+"answer": "2011",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2010;",
+"answer": "Sebastian Vettel",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους στη Formula 1 έχει ο Max Verstappen, ως και το 2026;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος είναι ο νεότερος πρωταθλητής στην ιστορία της Formula 1, ως και το 2026;",
+"answer": "Kimi Antonelli",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Sepang;",
+"answer": "Μαλαισία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Sebastian Vettel;",
+"answer": "53",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε την πρώτη του νίκη ο Sebastian Vettel;",
+"answer": "Toro Rosso",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε και τους δύο τίτλους του ο Fernando Alonso;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους ρότορες έχει ο κινητήρας του Mazda RX-8;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Revuelto;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το BMW XM του 2022;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 488 GTB;",
+"answer": "670",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Ferrari Enzo",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ΔΕΝ είναι τετρακίνητο;",
+"answer": "Lexus LFA",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Σε λάστιχο 205/55 R16, τι σημαίνει το R;",
+"answer": "Ακτινική κατασκευή",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε την DeLorean DMC-12;",
+"answer": "Giorgetto Giugiaro",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος ήταν ο αρχιμηχανικός πίσω από το McLaren F1;",
+"answer": "Gordon Murray",
+"checked": true
+},
+{
+"category": "num",
+"question": "Με ποιο υλικό ήταν ντυμένος ο χώρος του κινητήρα στο McLaren F1;",
+"answer": "Φύλλο χρυσού",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά παρουσιάστηκε η Citroën DS;",
+"answer": "1955",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά βγήκε το Peugeot 205;",
+"answer": "1983",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές τις μάρκες είναι η παλαιότερη;",
+"answer": "Škoda",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα κέρδισε ο Pierre Gasly στη Monza το 2020;",
+"answer": "AlphaTauri",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποιο Grand Prix πήρε τη μοναδική του νίκη ο Robert Kubica;",
+"answer": "Του Καναδά",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος κέρδισε το Grand Prix του Μονακό το 1996;",
+"answer": "Olivier Panis",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έδωσε στη Renault την πρώτη της νίκη στη Formula 1, το 1979;",
+"answer": "Jean-Pierre Jabouille",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια ομάδα πήρε το πρώτο πρωτάθλημα κατασκευαστών της Formula 1, το 1958;",
+"answer": "Vanwall",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τίτλο Formula 1 με αυτοκίνητο που είχε το δικό του όνομα;",
+"answer": "Jack Brabham",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια είναι η μεγαλύτερη σε μήκος πίστα που έτρεξε ποτέ το πρωτάθλημα της Formula 1;",
+"answer": "Pescara",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Juan Manuel Fangio;",
+"answer": "24",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Anderstorp;",
+"answer": "Σουηδία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ο τελευταίος Ιταλός πρωταθλητής της Formula 1 πριν από τον Kimi Antonelli;",
+"answer": "Alberto Ascari",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS είχε η BMW 2002 turbo του 1973;",
+"answer": "170",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους είχε η Citroën DS του 1955;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσα λίτρα είναι ο V8 της Chevrolet Corvette Z06 του 2008;",
+"answer": "7,0",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Lotus Exige του 2000",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Μέχρι ποια ταχύτητα αντέχει λάστιχο με δείκτη H;",
+"answer": "210 km/h",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει κινητήρας «oversquare»;",
+"answer": "Διάμετρος μεγαλύτερη από τη διαδρομή",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε το αμάξωμα του McLaren F1;",
+"answer": "Peter Stevens",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά σχεδίασε ο Giorgetto Giugiaro;",
+"answer": "BMW M1",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα McLaren F1 φτιάχτηκαν συνολικά, μαζί με τα αγωνιστικά;",
+"answer": "106",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η SEAT;",
+"answer": "1950",
 "checked": true
 }
 ]

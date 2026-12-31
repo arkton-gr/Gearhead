@@ -1,0 +1,10 @@
+// Λειτουργία χωρίς ίντερνετ. Σελίδα και ερωτήσεις: πρώτα από το δίκτυο, ώστε να έρχονται οι αλλαγές. Εικόνες, γραμματοσειρές: από την αποθήκη.
+const V="gearhead-2",FILES=["./", "questions.js", "sound.js", "manifest.webmanifest", "fonts/greek.woff2", "fonts/latin.woff2", "fonts/latin-ext.woff2", "img/logo.webp", "img/rear.webp", "img/favicon.png", "img/icon-192.png", "img/icon-512.png", "img/I3.webp", "img/I4.webp", "img/I5.webp", "img/I6.webp", "img/V6.webp", "img/V8.webp", "img/V10.webp", "img/V12.webp", "img/B4.webp", "img/B6.webp", "img/W16.webp", "img/R.webp"];
+self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:"reload"})))).then(()=>self.skipWaiting())));
+self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("gearhead-")&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!="GET"||u.origin!=location.origin||!u.href.startsWith(self.registration.scope))return;
+  const key=r.mode=="navigate"?new URL("./",self.registration.scope).href:r,hit=()=>caches.match(key,{ignoreSearch:true});
+  if(/\/(img|fonts)\//.test(u.pathname)){e.respondWith(hit().then(x=>x||fetch(r)));return}
+  e.respondWith(new Promise((ok,no)=>{let done=0;const give=x=>{if(x&&!done){done=1;ok(x)}return done};
+    const t=setTimeout(()=>hit().then(give),2500);
+    fetch(r,{cache:"no-cache"}).then(x=>{clearTimeout(t);if(x.ok){const c=x.clone();e.waitUntil(caches.open(V).then(k=>k.put(key,c)));give(x)}else hit().then(y=>give(y||x))},er=>{clearTimeout(t);hit().then(y=>give(y)||no(er))})}))});

@@ -1,14 +1,20 @@
-<!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gearhead</title>
 <meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone. The look is a dark studio in black, white and red with photorealistic 3D renders of a red sports car and of engine layouts; the logo is a red car on black with a white question mark as its badge.">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="theme-color" content="#09090a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gearhead"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
+@font-face{font-family:Geologica;font-weight:100 900;font-display:swap;src:url(fonts/greek.woff2) format("woff2");unicode-range:U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7}
+@font-face{font-family:Geologica;font-weight:100 900;font-display:swap;src:url(fonts/latin-ext.woff2) format("woff2");unicode-range:U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CE, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+306-309, U+30B-30C, U+30F, U+311, U+31B, U+323, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD}
+@font-face{font-family:Geologica;font-weight:100 900;font-display:swap;src:url(fonts/latin.woff2) format("woff2");unicode-range:U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215}
 :root{--bg:#09090a;--ink:#f4f4f5;--mut:#a3a3a9;--line:#29292d;--up:#141416;--red:#d9121a;--hot:#ff3a3a;--ok:#2fbf71}
 *{box-sizing:border-box;min-width:0}
 html{height:100%;background:var(--bg)}
 body{margin:0;min-height:100%;color-scheme:dark;background:var(--bg);color:var(--ink);font:400 16px/1.5 Geologica,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-main{max-width:640px;margin:auto;padding:14px 18px 40px}
+main{max-width:640px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.inst{margin-top:28px}.inst+.note{margin-top:10px}
 h1,h2{font-weight:600;line-height:1.14;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1{font-size:clamp(30px,8.6vw,44px)}h2{font-size:24px}p{margin:0}
 button{font:500 16px/1.3 Geologica,system-ui,sans-serif;color:inherit;border:0;border-radius:4px;min-height:48px;padding:10px 14px;cursor:pointer;background:none;touch-action:manipulation;transition:background .15s,border-color .15s}
@@ -85,6 +91,11 @@ try{Object.assign(P,JSON.parse(localStorage.getItem("redline1")||"{}"))}catch{}
 const save=()=>{try{localStorage.setItem("redline1",JSON.stringify(P))}catch{}};
 SND.set(P.snd);
 const snd=()=>`<button class="snd" data-a="snd" aria-pressed="${P.snd}" aria-label="Ήχος"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500V14.500H7.500L12 18.500V5.500L7.500 9.500Z"/><path class="w" d="M15.500 9Q17.500 12 15.500 15M18.300 6.500Q21.800 12 18.300 17.500"/><path class="x" d="M16 9.500L21 14.500M21 9.500L16 14.500"/></svg></button>`;
+// εγκατάσταση ως εφαρμογή (μόνο στο δικό μας site)
+const SITE=/\.github\.io$|^localhost$/.test(location.hostname),APP=matchMedia("(display-mode:standalone)").matches||navigator.standalone===true,IOS=/iPhone|iPad/.test(navigator.userAgent)||navigator.platform=="MacIntel"&&navigator.maxTouchPoints>1;
+let ask=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;if(!G)home()});addEventListener("appinstalled",()=>{ask=null;if(!G)home()});
+if(SITE&&"serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+const inst=()=>APP||!SITE?"":ask?`<button class="line inst" data-a="inst">Εγκατάσταση στο κινητό</button>`:IOS?`<p class="note inst">Για να το έχεις σαν εφαρμογή: Κοινοποίηση και μετά «Προσθήκη στην οθόνη Αφετηρίας».</p>`:"";
 let G=null,raf=0,t0=0;
 const nf=n=>n.toLocaleString("el-GR"),shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 // στροφόμετρο: η βελόνα δείχνει τον χρόνο, κόκκινη ζώνη τα τελευταία 4 δευτερόλεπτα
@@ -123,7 +134,7 @@ app.innerHTML=`<section class="hero">${snd()}<h1>Gearhead</h1>${photo("logo","Κ
 <p class="lab">Παιχνίδι</p><div class="seg">${Object.entries(MODES).map(([k,v])=>`<button data-mode="${k}" aria-pressed="${P.mode==k}" class="${P.mode==k?"on":""}">${v[0]}</button>`).join("")}</div><p class="note">${MODES[P.mode][1]}</p>
 ${P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:""}
 <p class="lab">Δυσκολία</p><div class="seg">${Object.entries(LEV).map(([k,v])=>`<button data-lev="${k}" aria-pressed="${P.lev==k}" class="${P.lev==k?"on":""}">${v}</button>`).join("")}</div>
-<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}${cnt(k)}</button>`).join("")}</div><p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p>`}
+<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}${cnt(k)}</button>`).join("")}</div>${inst()}<p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p>`}
 function draw(){cancelAnimationFrame(raf);if(!G)return home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";
 if(G.scr=="pass"){app.innerHTML=`<div class="top"><button data-a="quit">Έξοδος</button><span>Γύρος ${(G.i>>1)+1} από ${G.ids.length>>1}</span></div><section class="fin"><p>Παίζει</p><h1>${esc(G.names[w])}</h1><div class="duo">${[0,1].map(i=>`<div class="${i==w?"win":""}">${esc(G.names[i])}<b>${nf(G.pts[i])}</b>πόντοι</div>`).join("")}</div><button class="go" data-a="ready">Έτοιμος</button></section>`;return}
 if(G.scr=="end"){if(G.rec||duo)setTimeout(()=>SND.blip(2),150);const tot=G.i+1;let h;
@@ -137,6 +148,7 @@ ${done?`<div class="why" role="status"><b>${G.got?"+"+nf(G.got)+" πόντοι":
 if(!done){t0=performance.now()-(G.el||0)*1000;raf=requestAnimationFrame(tick)}}
 app.addEventListener("input",e=>{if(e.target.id in{n1:1,n2:1}){P[e.target.id]=e.target.value;save()}});
 app.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const D=b.dataset;
+if(D.a=="inst"){const a=ask;ask=null;if(a){a.prompt();await a.userChoice}home();return}
 if(D.a=="snd"){P.snd=!P.snd;save();SND.set(P.snd);if(P.snd)SND.unlock();b.setAttribute("aria-pressed",P.snd);return}
 if(D.a!="quit"&&D.a!="copy"&&!D.mode&&!D.lev&&!D.cat)SND.unlock();
 if(D.o)return answer(G.opts[D.o]);

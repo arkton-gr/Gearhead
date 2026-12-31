@@ -159,7 +159,7 @@
 "category": "eng",
 "question": "Πόσους ρότορες είχε το Mazda 787B;",
 "answer": "4",
-"checked": false
+"checked": true
 },
 {
 "category": "eng",
@@ -279,97 +279,97 @@
 "category": "tech",
 "question": "Τι κινεί την τουρμπίνα ενός turbo;",
 "answer": "Τα καυσαέρια",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει το ABS;",
 "answer": "Δεν αφήνει τους τροχούς να μπλοκάρουν",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Πώς ανάβει το μείγμα σε έναν diesel;",
 "answer": "Με τη συμπίεση",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Σε λάστιχο 205/55 R16, τι δείχνει το 16;",
 "answer": "Διάμετρο ζάντας σε ίντσες",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει το intercooler;",
 "answer": "Ψύχει τον συμπιεσμένο αέρα",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι η υποστροφή;",
 "answer": "Χάνουν πρόσφυση οι μπροστινοί τροχοί",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Σε λάστιχο 205/55 R16, τι δείχνει το 55;",
 "answer": "Ύψος πλευράς ως ποσοστό του πλάτους",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι μετράνε τα οκτάνια της βενζίνης;",
 "answer": "Αντοχή στην αυτανάφλεξη",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Πόσες στροφές κάνει ο στρόφαλος σε έναν πλήρη τετράχρονο κύκλο;",
 "answer": "2",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι μεταβάλλει το VTEC της Honda;",
 "answer": "Χρονισμό και βύθισμα βαλβίδων",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Από πού παίρνει κίνηση ένας μηχανικός υπερσυμπιεστής;",
 "answer": "Από τον στρόφαλο",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει η wastegate;",
 "answer": "Περιορίζει την πίεση του turbo",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το camber;",
 "answer": "Κλίση του τροχού, όπως φαίνεται από μπροστά",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Πόσα PS είναι περίπου τα 100 kW;",
 "answer": "136",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι μειώνει κυρίως το AdBlue;",
 "answer": "Οξείδια του αζώτου (NOx)",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι ιδιαίτερο έχει ένα κιβώτιο τύπου DSG;",
 "answer": "Δύο συμπλέκτες",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -381,19 +381,19 @@
 "category": "tech",
 "question": "Ποια είναι η στοιχειομετρική αναλογία αέρα-βενζίνης;",
 "answer": "14,7 : 1",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Με τι ταχύτητα γυρίζει ο εκκεντροφόρος σε τετράχρονο;",
 "answer": "Μισή του στροφάλου",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Μέχρι ποια ταχύτητα αντέχει λάστιχο με δείκτη V;",
 "answer": "240 km/h",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -405,13 +405,13 @@
 "category": "tech",
 "question": "Τι ελέγχει το MultiAir της Fiat;",
 "answer": "Τις βαλβίδες εισαγωγής, ηλεκτροϋδραυλικά",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το caster;",
 "answer": "Κλίση του άξονα διεύθυνσης, από το πλάι",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -489,7 +489,7 @@
 "category": "race",
 "question": "Σε ποια πίστα είχε το σοβαρό ατύχημα ο Niki Lauda το 1976;",
 "answer": "Nürburgring",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -507,7 +507,7 @@
 "category": "race",
 "question": "Πόσα συνεχόμενα πρωταθλήματα κατασκευαστών WRC πήρε η Lancia από το 1987;",
 "answer": "6",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -519,7 +519,7 @@
 "category": "race",
 "question": "Πόσους τροχούς είχε η Tyrrell P34;",
 "answer": "6",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -535,9 +535,9 @@
 },
 {
 "category": "race",
-"question": "Ποιος είναι ο μόνος που πήρε Monaco GP, Indy 500 και Le Mans ως το 2025;",
+"question": "Ποιος είναι ο μόνος που πήρε Monaco GP, Indy 500 και Le Mans ως το 2026;",
 "answer": "Graham Hill",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -555,7 +555,7 @@
 "category": "race",
 "question": "Ποια Porsche κέρδισε το Paris-Dakar του 1986;",
 "answer": "959",
-"checked": false
+"checked": true
 },
 {
 "category": "race",
@@ -579,13 +579,13 @@
 "category": "hist",
 "question": "Ποιο μοντέλο ταυτίστηκε με την κινούμενη γραμμή παραγωγής;",
 "answer": "Ford Model T",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
 "question": "Τι συμβολίζουν οι τέσσερις κύκλοι της Audi;",
 "answer": "Τέσσερις εταιρείες που ενώθηκαν",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
@@ -621,13 +621,13 @@
 "category": "hist",
 "question": "Πάνω σε ποιο αυτοκίνητο βασίστηκε το πρώτο Lada (VAZ-2101);",
 "answer": "Fiat 124",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
 "question": "Από τι ήταν το αμάξωμα της DeLorean DMC-12;",
 "answer": "Ανοξείδωτο ατσάλι",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
@@ -645,7 +645,7 @@
 "category": "hist",
 "question": "Ποιο αυτοκίνητο έκανε γνωστή την υδροπνευματική ανάρτηση;",
 "answer": "Citroën DS",
-"checked": false
+"checked": true
 },
 {
 "category": "hist",
@@ -735,7 +735,7 @@
 "category": "model",
 "question": "Τι σημαίνει Testarossa;",
 "answer": "Κόκκινο κεφάλι",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -753,13 +753,13 @@
 "category": "model",
 "question": "Ποιος σχεδίασε το πρώτο VW Golf;",
 "answer": "Giorgetto Giugiaro",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
 "question": "Ποιος σχεδίασε τη Lamborghini Countach;",
 "answer": "Marcello Gandini",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -777,7 +777,7 @@
 "category": "model",
 "question": "Σε ποιο αυτοκίνητο ανήκει ο κωδικός AE86;",
 "answer": "Toyota Corolla Levin / Sprinter Trueno",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -825,13 +825,13 @@
 "category": "model",
 "question": "Ποιος κατασκεύαζε το Opel Speedster;",
 "answer": "Lotus",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
 "question": "Από ποιο γράμμα αρχίζουν κατά παράδοση τα ονόματα των Lotus;",
 "answer": "E",
-"checked": false
+"checked": true
 },
 {
 "category": "model",
@@ -849,7 +849,7 @@
 "category": "num",
 "question": "Σε ποια ταχύτητα περιορίζονται συνήθως τα ισχυρά γερμανικά σεντάν;",
 "answer": "250 km/h",
-"checked": false
+"checked": true
 },
 {
 "category": "num",
@@ -867,7 +867,7 @@
 "category": "num",
 "question": "Πόσα PS δήλωναν το πολύ οι ιαπωνικές εταιρείες ως το 2004;",
 "answer": "280",
-"checked": false
+"checked": true
 },
 {
 "category": "num",
@@ -903,7 +903,7 @@
 "category": "num",
 "question": "Πόσους ηλεκτροκινητήρες έχει το Tesla Model S Plaid;",
 "answer": "3",
-"checked": false
+"checked": true
 },
 {
 "category": "num",
@@ -921,7 +921,7 @@
 "category": "num",
 "question": "Πόσα PS έχει η Porsche 918 Spyder;",
 "answer": "887",
-"checked": false
+"checked": true
 },
 {
 "category": "num",
@@ -2853,7 +2853,7 @@
 "category": "tech",
 "question": "Ποια είναι η σωστή σειρά στους τέσσερις χρόνους;",
 "answer": "Εισαγωγή, συμπίεση, καύση, εξαγωγή",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2865,31 +2865,31 @@
 "category": "tech",
 "question": "Τι είναι η υπερστροφή;",
 "answer": "Χάνουν πρόσφυση οι πίσω τροχοί",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει ο καταλύτης;",
 "answer": "Μετατρέπει ρύπους σε λιγότερο βλαβερά αέρια",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Σε τι μετριέται η ροπή;",
 "answer": "Νιουτόμετρα (Nm)",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι σημαίνει FWD;",
 "answer": "Κίνηση στους μπροστινούς τροχούς",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει ο συμπλέκτης;",
 "answer": "Συνδέει και αποσυνδέει κινητήρα και κιβώτιο",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2901,25 +2901,25 @@
 "category": "tech",
 "question": "Τι είναι η σχέση συμπίεσης;",
 "answer": "Όγκος κυλίνδρου με το έμβολο κάτω προς πάνω",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι κάνει η αντιστρεπτική ράβδος;",
 "answer": "Μειώνει την κλίση του αμαξώματος στη στροφή",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι μετρά ο αισθητήρας λάμδα;",
 "answer": "Το οξυγόνο στα καυσαέρια",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι πρόβλημα λύνει ένα turbo μεταβλητής γεωμετρίας;",
 "answer": "Την υστέρηση στις χαμηλές στροφές",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2931,19 +2931,19 @@
 "category": "tech",
 "question": "Τι κάνει το φίλτρο DPF;",
 "answer": "Παγιδεύει την αιθάλη του diesel",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το launch control;",
 "answer": "Σύστημα για την ταχύτερη εκκίνηση",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι σημαίνει το CVT σε κιβώτιο;",
 "answer": "Συνεχώς μεταβαλλόμενες σχέσεις",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2967,19 +2967,19 @@
 "category": "tech",
 "question": "Σε ποιες στροφές είναι ίσες αριθμητικά η ισχύς σε hp και η ροπή σε lb-ft;",
 "answer": "5.252",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το heel-and-toe;",
 "answer": "Φρένο και γκάζι μαζί με το ίδιο πόδι",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Τι είναι το unsprung weight;",
 "answer": "Το βάρος που δεν στηρίζεται στην ανάρτηση",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
@@ -2991,12 +2991,12 @@
 "category": "tech",
 "question": "Τι χρειάζεται μια ξηρή λεκάνη λαδιού (dry sump);",
 "answer": "Ξεχωριστό δοχείο λαδιού",
-"checked": false
+"checked": true
 },
 {
 "category": "tech",
 "question": "Πόσοι κύλινδροι ανάβουν σε κάθε στροφή του στροφάλου σε έναν τετράχρονο V8;",
 "answer": "4",
-"checked": false
+"checked": true
 }
 ]

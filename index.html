@@ -1,67 +1,73 @@
 <!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gearhead</title>
-<meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone. Each category has its own car paint colour, a coupe on the home screen repaints to match, and the logo is a red car on black with a white question mark as its badge.">
+<meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone. The look is a dark studio in black, white and red with photorealistic 3D renders of a red sports car and of engine layouts; the logo is a red car on black with a white question mark as its badge.">
 <link rel="icon" href="icon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#16171a;--paper:#fff;--bg:#ececea;--ok:#0f7a45;--p:#ffc800;--on:#16171a}
+:root{--bg:#09090a;--ink:#f4f4f5;--mut:#a3a3a9;--line:#29292d;--up:#141416;--red:#d9121a;--hot:#ff3a3a;--ok:#2fbf71}
 *{box-sizing:border-box;min-width:0}
-html{height:100%}
-body{margin:0;min-height:100%;color-scheme:light;background:var(--bg);color:var(--ink);font:16px/1.45 Geologica,system-ui,sans-serif;overflow-x:clip;transition:background .25s}
-body.on-track{background:var(--p);color:var(--on)}
-main{max-width:620px;margin:auto;padding:14px 16px 36px}
-h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,10vw,52px)}h2{font-size:26px}p{margin:0}
-button{font:600 16px/1.25 Geologica,system-ui,sans-serif;color:inherit;border:0;border-radius:12px;min-height:48px;padding:10px 14px;cursor:pointer;background:none;touch-action:manipulation}
-button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px #fff}
-.go{background:var(--ink);color:#fff;width:100%;font-size:19px;min-height:60px}
-.line{background:#fff;color:var(--ink);width:100%}
+html{height:100%;background:var(--bg)}
+body{margin:0;min-height:100%;color-scheme:dark;background:var(--bg);color:var(--ink);font:400 16px/1.5 Geologica,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:640px;margin:auto;padding:14px 18px 40px}
+h1,h2{font-weight:600;line-height:1.14;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,8.6vw,44px)}h2{font-size:24px}p{margin:0}
+button{font:500 16px/1.3 Geologica,system-ui,sans-serif;color:inherit;border:0;border-radius:4px;min-height:48px;padding:10px 14px;cursor:pointer;background:none;touch-action:manipulation;transition:background .15s,border-color .15s}
+button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.go{background:var(--red);color:#fff;width:100%;font-size:18px;font-weight:600;min-height:58px}
+.go:hover{background:#ee1a22}
+.line{border:1px solid #3a3a3f;width:100%}.line:hover{background:var(--up)}
 [hidden]{display:none!important}
-svg{display:block;width:100%}
+svg,img{display:block;width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><main id="app"></main>
 <style>
 .brand{display:flex;align-items:center;gap:12px}
-.brand svg{width:clamp(60px,17vw,86px);flex:none}
-.brand h1{font-size:clamp(42px,12.8vw,76px);font-weight:900;letter-spacing:-.055em;line-height:1}
-.hero .car{margin:10px 0 -4px}.car .paint{fill:var(--p);transition:fill .3s}
-.hero p{margin:0 0 16px}
-.lab{font-weight:800;margin:24px 0 8px}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#fff;border-radius:14px;padding:4px}
-.seg button{padding:10px 4px;font-size:15px}
-.seg .on{background:var(--ink);color:#fff}
-.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.cats button{background:var(--c);color:var(--t);text-align:left;padding:12px;min-height:84px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
-.cats small{font-weight:400;font-size:14px}
-.cats .on{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
-.names{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
-.names input{font:600 16px Geologica,sans-serif;height:50px;border:0;border-radius:12px;padding:0 12px;width:100%;background:#fff;color:var(--ink)}
-.note{font-size:15px;margin-top:10px}.note a{color:inherit}.cats+.note{font-size:13px;margin-top:22px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;min-height:48px}
-.top button{padding:8px 0;min-width:48px;text-align:left}
-.dash{background:var(--ink);color:#fff;border-radius:18px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;column-gap:14px;align-items:end;margin-bottom:8px}
-.lights{grid-column:1/-1;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin-bottom:12px}
-.lights i{aspect-ratio:1;max-height:20px;border-radius:50%;background:#383a3f}
-.lights .l0{background:#fff}.lights .l1{background:#ffc800}.lights .l2{background:#ff3b30}
-.dash .gear{font-weight:900;font-size:58px;line-height:.82}
-.dash span{font-size:14px;line-height:1.3}
-.dash b{font-size:30px;font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
-.card{background:#fff;color:var(--ink);border-radius:18px;padding:18px 16px 16px}
-.card h2{font-size:clamp(23px,6.4vw,30px)}
-.meta{font-size:14px;margin-bottom:6px;color:#5c5e63}
-.pic{max-width:380px;margin:14px auto 0}
-.ans{display:grid;gap:8px;margin-top:18px}
-.ans button{background:#ececea;text-align:left;min-height:54px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.ans button:disabled{cursor:default;color:#5c5e63}
-.ans .ok{background:var(--ok)!important;color:#fff!important}
-.ans .no{background:var(--ink)!important;color:#fff!important}
-.why{margin:16px 0 14px}.why b{display:block;font-size:20px;font-weight:800;margin-bottom:2px}
-.fin{text-align:center;padding-top:8px}.fin .card h2{font-size:26px}
-.big{font-size:clamp(72px,23vw,120px);font-weight:900;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}.duo div{background:#fff;color:var(--ink);border-radius:18px;padding:16px 8px}.duo .win{background:var(--ink);color:#fff}
-.duo b{display:block;font-size:42px;font-weight:900;line-height:1.15}
-.acts{display:grid;gap:8px;margin:18px 0}
-.miss{text-align:left;margin-top:14px}.miss li{padding:12px 0;border-top:1px solid #dcdcd9}.miss ul{list-style:none;margin:10px 0 0;padding:0}.miss .pic{max-width:210px;margin:8px 0}.miss strong{display:block;color:var(--ok)}
+.brand svg{width:44px;flex:none}
+.brand h1{font-size:27px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.photo{display:block;width:calc(100% + 36px);max-width:none;margin:0 -18px;height:auto}
+.hero .photo{margin-top:10px;margin-bottom:-4px}
+.hero p{position:relative;margin:0 0 20px;color:#cfcfd4}
+.lab{font-weight:600;margin:30px 0 4px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.seg button{padding:12px 2px;color:var(--mut);border-radius:0;margin-bottom:-1px;border-bottom:2px solid transparent}
+.seg button:hover{color:#fff}
+.seg .on{color:#fff;font-weight:600;border-color:var(--red)}
+.cats{border-top:1px solid var(--line);margin-top:8px}
+.cats button{position:relative;width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;min-height:56px;padding:12px 2px;border-radius:0;border-bottom:1px solid var(--line);color:#cfcfd4}
+.cats button:hover{background:var(--up)}
+.cats small{font-size:14px;font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats i{position:absolute;left:0;bottom:-1px;height:1px;background:var(--hot)}
+.cats .on{color:#fff;font-weight:600;padding-left:16px;background:linear-gradient(90deg,#2a0b0d,transparent 75%)}
+.cats .on::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;background:var(--red)}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.names input{font:400 16px Geologica,sans-serif;height:50px;border:1px solid #3a3a3f;border-radius:4px;padding:0 14px;width:100%;background:var(--up);color:#fff}
+.names input::placeholder{color:var(--mut)}
+.note{font-size:15px;margin-top:12px;color:var(--mut)}.note a{color:inherit}.cats+.note{font-size:13px;margin-top:26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mut);min-height:48px}
+.top button{padding:8px 0;min-width:48px;text-align:left}.top button:hover{color:#fff}
+.dash{display:grid;grid-template-columns:auto 1fr auto;column-gap:14px;align-items:end;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.lights{grid-column:1/-1;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin-bottom:18px}
+.lights i{height:10px;background:#212125;border-radius:1px}
+.lights .l0{background:#f4f4f5}.lights .l1{background:#ff8a7a}.lights .l2{background:#ff2a2a;box-shadow:0 0 12px #ff2a2a99}
+.dash .gear{font-weight:300;font-size:62px;line-height:.8;letter-spacing:-.04em}
+.dash span{font-size:14px;line-height:1.35;color:var(--mut)}
+.dash b{font-size:30px;font-weight:500;line-height:.9;font-variant-numeric:tabular-nums}
+.card h2{font-size:clamp(22px,6vw,29px);font-weight:500}
+.meta{font-size:14px;margin-bottom:8px;color:var(--mut)}
+.pic{width:100%;aspect-ratio:3/2;object-fit:contain;margin:6px 0 0;background:radial-gradient(closest-side,#1d1d21,transparent)}
+.ans{display:grid;gap:10px;margin-top:22px}
+.ans button{border:1px solid #37373c;background:var(--up);text-align:left;min-height:56px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:400}
+.ans button:not(:disabled):hover{border-color:#77777f}
+.ans button:disabled{cursor:default;color:#8d8d94;border-color:var(--line);background:none}
+.ans .ok{border-color:var(--ok)!important;background:#0d2a1b!important;color:#fff!important;font-weight:600}.ans .ok span{color:#5fe09b}
+.ans .no{border-color:#8c1a1f!important;background:#270c0e!important;color:#fff!important}.ans .no span{color:#ff8a8a}
+.why{margin:22px 0 18px;color:#cfcfd4}.why b{display:block;font-size:20px;font-weight:600;margin-bottom:4px;color:#fff}
+.fin{text-align:center;padding-top:8px}.fin .photo{margin-bottom:-14px}.fin h1,.fin .big,.fin p{position:relative}
+.big{font-size:clamp(68px,21vw,112px);font-weight:300;letter-spacing:-.05em;line-height:1.12;font-variant-numeric:tabular-nums}
+.duo{display:grid;grid-template-columns:1fr 1fr;margin:22px 0;border-block:1px solid var(--line)}.duo div{padding:18px 8px;color:var(--mut)}.duo div+div{border-left:1px solid var(--line)}.duo .win{color:#fff;box-shadow:inset 0 -2px var(--red)}
+.duo b{display:block;font-size:42px;font-weight:300;line-height:1.25;letter-spacing:-.03em}
+.acts{display:grid;gap:10px;margin:24px 0}
+.miss{text-align:left;margin-top:34px}.miss h2{font-weight:600!important}.miss li{padding:16px 0;border-top:1px solid var(--line);color:#cfcfd4}.miss ul{list-style:none;margin:14px 0 0;padding:0}.miss .pic{max-width:260px}.miss strong{display:block;color:#fff;font-weight:600}
 </style>
 <script src="questions.js"></script>
 <script>{
@@ -75,28 +81,15 @@ try{Object.assign(P,JSON.parse(localStorage.getItem("redline1")||"{}"))}catch{}
 const save=()=>{try{localStorage.setItem("redline1",JSON.stringify(P))}catch{}};
 let G=null,raf=0,t0=0;
 const nf=n=>n.toLocaleString("el-GR"),shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-// κάθε κατηγορία έχει το δικό της χρώμα βαφής
-const COL={all:["#ffc800","#16171a"],eng:["#c4161c","#fff"],pic:["#c2410c","#fff"],tech:["#0b6bb0","#fff"],race:["#0d5a3b","#fff"],hist:["#7a5427","#fff"],model:["#4d2a8c","#fff"],num:["#4a4e55","#fff"]};
-const paint=(c,play)=>{const b=document.body;b.style.setProperty("--p",COL[c][0]);b.style.setProperty("--on",COL[c][1]);b.className=play?"on-track":""};
 const MARK=`<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#111214"/><g transform="translate(8.500 8.900) scale(.83)"><path d="M9 66H26V82Q26 86 22 86H13Q9 86 9 82ZM91 66H74V82Q74 86 78 86H87Q91 86 91 82Z" fill="#6d7076"/>
 <path d="M20 34L9 31Q6 30.500 6 33.500V35Q6 38 9 38H18ZM80 34L91 31Q94 30.500 94 33.500V35Q94 38 91 38H82Z" fill="#e8141c"/>
 <path d="M27 19Q29.500 13 37 13H63Q70.500 13 73 19L82 38Q95 41 96 51L97.500 69Q97.500 77 90 77H10Q2.500 77 2.500 69L4 51Q5 41 18 38Z" fill="#e8141c"/>
 <path d="M33 21.500Q34 19 37 19H63Q66 19 67 21.500L73.500 35Q50 31 26.500 35Z" fill="#111214"/>
 <path d="M8 46Q21 47 32 53Q31 58 26 58.500L13 57Q8.500 56 8 52ZM92 46Q79 47 68 53Q69 58 74 58.500L87 57Q91.500 56 92 52Z" fill="#fff"/>
-<path d="M24 65.500H76L71 72H29Z" fill="#111214"/><g transform="translate(50 48.6) scale(0.76)"><path d="M-7.500 -5.500A7.500 7.500 0 1 1 3.800 1C1 2.700 0 4 0 7" fill="none" stroke="#fff" stroke-width="5"/><circle cx="0" cy="13" r="3.100" fill="#fff"/></g></g></svg>`,CAR=`<svg class="car" viewBox="0 0 400 134" role="img" aria-label="Κουπέ στο χρώμα της κατηγορίας"><defs><clipPath id="bd"><path d="M16 90C13 76 17 66 32 62L62 57C94 33 134 23 174 23C212 23 240 34 268 53C308 56 350 62 374 73C387 79 389 90 384 100L355 103A31 31 0 0 0 293 103L125 103A31 31 0 0 0 63 103L26 101Q17 99 16 90Z"/></clipPath><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b626b"/><stop offset="1" stop-color="#1d2024"/></linearGradient></defs><ellipse cx="203" cy="125" rx="188" ry="6" fill="#c9c9c5"/><path d="M58 104a36 36 0 0 1 72 0zM288 104a36 36 0 0 1 72 0z" fill="#16171a"/><path class="paint" d="M16 90C13 76 17 66 32 62L62 57C94 33 134 23 174 23C212 23 240 34 268 53C308 56 350 62 374 73C387 79 389 90 384 100L355 103A31 31 0 0 0 293 103L125 103A31 31 0 0 0 63 103L26 101Q17 99 16 90Z"/><g clip-path="url(#bd)"><path d="M0 84C120 78 270 80 400 86V120H0Z" fill="#000" opacity=".2"/><path d="M20 70C120 58 280 58 384 80" fill="none" stroke="#fff" stroke-width="2.5" opacity=".55"/><path d="M60 57C94 33 134 23 174 23C212 23 240 34 268 53L262 53C236 38 210 28 174 28C136 28 98 38 70 57Z" fill="#fff" opacity=".35"/><path d="M362 72C376 74 386 80 388 86L366 80Z" fill="#fff"/><path d="M12 66L40 65L38 73L12 76Z" fill="#8c0d12"/></g><path d="M84 56C108 39 138 32 168 31L166 57Z" fill="url(#gl)"/><path d="M176 31C208 31 232 40 253 55L174 57Z" fill="url(#gl)"/><path d="M170 57C166 74 168 90 174 102M258 57C262 72 262 88 256 102" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="1.5"/><path d="M182 68h14" stroke="#16171a" stroke-width="3" stroke-linecap="round"/><path class="paint" d="M246 55q2-9 13-8l3 8z"/><circle cx="94" cy="101" r="25" fill="#16171a"/><circle cx="94" cy="101" r="17.5" fill="#d9dadb"/><g stroke="#16171a" stroke-width="3"><path d="M99.0 101.0L110.9 103.0"/><path d="M98.0 103.9L106.5 112.6"/><path d="M95.5 105.8L97.3 117.7"/><path d="M92.5 105.8L86.8 116.4"/><path d="M90.0 103.9L79.1 109.3"/><path d="M89.0 101.0L77.1 99.0"/><path d="M90.0 98.1L81.5 89.4"/><path d="M92.5 96.2L90.7 84.3"/><path d="M95.5 96.2L101.2 85.6"/><path d="M98.0 98.1L108.9 92.7"/></g><circle cx="94" cy="101" r="4.5" fill="#16171a"/><circle cx="324" cy="101" r="25" fill="#16171a"/><circle cx="324" cy="101" r="17.5" fill="#d9dadb"/><g stroke="#16171a" stroke-width="3"><path d="M329.0 101.0L340.9 103.0"/><path d="M328.0 103.9L336.5 112.6"/><path d="M325.5 105.8L327.3 117.7"/><path d="M322.5 105.8L316.8 116.4"/><path d="M320.0 103.9L309.1 109.3"/><path d="M319.0 101.0L307.1 99.0"/><path d="M320.0 98.1L311.5 89.4"/><path d="M322.5 96.2L320.7 84.3"/><path d="M325.5 96.2L331.2 85.6"/><path d="M328.0 98.1L338.9 92.7"/></g><circle cx="324" cy="101" r="4.5" fill="#16171a"/></svg>`;
+<path d="M24 65.500H76L71 72H29Z" fill="#111214"/><g transform="translate(50 48.6) scale(0.76)"><path d="M-7.500 -5.500A7.500 7.500 0 1 1 3.800 1C1 2.700 0 4 0 7" fill="none" stroke="#fff" stroke-width="5"/><circle cx="0" cy="13" r="3.100" fill="#fff"/></g></g></svg>`;
+// φωτορεαλιστικές εικόνες (Blender)
+const photo=(n,a)=>`<img class="photo" src="img/${n}.webp" width="1400" height="${n=="car"?630:660}" alt="${a}">`,engine=p=>`<img class="pic" src="img/${p}.webp" alt="Τρισδιάστατη απεικόνιση κινητήρα">`;
 const lit=v=>Math.min(15,Math.ceil(v*15)),lights=v=>Array.from({length:15},(_,i)=>`<i class="${i<lit(v)?"l"+(i<7?0:i<12?1:2):""}"></i>`).join("");
-// σχέδια κινητήρων: μπροστά και πάνω όψη
-function cyl(a,x=75,y=104,l=54){return`<g transform="rotate(${a} ${x} ${y})"><rect x="${x-14}" y="${y-l-14}" width="28" height="${l}" rx="3" fill="#cfc8c9" stroke="#171314" stroke-width="2"/><rect x="${x-11}" y="${y-l+2}" width="22" height="17" rx="2" fill="var(--e,#c4161c)"/><path d="M${x} ${y-l+14}V${y}" stroke="#171314" stroke-width="5"/></g>`}
-function engine(p){const k=p[0],n=+p.slice(1);
-if(k=="R"){const e=9,r=62,A=(t,q)=>[(110+(q||r)*Math.cos(t)+e*Math.cos(3*t)).toFixed(1),(80+(q||r)*Math.sin(t)+e*Math.sin(3*t)).toFixed(1)];
-const h=q=>"M"+Array.from({length:90},(_,i)=>A(i*Math.PI/45,q)).join("L")+"Z",t=Math.PI/9,v=[0,1,2].map(i=>[(110+e*Math.cos(3*t)+r*Math.cos(t+i*2*Math.PI/3)).toFixed(1),(80+e*Math.sin(3*t)+r*Math.sin(t+i*2*Math.PI/3)).toFixed(1)]),cx=110+e*Math.cos(3*t),cy=80+e*Math.sin(3*t);
-return`<svg class="pic" viewBox="0 0 220 160" style="max-width:260px" role="img" aria-label="Τομή κινητήρα"><path d="${h(74)}" fill="#cfc8c9" stroke="#171314" stroke-width="2.5"/><path d="${h()}" fill="#fff" stroke="#171314" stroke-width="2"/><path d="M${v[0]}A125 125 0 0 1 ${v[1]}A125 125 0 0 1 ${v[2]}A125 125 0 0 1 ${v[0]}Z" fill="var(--e,#c4161c)"/><circle cx="${cx}" cy="${cy}" r="24" fill="#fff" stroke="#171314" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="20" fill="#cfc8c9"/><circle cx="110" cy="80" r="10" fill="#171314"/></svg>`}
-const f={I:[0],V:[-40,40],B:[-90,90],W:[-54,-28,28,54]}[k],rows=f.length,m=n/rows;
-const front=`<g>${f.map(a=>cyl(a,75,k=="B"?84:112,k=="W"?66:k=="B"?46:58)).join("")}<circle cx="75" cy="${k=="B"?84:112}" r="17" fill="#171314"/><circle cx="75" cy="${k=="B"?84:112}" r="6" fill="#fff"/></g>`;
-const R=rows==4?11:14,g=rows==4?25:k=="B"?66:rows==2?35:0,sx=(m>5?22:m>4?25:30),W=m*sx+12+(rows>1?8:0),x0=228-W/2,H=(rows-1)*g+R*2+14,y0=80-H/2;let c="";
-for(let r=0;r<rows;r++)for(let i=0;i<m;i++)c+=`<circle cx="${x0+6+sx/2+i*sx+(r%2)*8}" cy="${y0+7+R+r*g}" r="${Math.min(R,sx/2-2)}" fill="#fff" stroke="#171314" stroke-width="2.5"/><circle cx="${x0+6+sx/2+i*sx+(r%2)*8}" cy="${y0+7+R+r*g}" r="${Math.min(R,sx/2-2)-5}" fill="var(--e,#c4161c)"/>`;
-return`<svg class="pic" viewBox="0 24 310 156" role="img" aria-label="Σχέδιο κινητήρα από μπροστά και από πάνω">${front}<rect x="${x0}" y="${y0}" width="${W}" height="${H}" rx="6" fill="#cfc8c9" stroke="#171314" stroke-width="2"/>${k=="B"?`<path d="M${x0+4} 80H${x0+W-4}" stroke="#171314" stroke-width="9"/>`:""}${c}<g font-size="14" text-anchor="middle" fill="#171314"><text x="75" y="172">Από μπροστά</text><text x="228" y="172">Από πάνω</text></g></svg>`}
-
 function pick(n,used=[]){const lv=P.lev,all=Object.values(Q).filter(q=>(P.cat=="all"||q.c==P.cat)&&(lv=="easy"?q.d<3:lv=="pro"?q.d>1:1)&&!used.includes(q.id));
 const rank=q=>P.seen.lastIndexOf(q.id);let pool=shuf(all).sort((a,b)=>rank(a)-rank(b));
 if(lv!="mid"||n<5){return pool.slice(0,n)}
@@ -104,7 +97,7 @@ const out=[];for(const[d,c]of[[1,Math.round(n*.3)],[2,Math.round(n*.4)],[3,n]])o
 for(const q of pool)if(out.length<n&&!out.includes(q))out.push(q);return out}
 function begin(){const m=P.mode,qs=(m=="end"?shuf(pick(999)).sort((a,b)=>P.seen.lastIndexOf(a.id)-P.seen.lastIndexOf(b.id)):pick(10)).sort((a,b)=>m=="end"?0:a.d-b.d);
 G={mode:m,cat:P.cat,lev:P.lev,ids:qs.map(q=>q.id),i:0,pts:[0,0],gear:[1,1],right:[0,0],miss:[],names:[P.n1.trim()||"Παίκτης 1",P.n2.trim()||"Παίκτης 2"],scr:"q"};
-if(m=="duo")G.scr="pass";load();draw()}
+G.ids.slice(0,30).forEach(i=>{if(Q[i].p)new Image().src=`img/${Q[i].p}.webp`});if(m=="duo")G.scr="pass";load();draw()}
 function load(){const q=Q[G.ids[G.i]],num=q.o.every(x=>/^[\d.,]+( km\/h| km| λίτρα)?$/.test(x)),v=x=>/^\d+\.\d{3}$/.test(x)?+x.replace(".",""):parseFloat(x.replace(",","."));
 G.opts=num?[...q.o].sort((a,b)=>v(a)-v(b)):shuf(q.o);G.pick=null;G.el=0}
 const who=()=>G.mode=="duo"?G.i%2:0;
@@ -116,19 +109,19 @@ function next(){if(G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3)){G.scr
 else{G.i++;load();G.scr=G.mode=="duo"?"pass":"q"}draw();scrollTo(0,0)}
 let shown=-1;function tick(){const e=(performance.now()-t0)/1000,n=document.getElementById("lights");if(!G||G.scr!="q"||G.pick!==null||!n)return;
 if(e>=SEC)return answer("");const k=lit(e/SEC);if(k!=shown){shown=k;n.innerHTML=lights(e/SEC)}raf=requestAnimationFrame(tick)}
-function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);return l.filter(q=>P.ok[q.id]).length+" από "+l.length+" σωστές"},b=P.best[P.mode+"-"+P.cat+"-"+P.lev];
-paint(P.cat);app.innerHTML=`<section class="hero"><div class="brand">${MARK}<h1>Gearhead</h1></div>${CAR}<p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
+function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);const n=l.filter(q=>P.ok[q.id]).length;return`<small>${n} / ${l.length}</small><i style="width:${(100*n/l.length).toFixed(1)}%"></i>`},b=P.best[P.mode+"-"+P.cat+"-"+P.lev];
+app.innerHTML=`<section class="hero"><div class="brand">${MARK}<h1>Gearhead</h1></div>${photo("car","Κόκκινο σπορ αυτοκίνητο σε σκούρο στούντιο")}<p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
 <button class="go" data-a="go">Ξεκίνα</button>${b&&P.mode!="duo"?`<p class="note">Ρεκόρ σου εδώ: ${nf(b)} πόντοι</p>`:""}
 <p class="lab">Παιχνίδι</p><div class="seg">${Object.entries(MODES).map(([k,v])=>`<button data-mode="${k}" aria-pressed="${P.mode==k}" class="${P.mode==k?"on":""}">${v[0]}</button>`).join("")}</div><p class="note">${MODES[P.mode][1]}</p>
 ${P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:""}
 <p class="lab">Δυσκολία</p><div class="seg">${Object.entries(LEV).map(([k,v])=>`<button data-lev="${k}" aria-pressed="${P.lev==k}" class="${P.lev==k?"on":""}">${v}</button>`).join("")}</div>
-<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button style="--c:${COL[k][0]};--t:${COL[k][1]}" data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}<small>${cnt(k)}</small></button>`).join("")}</div><p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0).</p>`}
-function draw(){cancelAnimationFrame(raf);if(!G)return home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";paint(G.scr=="q"?q.c:G.cat,1);
+<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}${cnt(k)}</button>`).join("")}</div><p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p>`}
+function draw(){cancelAnimationFrame(raf);if(!G)return home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";
 if(G.scr=="pass"){app.innerHTML=`<div class="top"><button data-a="quit">Έξοδος</button><span>Γύρος ${(G.i>>1)+1} από ${G.ids.length>>1}</span></div><section class="fin"><p>Παίζει</p><h1>${esc(G.names[w])}</h1><div class="duo">${[0,1].map(i=>`<div class="${i==w?"win":""}">${esc(G.names[i])}<b>${nf(G.pts[i])}</b>πόντοι</div>`).join("")}</div><button class="go" data-a="ready">Έτοιμος</button></section>`;return}
 if(G.scr=="end"){const tot=G.i+1;let h;
 if(duo){const d=G.pts[0]-G.pts[1];h=`<h1>${d?"Νίκη για "+esc(G.names[d>0?0:1]):"Ισοπαλία"}</h1><div class="duo">${[0,1].map(i=>`<div class="${(i?-d:d)>0?"win":""}">${esc(G.names[i])}<b>${nf(G.pts[i])}</b>${G.right[i]} σωστές</div>`).join("")}</div>`}
 else{const r=G.right[0]/tot,t=G.mode=="end"?"Τέλος αγώνα":r==1?"Απόλυτος γύρος":r>=.8?"Στο βάθρο":r>=.5?"Καλός ρυθμός":"Πίσω στα πιτς";h=`<h1>${t}</h1><div class="big">${nf(G.pts[0])}</div><p>πόντοι, με ${G.right[0]} σωστές στις ${tot}${G.rec?". Νέο ρεκόρ!":""}</p>`}
-app.innerHTML=`<section class="fin">${h}<div class="acts"><button class="go" data-a="go">Παίξε ξανά</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button><button class="line" data-a="copy">Αντιγραφή αποτελέσματος</button></div>${G.miss.length?`<div class="card miss"><h2>Όσα ξέφυγαν</h2><ul>${G.miss.map(([i])=>`<li>${Q[i].q}${Q[i].p?engine(Q[i].p):""}<strong>${Q[i].a}</strong>${Q[i].w}</li>`).join("")}</ul></div>`:""}</section>`;return}
+app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}${h}<div class="acts"><button class="go" data-a="go">Παίξε ξανά</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button><button class="line" data-a="copy">Αντιγραφή αποτελέσματος</button></div>${G.miss.length?`<div class="card miss"><h2>Όσα ξέφυγαν</h2><ul>${G.miss.map(([i])=>`<li>${Q[i].q}${Q[i].p?engine(Q[i].p):""}<strong>${Q[i].a}</strong>${Q[i].w}</li>`).join("")}</ul></div>`:""}</section>`;return}
 const done=G.pick!==null,last=G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3);
 app.innerHTML=`<section class="play"><div class="top"><button data-a="quit">Έξοδος</button><span>${duo?esc(G.names[w]):G.mode=="end"?"Λάθη "+G.miss.length+" από 3":(G.i+1)+" από "+G.ids.length}</span></div><div class="dash"><div class="lights" id="lights" role="img" aria-label="Φώτα χρόνου">${lights((G.el||0)/SEC)}</div><div class="gear">${G.gear[w]}</div><span>ταχύτητα<br>πόντοι ×${G.gear[w]}</span><b>${nf(G.pts[w])}</b></div>
 <div class="card"><p class="meta">${CATS[q.c]}, ${DN[q.d].toLowerCase()}</p><h2>${q.q}</h2>${q.p?engine(q.p):""}<div class="ans">${G.opts.map((o,i)=>{const c=done?o===q.a?"ok":o===G.pick?"no":"":"";return`<button data-o="${i}" class="${c}" ${done?"disabled":""}>${o}${c?`<span>${c=="ok"?"Σωστό":"Λάθος"}</span>`:""}</button>`}).join("")}</div>

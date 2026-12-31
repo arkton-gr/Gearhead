@@ -6,7 +6,9 @@
 
 - `index.html`: το παιχνίδι
 - `questions.js`: οι ερωτήσεις
+- `img/`: φωτορεαλιστικές εικόνες αυτοκινήτου και κινητήρων
 - `icon.svg`, `logo.png`: το λογότυπο
+- `tools/render_car.py`, `tools/render_engine.py`: η παραγωγή των εικόνων με Blender (`pip install bpy`)
 - `tools/`: τα προγράμματα που έφτιαξαν και έλεγξαν τις νέες ερωτήσεις
 - `tools/checked.json`: ποιες ερωτήσεις έχουν ελεγχθεί με εξωτερική πηγή (`checked: true`)
 
@@ -20,3 +22,5 @@
 
 - Τεχνικά στοιχεία: [vehicle-makes-models](https://github.com/gor3a/vehicle-makes-models), άδεια ODbL 1.0, με αρχική πηγή το autoevolution.com
 - Formula 1: [F1DB](https://github.com/f1db/f1db), άδεια CC BY 4.0
+- Μοντέλο αυτοκινήτου: [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), © 2024 Darmstadt Graphics Group GmbH, Eric Chadwick, άδεια CC BY 4.0. Άλλαξαν το χρώμα, ο φωτισμός και αφαιρέθηκαν τα λογότυπα.
+- Εικόνες κινητήρων: δική μας παραγωγή

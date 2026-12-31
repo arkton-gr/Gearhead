@@ -3358,5 +3358,2645 @@
 "question": "Ποια χρονιά ιδρύθηκε η SEAT;",
 "answer": "1950",
 "checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Michael Schumacher το 2004;",
+"answer": "Rubens Barrichello",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο George Russell;",
+"answer": "63",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Aygo;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποιον όμιλο ανήκει η Lamborghini;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Honda S660",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2004;",
+"answer": "Fiat Panda",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια Aston Martin γίνεται αόρατη στο Die Another Day;",
+"answer": "V12 Vanquish",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Mosport;",
+"answer": "Καναδάς",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Kimi Räikkönen;",
+"answer": "21",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari 456 GT",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα kW είναι περίπου τα 150 PS;",
+"answer": "110",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Με ποιο αυτοκίνητο κάνει ο James Bond άλμα με περιστροφή στο The Man with the Golden Gun;",
+"answer": "AMC Hornet",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποιο αυτοκίνητο κέρδισε η Porsche το Le Mans το 2015, το 2016 και το 2017;",
+"answer": "919 Hybrid",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσο ύψος έχει περίπου το πλευρό ενός λάστιχου 205/55 R16;",
+"answer": "113 mm",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari LaFerrari",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Nissan GT-R του 2007",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Reims;",
+"answer": "Γαλλία",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Αυτοκίνητο που καίει 6 λίτρα στα 100 χλμ. Πόσα λίτρα θέλει για 300 χλμ.;",
+"answer": "18",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια Aston Martin φτιάχτηκε ειδικά για την ταινία Spectre;",
+"answer": "DB10",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Τι μάρκα αυτοκίνητο κατεύθυνε ο James Bond με το κινητό του στο Tomorrow Never Dies;",
+"answer": "BMW",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1971;",
+"answer": "Jackie Stewart",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Hockenheimring;",
+"answer": "Γερμανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα γίνεται το ράλι Ντακάρ από το 2020 ως το 2026;",
+"answer": "Σαουδική Αραβία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια είναι η πρώτη γυναίκα που κέρδισε το Ντακάρ στα αυτοκίνητα, το 2001;",
+"answer": "Jutta Kleinschmidt",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα λίτρα ήταν ο V8 της Cadillac Eldorado του 1976;",
+"answer": "8,2",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1979;",
+"answer": "Björn Waldegård",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2026;",
+"answer": "Elfyn Evans",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο Citroën οδηγεί ο James Bond στο For Your Eyes Only;",
+"answer": "2CV",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές τις μάρκες είναι η παλαιότερη;",
+"answer": "Cadillac",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Jackie Stewart;",
+"answer": "27",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1981;",
+"answer": "Ari Vatanen",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα λίτρα στα 100 χλμ. έκαιγε, επίσημα, το VW XL1;",
+"answer": "0,9",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Juan Manuel Fangio;",
+"answer": "Αργεντινή",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Megane;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές τις μάρκες είναι η παλαιότερη;",
+"answer": "Peugeot",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές ΔΕΝ είναι ιταλική μάρκα;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1972;",
+"answer": "Emerson Fittipaldi",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο όνομα μοντέλου έχει τις περισσότερες πωλήσεις στην ιστορία;",
+"answer": "Toyota Corolla",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος κέρδισε το Le Mans του 1980 με αυτοκίνητο που είχε το δικό του όνομα;",
+"answer": "Jean Rondeau",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος διάσημος Αμερικανός κατασκευαστής κέρδισε ως οδηγός το Le Mans του 1959;",
+"answer": "Carroll Shelby",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Lamborghini;",
+"answer": "Bora",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Jenson Button το 2009;",
+"answer": "Brawn",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια πίστα έχει φιλοξενήσει τους περισσότερους αγώνες Formula 1;",
+"answer": "Monza",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε τη Lancia Stratos;",
+"answer": "Marcello Gandini",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Jim Clark;",
+"answer": "25",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το κλασικό Fiat 500;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά δίνει κίνηση στους πίσω τροχούς;",
+"answer": "Ferrari 458 Italia",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι σημαίνει η καρό σημαία;",
+"answer": "Τέλος του αγώνα",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Lamborghini Aventador",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος νικητής του Le Mans του 1965 έγινε αργότερα πρωταθλητής Formula 1;",
+"answer": "Jochen Rindt",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Michael Schumacher το 2010;",
+"answer": "Nico Rosberg",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Kevin Magnussen;",
+"answer": "Δανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Lance Stroll;",
+"answer": "18",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα ψαλίδια έχει κάθε τροχός σε ανάρτηση διπλών ψαλιδιών;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Fiat;",
+"answer": "Corsa",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η McLaren 570S;",
+"answer": "570",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα έχει τις περισσότερες νίκες στα αυτοκίνητα του ράλι Ντακάρ;",
+"answer": "Mitsubishi",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Uno;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1989;",
+"answer": "Alain Prost",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Mika Häkkinen το 1998;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το i10;",
+"answer": "Hyundai",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Volkswagen;",
+"answer": "Altea",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους έχει στο WRC ο Sébastien Ogier, ως και το 2026;",
+"answer": "9",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Maserati;",
+"answer": "1914",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Renault;",
+"answer": "Saxo",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια μικρή Renault κόβεται στα δύο με οδηγό τον James Bond στο A View to a Kill;",
+"answer": "Renault 11",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι τετρακίνητο;",
+"answer": "Lamborghini Urus",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2000;",
+"answer": "Toyota Yaris",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1959;",
+"answer": "Jack Brabham",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο Citroën σχεδίασε ο Marcello Gandini;",
+"answer": "BX",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές ΔΕΝ ανήκει στον όμιλο Volkswagen;",
+"answer": "Maserati",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Dodge Challenger SRT Hellcat;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alfa Romeo Alfasud",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Gilles Villeneuve;",
+"answer": "Καναδάς",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Oscar Piastri;",
+"answer": "Αυστραλία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1975;",
+"answer": "Citroën CX",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW Σειρά 1 M Coupé",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στο Le Mans έχει ο Tom Kristensen;",
+"answer": "9",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει barchetta στα ιταλικά;",
+"answer": "Βαρκούλα",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι SEAT;",
+"answer": "Lupo",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Nelson Piquet το 1981;",
+"answer": "Brabham",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ferrari LaFerrari",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει ξεκινήσει σε περισσότερα Grand Prix, ως και το 2026;",
+"answer": "Fernando Alonso",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι λέει η γαλάζια σημαία σε έναν οδηγό;",
+"answer": "Πλησιάζει πιο γρήγορο αυτοκίνητο",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Mazda MX-3;",
+"answer": "1991",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1995;",
+"answer": "Colin McRae",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Porsche Taycan;",
+"answer": "2019",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το RAV4;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Hungaroring;",
+"answer": "Ουγγαρία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το κοντύτερο σε μήκος;",
+"answer": "Citroën Ami του 2020",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1980;",
+"answer": "Walter Röhrl",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Land Rover;",
+"answer": "1948",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Ford;",
+"answer": "Meriva",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Camaro;",
+"answer": "Chevrolet",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο ήταν το ακριβότερο αυτοκίνητο που πουλήθηκε ποτέ σε δημοπρασία, ως το 2026;",
+"answer": "Mercedes 300 SLR Uhlenhaut Coupé",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1955, του 1956 και του 1957;",
+"answer": "Jaguar",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι είναι το landaulet;",
+"answer": "Οροφή που ανοίγει μόνο πάνω από τους πίσω επιβάτες",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Nico Rosberg το 2016;",
+"answer": "Lewis Hamilton",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Porsche Taycan",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Lando Norris;",
+"answer": "Βρετανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Jacques Villeneuve;",
+"answer": "Καναδάς",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Lotus;",
+"answer": "1952",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Porsche 911 GT3 του 2017",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Nürburgring;",
+"answer": "Γερμανία",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια ήταν η τελευταία Ferrari που σχεδίασε εξ ολοκλήρου η Pininfarina;",
+"answer": "F12berlinetta",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Urus;",
+"answer": "2018",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι προσθιοκίνητο;",
+"answer": "Peugeot 205",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το βαρύτερο;",
+"answer": "Hummer H1",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2007;",
+"answer": "Ford S-Max",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Juan Pablo Montoya;",
+"answer": "Κολομβία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1986;",
+"answer": "Alain Prost",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα είναι δεύτερη σε νίκες στο Le Mans, ως και το 2026;",
+"answer": "Audi",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Polo;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι τετρακίνητο;",
+"answer": "Nissan GT-R του 2007",
+"checked": true
+},
+{
+"category": "num",
+"question": "Τι τελική πέτυχε το ηλεκτρικό Yangwang U9;",
+"answer": "496 km/h",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα LT στις ευρωπαϊκές πινακίδες;",
+"answer": "Λιθουανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος, γνωστός αργότερα ως σύμβουλος της Red Bull στη Formula 1, κέρδισε το Le Mans του 1971;",
+"answer": "Helmut Marko",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Ford;",
+"answer": "1903",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το μακρύτερο;",
+"answer": "Rolls-Royce Ghost",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Jerez;",
+"answer": "Ισπανία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Aston Martin;",
+"answer": "1913",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari 12Cilindri",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο Cadillac σχεδίασε η Pininfarina τη δεκαετία του 1980;",
+"answer": "Allanté",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Jody Scheckter;",
+"answer": "Νότια Αφρική",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1988;",
+"answer": "Miki Biasion",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι είναι το shooting brake;",
+"answer": "Μείγμα κουπέ και station wagon",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια πόλη ξεκίνησε το πρώτο ράλι Ντακάρ;",
+"answer": "Παρίσι",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Zolder;",
+"answer": "Βέλγιο",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Sebastian Vettel το 2012;",
+"answer": "Mark Webber",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2004;",
+"answer": "Michael Schumacher",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1995;",
+"answer": "Fiat Punto",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το κοντύτερο σε μήκος;",
+"answer": "Πρώτο Smart Fortwo",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2008;",
+"answer": "Lewis Hamilton",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Jacky Ickx;",
+"answer": "Βέλγιο",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Nissan;",
+"answer": "Colt",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Από ποια χώρα είναι η Dacia;",
+"answer": "Ρουμανία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Από ποια χώρα είναι η SEAT;",
+"answer": "Ισπανία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1987;",
+"answer": "Nelson Piquet",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Rolls-Royce Ghost",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσοι Σκαραβαίοι φτιάχτηκαν περίπου συνολικά;",
+"answer": "21,5 εκατομμύρια",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Picanto;",
+"answer": "Kia",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Opel;",
+"answer": "Puma",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Alexander Albon;",
+"answer": "Ταϊλάνδη",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποιον όμιλο ανήκει η Peugeot;",
+"answer": "Stellantis",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πρωταθλητής του WRC κέρδισε το Ντακάρ του 2024 με Audi;",
+"answer": "Carlos Sainz",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini LM002",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi R8 V10 του 2017",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari F80",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 2026;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2016;",
+"answer": "Opel Astra",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Alain Prost;",
+"answer": "51",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι κάνουν τα αμορτισέρ;",
+"answer": "Κόβουν τις ταλαντώσεις των ελατηρίων",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2001;",
+"answer": "Alfa Romeo 147",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Imola;",
+"answer": "Ιταλία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche 911 GT3 του 2017;",
+"answer": "500",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 458 Speciale;",
+"answer": "605",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πώς λέγεται το ανοιχτό σπορ αυτοκίνητο με δύο θέσεις;",
+"answer": "Roadster",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Rolls-Royce Ghost;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα γίνεται ο αγώνας του Le Mans;",
+"answer": "Γαλλία",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα κυβικά έχει κάθε κύλινδρος σε έναν τετρακύλινδρο 2.000 κ.εκ.;",
+"answer": "500 κ.εκ.",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Ferrari;",
+"answer": "Gallardo",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Carlos Sainz Jr.;",
+"answer": "55",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι είναι το hatchback;",
+"answer": "Αμάξωμα με πίσω πόρτα που ανοίγει προς τα πάνω",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα CH στις ευρωπαϊκές πινακίδες;",
+"answer": "Ελβετία",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσες βαλβίδες έχει ένας V6 με 4 βαλβίδες ανά κύλινδρο;",
+"answer": "24",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσα πρωταθλήματα κατασκευαστών έχει η Williams;",
+"answer": "9",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Audi RS7 του 2013;",
+"answer": "560",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές ΔΕΝ ανήκει στη Stellantis;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το πρώτο αυτοκίνητο που οδήγησε ο James Bond σε ταινία, στο Dr. No;",
+"answer": "Sunbeam Alpine",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Ayrton Senna;",
+"answer": "Βραζιλία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Nigel Mansell το 1986;",
+"answer": "Nelson Piquet",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια είναι η μεγαλύτερη σε μήκος πίστα στο ημερολόγιο της Formula 1 του 2026;",
+"answer": "Spa-Francorchamps",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Cruze;",
+"answer": "Chevrolet",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποιο μοντέλο πήρε τους τίτλους του 2017 και του 2018 ο Sébastien Ogier;",
+"answer": "Ford Fiesta WRC",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2025;",
+"answer": "Renault 5 E-Tech",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες νίκες στο Grand Prix της Βραζιλίας;",
+"answer": "Alain Prost",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1990;",
+"answer": "Citroën XM",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alfa Romeo 147 GTA",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια από αυτές τις μάρκες είναι η νεότερη;",
+"answer": "Pagani",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Lewis Hamilton;",
+"answer": "44",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1963;",
+"answer": "Jim Clark",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι σημαίνει η ασπρόμαυρη διαγώνια σημαία;",
+"answer": "Προειδοποίηση για αντιαθλητική οδήγηση",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari FF;",
+"answer": "660",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Audi TT;",
+"answer": "1998",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1975;",
+"answer": "Niki Lauda",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Porsche Cayman του 2006",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του BMW i8;",
+"answer": "2014",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1999;",
+"answer": "Mika Häkkinen",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Citroën Ami του 2020",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι προειδοποιεί η κίτρινη σημαία με τις κόκκινες ρίγες;",
+"answer": "Ολισθηρό οδόστρωμα",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alfa Romeo Stelvio Quadrifoglio",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά δημιουργήθηκε η Stellantis;",
+"answer": "2021",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Alfa Romeo Stelvio Quadrifoglio;",
+"answer": "510",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1968;",
+"answer": "Graham Hill",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Damon Hill το 1996;",
+"answer": "Jacques Villeneuve",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Lando Norris το 2025;",
+"answer": "Oscar Piastri",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Charles Leclerc;",
+"answer": "16",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Από τι είναι φτιαγμένες οι σούστες με φύλλα;",
+"answer": "Στρώσεις από ατσάλι",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini Huracán",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποια από αυτές είναι ημιανεξάρτητη ανάρτηση;",
+"answer": "Άξονας στρέψης",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσα πρωταθλήματα κατασκευαστών έχει η McLaren, ως και το 2026;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το βαρύτερο;",
+"answer": "Tesla Model S του 2012",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια μάρκα μοτοσικλετών ανήκει στον όμιλο Volkswagen;",
+"answer": "Ducati",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποιον όμιλο ανήκει η Audi;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος είναι δεύτερος σε νίκες στο Le Mans, πίσω από τον Tom Kristensen;",
+"answer": "Jacky Ickx",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Citroën;",
+"answer": "1919",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2013;",
+"answer": "VW Golf",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια μάρκα πήρε όλους τους τίτλους του στο WRC ο Sébastien Loeb;",
+"answer": "Citroën",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Sportage;",
+"answer": "Kia",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Dodge Challenger SRT Hellcat",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Sebastian Vettel;",
+"answer": "Γερμανία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Lamborghini Huracán",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Rolls-Royce Cullinan;",
+"answer": "2018",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα V στις ευρωπαϊκές πινακίδες;",
+"answer": "Βατικανό",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Από ποια χώρα είναι η Vauxhall;",
+"answer": "Βρετανία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο αυτοκίνητο έχει συνδεθεί περισσότερο με τον James Bond;",
+"answer": "Aston Martin DB5",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1988 με την XJR-9;",
+"answer": "Jaguar",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari F8 Tributo",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1980;",
+"answer": "Lancia Delta",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα S στις ευρωπαϊκές πινακίδες;",
+"answer": "Σουηδία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Ayrton Senna το 1990;",
+"answer": "Gerhard Berger",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Swift;",
+"answer": "Suzuki",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1983;",
+"answer": "Hannu Mikkola",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Jo Siffert;",
+"answer": "Ελβετία",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari Daytona SP3",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Gilles Villeneuve;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι σημαίνει η κόκκινη σημαία σε έναν αγώνα;",
+"answer": "Ο αγώνας διακόπτεται",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα HR στις ευρωπαϊκές πινακίδες;",
+"answer": "Κροατία",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Passat;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Tiguan;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Nissan 370Z",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια χρονιά ακυρώθηκε το ράλι Ντακάρ για λόγους ασφαλείας;",
+"answer": "2008",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Στις 3.000 στροφές, πόσες φορές ανάβει κάθε κύλινδρος το δευτερόλεπτο σε τετράχρονο;",
+"answer": "25",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alpine A110 του 2017",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Κλασικό Fiat 500",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1962;",
+"answer": "Graham Hill",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Wrangler;",
+"answer": "Jeep",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Max Verstappen;",
+"answer": "Ολλανδία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Red Bull Ring;",
+"answer": "Αυστρία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Lamborghini Huracán;",
+"answer": "610",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η McLaren 650S;",
+"answer": "650",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Ferrari 458 Italia",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ferrari Luce",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2023;",
+"answer": "Jeep Avenger",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πρωταθλητής της Formula 1 κέρδισε το Le Mans του 2018 και του 2019;",
+"answer": "Fernando Alonso",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Lamborghini LM002;",
+"answer": "1986",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Yaris;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Corolla;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Peugeot 106;",
+"answer": "1991",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Dedra;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Juan Manuel Fangio το 1956;",
+"answer": "Ferrari",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Signum;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Juke;",
+"answer": "Nissan",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo Alfasud;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της McLaren P1;",
+"answer": "2013",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Kizashi;",
+"answer": "Suzuki",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το μακρύτερο;",
+"answer": "Rolls-Royce Cullinan",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Jalpa;",
+"answer": "Lamborghini",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Nissan Leaf;",
+"answer": "2010",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Subaru 360;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Circuit of the Americas;",
+"answer": "ΗΠΑ",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Σε πόσα λίτρα στα 100 χλμ. αντιστοιχούν περίπου τα αμερικανικά 50 mpg;",
+"answer": "4,7",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Toyota;",
+"answer": "Jazz",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Toyota;",
+"answer": "1937",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι σημαίνει η μαύρη σημαία με το πορτοκαλί κύκλο;",
+"answer": "Μηχανικό πρόβλημα, μπες στα πιτ",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα E στις ευρωπαϊκές πινακίδες;",
+"answer": "Ισπανία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Maserati MC12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Renault Sport Spider;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι τετρακίνητο;",
+"answer": "Lamborghini Huracán",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Corsa;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M8 του 2022;",
+"answer": "625",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσοι εκκεντροφόροι υπάρχουν σε έναν V8 DOHC;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Peugeot RCZ R;",
+"answer": "271",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες pole position στη Formula 1;",
+"answer": "Lewis Hamilton",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες νίκες στα αυτοκίνητα του Ντακάρ;",
+"answer": "Stéphane Peterhansel",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα km/h είναι περίπου τα 200 μίλια την ώρα;",
+"answer": "322 km/h",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche 911 GT2 RS του 2010;",
+"answer": "620",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Ibiza;",
+"answer": "SEAT",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια BMW οδηγεί ο James Bond στο The World Is Not Enough;",
+"answer": "Z8",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2025;",
+"answer": "Sébastien Ogier",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Fiat;",
+"answer": "1899",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Concerto;",
+"answer": "Honda",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2000;",
+"answer": "Marcus Grönholm",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Honda S660;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Sakhir;",
+"answer": "Μπαχρέιν",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Mazda;",
+"answer": "1920",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Lamborghini Centenario",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Lotus;",
+"answer": "Cygnet",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari F80;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2012;",
+"answer": "Sebastian Vettel",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW X6 M του 2009;",
+"answer": "555",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Πρώτο Mazda MX-5",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Civic;",
+"answer": "Honda",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες νίκες στο βρετανικό Grand Prix;",
+"answer": "Lewis Hamilton",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Fuego;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσους κυλίνδρους έχει κάθε σειρά ενός V12;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι χρησιμοποιεί αντί για σούστες μια αερανάρτηση;",
+"answer": "Πεπιεσμένο αέρα",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari Portofino;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια χώρα ανήκει η μάρκα Leapmotor, που συνεργάζεται με τη Stellantis;",
+"answer": "Κίνα",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2018;",
+"answer": "Volvo XC40",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια Alfa Romeo κλέβει ο James Bond στο Octopussy;",
+"answer": "GTV6",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Musa;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος οίκος σχεδίασε τη Ferrari F40;",
+"answer": "Pininfarina",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά δίνει κίνηση στους πίσω τροχούς;",
+"answer": "Fiat X1/9",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το X-Trail;",
+"answer": "Nissan",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Brands Hatch;",
+"answer": "Βρετανία",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Urus;",
+"answer": "Lamborghini",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Pantera;",
+"answer": "De Tomaso",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Lamborghini;",
+"answer": "1963",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το βαρύτερο;",
+"answer": "Porsche Taycan",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1989;",
+"answer": "Fiat Tipo",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Ντακάρ του 2026 με το Sandrider;",
+"answer": "Dacia",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Leganza;",
+"answer": "Daewoo",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα μέτρα κάνει κάθε δευτερόλεπτο ένα αυτοκίνητο με 100 km/h;",
+"answer": "28 περίπου",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Honda Beat;",
+"answer": "1991",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Chevrolet Corvette Z06 του 2014;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο James Hunt το 1976;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Suzuki;",
+"answer": "Terios",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι είναι το αναρτημένο βάρος ενός αυτοκινήτου;",
+"answer": "Ό,τι στηρίζουν τα ελατήρια",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Fiat Barchetta;",
+"answer": "1995",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Portimão;",
+"answer": "Πορτογαλία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Maserati MC12;",
+"answer": "632",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Nico Hülkenberg;",
+"answer": "27",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2023;",
+"answer": "Max Verstappen",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα FL στις ευρωπαϊκές πινακίδες;",
+"answer": "Λιχτενστάιν",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1961;",
+"answer": "Phil Hill",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Micra;",
+"answer": "Nissan",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Alfa Romeo 4C",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Nigel Mansell το 1992;",
+"answer": "Williams",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Levante;",
+"answer": "Maserati",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα IS στις ευρωπαϊκές πινακίδες;",
+"answer": "Ισλανδία",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Aston Martin Vulcan;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι προσθιοκίνητο;",
+"answer": "Peugeot RCZ R",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi R8 V10 του 2017;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1966;",
+"answer": "Renault 16",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari GTC4Lusso;",
+"answer": "690",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans το 2018, το 2019, το 2020, το 2021 και το 2022;",
+"answer": "Toyota",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Jochen Rindt το 1970;",
+"answer": "Lotus",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η κλασική Alpine A110;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "BMW M5 του 2017",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Ferrari 456 GT;",
+"answer": "1992",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Jesko;",
+"answer": "Koenigsegg",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Maserati MC12;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Bentayga;",
+"answer": "Bentley",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1995;",
+"answer": "Michael Schumacher",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Denny Hulme;",
+"answer": "Νέα Ζηλανδία",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 12Cilindri;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποιο από αυτά είναι τετρακίνητο;",
+"answer": "Ferrari FF",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα H στις ευρωπαϊκές πινακίδες;",
+"answer": "Ουγγαρία",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Μπαταρία 60 kWh, κατανάλωση 15 kWh στα 100 χλμ. Πόσα χιλιόμετρα πάει;",
+"answer": "400",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Maserati;",
+"answer": "Espada",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Valtteri Bottas;",
+"answer": "77",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Rolls-Royce Cullinan;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alpine A110 του 2017;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Charles Leclerc;",
+"answer": "Μονακό",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Fiat Cinquecento;",
+"answer": "1991",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο νούμερο έχει στο μονοθέσιό του ο Fernando Alonso;",
+"answer": "14",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον πρώτο τίτλο οδηγών στα ράλι, το 1977, με Lancia Stratos;",
+"answer": "Sandro Munari",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια μάρκα κέρδισε το Le Mans του 2025 ο Robert Kubica;",
+"answer": "Ferrari",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Huracán;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Honda S2000;",
+"answer": "1999",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Murciélago;",
+"answer": "2001",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Baku;",
+"answer": "Αζερμπαϊτζάν",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Niki Lauda;",
+"answer": "Αυστρία",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Kangoo;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Kia;",
+"answer": "Kona",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα A στις ευρωπαϊκές πινακίδες;",
+"answer": "Αυστρία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τη μεγαλύτερη τελική ταχύτητα;",
+"answer": "Ferrari LaFerrari",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2000;",
+"answer": "Michael Schumacher",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Ronnie Peterson;",
+"answer": "Σουηδία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1987;",
+"answer": "Opel Omega",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Nevera;",
+"answer": "Rimac",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2020;",
+"answer": "Lewis Hamilton",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 328;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1988;",
+"answer": "Ayrton Senna",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά είναι το μακρύτερο;",
+"answer": "Dodge Challenger SRT του 2009",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari LaFerrari;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Thesis;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η McLaren 765LT;",
+"answer": "765",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά αγόρασε η Volkswagen την Bentley;",
+"answer": "1998",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι δείχνει η λευκή σημαία στους αγώνες της FIA;",
+"answer": "Αργό όχημα στην πίστα",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Maserati GranTurismo του 2007;",
+"answer": "405",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο αυτοκίνητο του James Bond γινόταν υποβρύχιο;",
+"answer": "Lotus Esprit",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε τη Lamborghini Miura;",
+"answer": "Marcello Gandini",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα RSM στις ευρωπαϊκές πινακίδες;",
+"answer": "Άγιος Μαρίνος",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Lewis Hamilton το 2014;",
+"answer": "Mercedes",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες νίκες στο Grand Prix του Μονακό;",
+"answer": "Ayrton Senna",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Punto;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1991;",
+"answer": "Renault Clio",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Vectra;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Sirion;",
+"answer": "Daihatsu",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Niki Lauda το 1977;",
+"answer": "Ferrari",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια Ferrari σχεδίασε η Bertone και όχι η Pininfarina;",
+"answer": "308 GT4",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Κλασική Alpine A110",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι ανοίγει σε ένα αυτοκίνητο τύπου targa;",
+"answer": "Το κομμάτι της οροφής πάνω από τα καθίσματα",
+"checked": true
+},
+{
+"category": "race",
+"question": "Από ποια χώρα είναι ο Sergio Pérez;",
+"answer": "Μεξικό",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Ποια ανάρτηση είναι η πιο συνηθισμένη μπροστά στα μικρά αυτοκίνητα;",
+"answer": "Γόνατο MacPherson",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Από ποια χώρα είναι η Škoda;",
+"answer": "Τσεχία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Aston Martin DB9;",
+"answer": "2004",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1968;",
+"answer": "NSU Ro 80",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Jarama;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Lewis Hamilton το 2007;",
+"answer": "Fernando Alonso",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Cadillac;",
+"answer": "Corvette",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το κλασικό Fiat 500;",
+"answer": "18",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2022;",
+"answer": "Kalle Rovanperä",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Forester;",
+"answer": "Subaru",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Chevrolet;",
+"answer": "1911",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Porsche 911 GT3 του 2017;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο από αυτά ΔΕΝ είναι Daihatsu;",
+"answer": "Vivio",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2022;",
+"answer": "Kia EV6",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2010;",
+"answer": "Sébastien Loeb",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Primera;",
+"answer": "Nissan",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Challenger;",
+"answer": "Dodge",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "McLaren P1",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν ομόσταυλος του Ayrton Senna το 1988;",
+"answer": "Alain Prost",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari California T;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 456 GT;",
+"answer": "442",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Ford Focus ST του 2012;",
+"answer": "250",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo Stelvio Quadrifoglio;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Mario Andretti το 1978;",
+"answer": "Lotus",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari F8 Tributo;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Citroën CX;",
+"answer": "1974",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi RS7 του 2013",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσες στροφές φτάνει ο V12 του Gordon Murray T.50;",
+"answer": "12.100",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche Cayman του 2006;",
+"answer": "245",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα km/h είναι περίπου το «0-60» που μετράνε οι Αμερικανοί;",
+"answer": "97 km/h",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Toyota GR86",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Fiat 126;",
+"answer": "1972",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Max Verstappen το 2021;",
+"answer": "Red Bull",
+"checked": true
+},
+{
+"category": "num",
+"question": "Μέχρι πόσες στροφές ανέβαινε ο κινητήρας Wankel του Mazda RX-8;",
+"answer": "9.000",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιας χώρας είναι το σήμα D στις ευρωπαϊκές πινακίδες;",
+"answer": "Γερμανία",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M4 CSL;",
+"answer": "550",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι είναι το cabrio;",
+"answer": "Αυτοκίνητο με οροφή που ανοίγει",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά ζυγίζει λιγότερο;",
+"answer": "Fiat 126",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Keke Rosberg το 1982;",
+"answer": "Williams",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Huracán;",
+"answer": "2014",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Damon Hill το 1996;",
+"answer": "Williams",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari Daytona SP3;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Lamborghini LM002;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Πόσα εκατοστά είναι περίπου μια ζάντα 16 ιντσών;",
+"answer": "41",
+"checked": true
 }
 ]

@@ -1,0 +1,3002 @@
+[
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει ο κινητήρας της Bugatti Veyron;",
+"answer": "16",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει ο κινητήρας της Porsche 911;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα είχε το Mazda RX-7;",
+"answer": "Περιστροφικό (Wankel)",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει ο 2JZ της Toyota Supra A80;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει ο 1.0 EcoBoost της Ford;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι διάταξη έχει ο κινητήρας του Subaru Impreza WRX STI;",
+"answer": "Boxer 4 κυλίνδρων",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους είχε ο κινητήρας του Citroën 2CV;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει η Lamborghini Huracán;",
+"answer": "V10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M3 E30;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M3 E92;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M5 E60;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κυβισμό έχει ο RB26DETT του Nissan Skyline GT-R;",
+"answer": "2.6 λίτρα",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει το Nissan GT-R R35;",
+"answer": "V6 twin turbo",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους είχε το πρώτο Audi Quattro του 1980;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari F40;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει το Lexus LFA;",
+"answer": "V10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Toyota GR Yaris;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει η Porsche Carrera GT;",
+"answer": "V10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιος έφτιαξε τον V12 του McLaren F1;",
+"answer": "BMW",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα είχε το Dodge Viper;",
+"answer": "V10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιος είναι ο κωδικός του κινητήρα στο Mitsubishi Lancer Evo IX;",
+"answer": "4G63",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα έχει το VW Golf R32;",
+"answer": "VR6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποια BMW φόρεσε τον κινητήρα S54;",
+"answer": "M3 E46",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Τι κινητήρα είχε η Jaguar XJ220 παραγωγής;",
+"answer": "V6 twin turbo",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi RS6 γενιάς C6;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Από ποιο αυτοκίνητο πήρε κινητήρα η Lancia Stratos;",
+"answer": "Ferrari Dino",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους ρότορες είχε το Mazda 787B;",
+"answer": "4",
+"checked": false
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford Focus RS του 2009;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους είχε το κορυφαίο diesel του πρώτου Audi Q7;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποια εταιρεία βοήθησε τη Mercedes στην κυλινδροκεφαλή της 190 E 2.3-16;",
+"answer": "Cosworth",
+"checked": false
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "4 σε σειρά",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "V8",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "Boxer 6",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Τι κινητήρας είναι αυτός;",
+"answer": "Περιστροφικός (Wankel)",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "W16",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "V12",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποια διάταξη κινητήρα βλέπεις;",
+"answer": "5 σε σειρά",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Subaru Impreza WRX",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Toyota Supra A80",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lexus LFA",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Toyota GR Yaris",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Nissan GT-R R35",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari Enzo",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi TT RS",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW M3 E92",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο ΔΕΝ έχει τέτοιο κινητήρα;",
+"answer": "BMW M3 E92",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι κινεί την τουρμπίνα ενός turbo;",
+"answer": "Τα καυσαέρια",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει το ABS;",
+"answer": "Δεν αφήνει τους τροχούς να μπλοκάρουν",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Πώς ανάβει το μείγμα σε έναν diesel;",
+"answer": "Με τη συμπίεση",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Σε λάστιχο 205/55 R16, τι δείχνει το 16;",
+"answer": "Διάμετρο ζάντας σε ίντσες",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει το intercooler;",
+"answer": "Ψύχει τον συμπιεσμένο αέρα",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι η υποστροφή;",
+"answer": "Χάνουν πρόσφυση οι μπροστινοί τροχοί",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Σε λάστιχο 205/55 R16, τι δείχνει το 55;",
+"answer": "Ύψος πλευράς ως ποσοστό του πλάτους",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι μετράνε τα οκτάνια της βενζίνης;",
+"answer": "Αντοχή στην αυτανάφλεξη",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Πόσες στροφές κάνει ο στρόφαλος σε έναν πλήρη τετράχρονο κύκλο;",
+"answer": "2",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι μεταβάλλει το VTEC της Honda;",
+"answer": "Χρονισμό και βύθισμα βαλβίδων",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Από πού παίρνει κίνηση ένας μηχανικός υπερσυμπιεστής;",
+"answer": "Από τον στρόφαλο",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει η wastegate;",
+"answer": "Περιορίζει την πίεση του turbo",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το camber;",
+"answer": "Κλίση του τροχού, όπως φαίνεται από μπροστά",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Πόσα PS είναι περίπου τα 100 kW;",
+"answer": "136",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι μειώνει κυρίως το AdBlue;",
+"answer": "Οξείδια του αζώτου (NOx)",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι ιδιαίτερο έχει ένα κιβώτιο τύπου DSG;",
+"answer": "Δύο συμπλέκτες",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει DOHC;",
+"answer": "Δύο εκκεντροφόροι επικεφαλής",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Ποια είναι η στοιχειομετρική αναλογία αέρα-βενζίνης;",
+"answer": "14,7 : 1",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Με τι ταχύτητα γυρίζει ο εκκεντροφόρος σε τετράχρονο;",
+"answer": "Μισή του στροφάλου",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Μέχρι ποια ταχύτητα αντέχει λάστιχο με δείκτη V;",
+"answer": "240 km/h",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Ποιον κύκλο λειτουργίας χρησιμοποιεί ο βενζινοκινητήρας του Toyota Prius;",
+"answer": "Atkinson",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι ελέγχει το MultiAir της Fiat;",
+"answer": "Τις βαλβίδες εισαγωγής, ηλεκτροϋδραυλικά",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το caster;",
+"answer": "Κλίση του άξονα διεύθυνσης, από το πλάι",
+"checked": false
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους στη Formula 1 έχει ο Michael Schumacher;",
+"answer": "7",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε και τους τρεις τίτλους του ο Ayrton Senna;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες ώρες κρατά ο αγώνας του Le Mans;",
+"answer": "24",
+"checked": true
+},
+{
+"category": "race",
+"question": "Τι σημαίνει η κίτρινη σημαία;",
+"answer": "Κίνδυνος, απαγορεύεται το προσπέρασμα",
+"checked": false
+},
+{
+"category": "race",
+"question": "Ποιος αγώνας του WRC γίνεται στην Ελλάδα;",
+"answer": "Ράλι Ακρόπολις",
+"checked": false
+},
+{
+"category": "race",
+"question": "Με ποια μάρκα συνδέθηκε ο Colin McRae στον τίτλο του 1995;",
+"answer": "Subaru",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους συνεχόμενους τίτλους πήρε ο Sébastien Loeb στο WRC;",
+"answer": "9",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια ήταν η πρώτη ιαπωνική μάρκα που κέρδισε το Le Mans;",
+"answer": "Mazda",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο αυτοκίνητο νίκησε τη Ferrari στο Le Mans του 1966;",
+"answer": "Ford GT40",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους F1 πήρε ο Juan Manuel Fangio;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια ομάδα πήρε τον τίτλο της F1 στη μοναδική χρονιά της;",
+"answer": "Brawn GP",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της F1 με τη Ferrari το 2007;",
+"answer": "Kimi Räikkönen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια πίστα είχε το σοβαρό ατύχημα ο Niki Lauda το 1976;",
+"answer": "Nürburgring",
+"checked": false
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τέσσερις συνεχόμενους τίτλους WRC με Mitsubishi;",
+"answer": "Tommi Mäkinen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πότε καταργήθηκαν τα Group B από το παγκόσμιο ράλι;",
+"answer": "Στο τέλος του 1986",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσα συνεχόμενα πρωταθλήματα κατασκευαστών WRC πήρε η Lancia από το 1987;",
+"answer": "6",
+"checked": false
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους στη F1 έχει ο Alain Prost;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τροχούς είχε η Tyrrell P34;",
+"answer": "6",
+"checked": false
+},
+{
+"category": "race",
+"question": "Ποια είναι η πρώτη γυναίκα που κέρδισε αγώνα του WRC;",
+"answer": "Michèle Mouton",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος αναδείχθηκε πρωταθλητής F1 μετά θάνατον;",
+"answer": "Jochen Rindt",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος είναι ο μόνος που πήρε Monaco GP, Indy 500 και Le Mans ως το 2025;",
+"answer": "Graham Hill",
+"checked": false
+},
+{
+"category": "race",
+"question": "Ποιο ήταν το πρώτο diesel που κέρδισε το Le Mans;",
+"answer": "Audi R10 TDI",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια Porsche έδωσε στη μάρκα την πρώτη γενική νίκη στο Le Mans;",
+"answer": "917",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια Porsche κέρδισε το Paris-Dakar του 1986;",
+"answer": "959",
+"checked": false
+},
+{
+"category": "race",
+"question": "Ποιο αυτοκίνητο έσπασε πρώτο τα 8 λεπτά στο Pikes Peak;",
+"answer": "VW ID. R",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιος έφτιαξε το αυτοκίνητο που κατοχυρώθηκε το 1886;",
+"answer": "Karl Benz",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Τι έφτιαχνε η Lamborghini πριν από τα αυτοκίνητα;",
+"answer": "Τρακτέρ",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο μοντέλο ταυτίστηκε με την κινούμενη γραμμή παραγωγής;",
+"answer": "Ford Model T",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Τι συμβολίζουν οι τέσσερις κύκλοι της Audi;",
+"answer": "Τέσσερις εταιρείες που ενώθηκαν",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Ποια εταιρεία έφερε τη ζώνη τριών σημείων στην παραγωγή το 1959;",
+"answer": "Volvo",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια χώρα φτιαχνόταν το Trabant;",
+"answer": "Ανατολική Γερμανία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιος σχεδίασε το πρώτο Mini του 1959;",
+"answer": "Alec Issigonis",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Πώς θα λεγόταν αρχικά η Porsche 911;",
+"answer": "901",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά βγήκε το πρώτο VW Golf;",
+"answer": "1974",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Πάνω σε ποιο αυτοκίνητο βασίστηκε το πρώτο Lada (VAZ-2101);",
+"answer": "Fiat 124",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Από τι ήταν το αμάξωμα της DeLorean DMC-12;",
+"answer": "Ανοξείδωτο ατσάλι",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε στην Ιαπωνία η πώληση του Toyota Prius;",
+"answer": "1997",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Τι έφτιαχνε πρώτα η BMW;",
+"answer": "Κινητήρες αεροπλάνων",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Ποιο αυτοκίνητο έκανε γνωστή την υδροπνευματική ανάρτηση;",
+"answer": "Citroën DS",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Ποιανού ήταν το σήμα με το αλογάκι πριν από τη Ferrari;",
+"answer": "Του πιλότου Francesco Baracca",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Τι έφτιαχνε η οικογενειακή επιχείρηση Toyoda πριν από τα αυτοκίνητα;",
+"answer": "Αργαλειούς",
+"checked": false
+},
+{
+"category": "hist",
+"question": "Τι έφτιαχνε αρχικά η Mazda;",
+"answer": "Προϊόντα φελλού",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια πόλη φτιαχνόταν το ελληνικό Namco Pony;",
+"answer": "Θεσσαλονίκη",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο Mercedes έφερε το σύγχρονο ABS της Bosch το 1978;",
+"answer": "S-Class W116",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιος έκανε το πρώτο μακρινό ταξίδι με αυτοκίνητο, το 1888;",
+"answer": "Bertha Benz",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια χώρα βγήκε ο τελευταίος κλασικός Σκαραβαίος, το 2003;",
+"answer": "Μεξικό",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια πόλη συναρμολογούνταν Nissan από την ΤΕΟΚΑΡ;",
+"answer": "Βόλος",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνει GTI στο Golf;",
+"answer": "Grand Touring Injection",
+"checked": false
+},
+{
+"category": "model",
+"question": "Από ποια χώρα είναι η Koenigsegg;",
+"answer": "Σουηδία",
+"checked": false
+},
+{
+"category": "model",
+"question": "Τι σημαίνει Quattroporte;",
+"answer": "Τέσσερις πόρτες",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία φτιάχνει το MX-5;",
+"answer": "Mazda",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο ζώο έχει στο σήμα της η Abarth;",
+"answer": "Σκορπιό",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο μοντέλο είναι δίδυμο με το Toyota GT86;",
+"answer": "Subaru BRZ",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνει Testarossa;",
+"answer": "Κόκκινο κεφάλι",
+"checked": false
+},
+{
+"category": "model",
+"question": "Τι σημαίνει Volvo στα λατινικά;",
+"answer": "Κυλώ",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιο αστρικό σμήνος είναι το Subaru στα ιαπωνικά;",
+"answer": "Οι Πλειάδες",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε το πρώτο VW Golf;",
+"answer": "Giorgetto Giugiaro",
+"checked": false
+},
+{
+"category": "model",
+"question": "Ποιος σχεδίασε τη Lamborghini Countach;",
+"answer": "Marcello Gandini",
+"checked": false
+},
+{
+"category": "model",
+"question": "Ποια BMW είναι η E39;",
+"answer": "Σειρά 5",
+"checked": false
+},
+{
+"category": "model",
+"question": "Από ποια εταιρεία είναι το μοντέλο Huayra;",
+"answer": "Pagani",
+"checked": true
+},
+{
+"category": "model",
+"question": "Σε ποιο αυτοκίνητο ανήκει ο κωδικός AE86;",
+"answer": "Toyota Corolla Levin / Sprinter Trueno",
+"checked": false
+},
+{
+"category": "model",
+"question": "Από ποια χώρα είναι η Rimac;",
+"answer": "Κροατία",
+"checked": false
+},
+{
+"category": "model",
+"question": "Από ποια ομάδα F1 πήρε όνομα ειδική έκδοση του πρώτου Renault Clio;",
+"answer": "Williams",
+"checked": false
+},
+{
+"category": "model",
+"question": "Τι σημαίνει το MG;",
+"answer": "Morris Garages",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνει το G στο AMG;",
+"answer": "Großaspach",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το RS2 Avant μαζί με την Audi;",
+"answer": "Porsche",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία συναρμολογούσε τη Mercedes 500 E (W124);",
+"answer": "Porsche",
+"checked": true
+},
+{
+"category": "model",
+"question": "Σε ποια Porsche ανήκει ο κωδικός 986;",
+"answer": "Πρώτο Boxster",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιος κατασκεύαζε το Opel Speedster;",
+"answer": "Lotus",
+"checked": false
+},
+{
+"category": "model",
+"question": "Από ποιο γράμμα αρχίζουν κατά παράδοση τα ονόματα των Lotus;",
+"answer": "E",
+"checked": false
+},
+{
+"category": "model",
+"question": "Ποια πόλη θυμίζει το φίδι στο σήμα της Alfa Romeo;",
+"answer": "Μιλάνο",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πού κάθεται ο οδηγός στο McLaren F1;",
+"answer": "Στη μέση",
+"checked": false
+},
+{
+"category": "num",
+"question": "Σε ποια ταχύτητα περιορίζονται συνήθως τα ισχυρά γερμανικά σεντάν;",
+"answer": "250 km/h",
+"checked": false
+},
+{
+"category": "num",
+"question": "Πόσα PS είχε η Bugatti Veyron όταν βγήκε;",
+"answer": "1.001",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα μέτρα μήκος έχει το πρώτο Smart, περίπου;",
+"answer": "2,5",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS δήλωναν το πολύ οι ιαπωνικές εταιρείες ως το 2004;",
+"answer": "280",
+"checked": false
+},
+{
+"category": "num",
+"question": "Πόσα PS είχε το πρώτο Golf GTI;",
+"answer": "110",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M3 E46;",
+"answer": "343",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M5 E60;",
+"answer": "507",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έβγαζε το ευρωπαϊκό Honda S2000;",
+"answer": "240",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσο μήκος έχει περίπου το Nordschleife του Nürburgring;",
+"answer": "20,8 km",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσους ηλεκτροκινητήρες έχει το Tesla Model S Plaid;",
+"answer": "3",
+"checked": false
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari Enzo;",
+"answer": "660",
+"checked": true
+},
+{
+"category": "num",
+"question": "Τι τελική πέτυχε το McLaren F1 το 1998;",
+"answer": "386 km/h",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche 918 Spyder;",
+"answer": "887",
+"checked": false
+},
+{
+"category": "num",
+"question": "Τι τελική πέτυχε η Bugatti Veyron Super Sport το 2010;",
+"answer": "431 km/h",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche Carrera GT;",
+"answer": "612",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο όχημα έσπασε πρώτο το φράγμα του ήχου στην ξηρά;",
+"answer": "Thrust SSC",
+"checked": true
+},
+{
+"category": "num",
+"question": "Σε ποια ταχύτητα έφτασε το ρεκόρ του Koenigsegg Agera RS το 2017;",
+"answer": "447 km/h",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M5 E39;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 458 Italia;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Toyota Aygo;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Mazda MX-5;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Honda NSX του 1991;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Bugatti Chiron;",
+"answer": "16",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Pagani Zonda F;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Rolls-Royce Phantom του 2003;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 812 Superfast;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Nissan 350Z του 2002;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Urus;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lotus Elise του 1997;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Bentley Continental GT του 2011;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Toyota GT86;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το BMW i8;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M2 του 2015;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M5 F10;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari Testarossa του 1984;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari F50;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 550 Maranello;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Porsche 944;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Porsche 928;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Porsche 718 Boxster του 2016;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Murciélago;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Gallardo;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Temerario;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Countach του 1973;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Honda Beat;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Nissan 300ZX;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Mitsubishi 3000GT;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi RS2 Avant;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi TT RS του 2009;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το VW XL1;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το VW up!;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo 4C;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo 8C Competizione;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo Giulia Quadrifoglio;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Aston Martin DB9;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η McLaren 720S;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η McLaren Artura;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Maserati MC20;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford GT του 2004;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford GT του 2017;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford Focus RS του 2016;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford Fiesta ST του 2018;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Fiat Coupé 20V Turbo;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Fiat 500 TwinAir;",
+"answer": "2",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Volvo 850;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Smart Roadster;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το DeLorean DMC-12;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Pagani Huayra;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Mercedes SLS AMG;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Mercedes CLK GTR;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 296 GTB;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW M1 του 1978;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η BMW Z8;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari 308 GTB;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Ferrari Dino 246;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Porsche 968;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Jalpa;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lamborghini Espada;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Mazda MX-3 1.8;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Subaru SVX;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi S8 του 2006;",
+"answer": "10",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Audi RS6 του 2002;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το VW Phaeton 6.0;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το VW Lupo 3L;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Alfa Romeo Montreal;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lancia Thema 8.32;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lancia Kappa 2.0 turbo;",
+"answer": "5",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Maserati Bora;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Maserati Quattroporte του 2003;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Aston Martin Cygnet;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Aston Martin DB7 του 1993;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Koenigsegg One:1;",
+"answer": "8",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Koenigsegg Gemera του 2020;",
+"answer": "3",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Bugatti EB110 GT;",
+"answer": "12",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Bugatti Tourbillon;",
+"answer": "16",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Ford Focus RS του 2002;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Renault Avantime 3.0;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Citroën SM;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Peugeot 406 Coupé 3.0;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει η Lotus Evora;",
+"answer": "6",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Πόσους κυλίνδρους έχει το Opel Calibra Turbo;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW i8",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Smart Roadster",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alfa Romeo 4C",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Honda S2000",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Fiat Coupé 20V Turbo",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Volvo 850",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi RS2 Avant",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW M3 E36",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW M1 του 1978",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Alfa Romeo Giulia Quadrifoglio",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Honda NSX του 1991",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Nissan 350Z του 2002",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari 458 Italia",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini Urus",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi R8 του 2007",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "BMW M5 E60",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini Gallardo",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Audi S8 του 2006",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Pagani Zonda F",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini Murciélago",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Lamborghini Miura",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Ferrari 550 Maranello",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Porsche 959",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Subaru SVX",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Toyota GT86",
+"checked": true
+},
+{
+"category": "pic",
+"question": "Ποιο αυτοκίνητο έχει τέτοιο κινητήρα;",
+"answer": "Bugatti Chiron",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 458 Italia;",
+"answer": "570",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Bugatti Chiron;",
+"answer": "1.500",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari F355;",
+"answer": "380",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 360 Modena;",
+"answer": "400",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari F50;",
+"answer": "520",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari 599 GTB;",
+"answer": "620",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M5 E39;",
+"answer": "400",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η BMW M5 F10;",
+"answer": "560",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Alfa Romeo Giulia Quadrifoglio;",
+"answer": "510",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Lamborghini Diablo;",
+"answer": "492",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Lamborghini Murciélago;",
+"answer": "580",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Toyota GT86;",
+"answer": "200",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Ford Focus RS του 2016;",
+"answer": "350",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Alfa Romeo 4C;",
+"answer": "240",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Honda Civic Type R του 2016;",
+"answer": "320",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η McLaren 720S;",
+"answer": "720",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Audi RS2 Avant;",
+"answer": "315",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Citroën 2CV;",
+"answer": "29",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari F40;",
+"answer": "478",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche 959;",
+"answer": "450",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Alfa Romeo 8C Competizione;",
+"answer": "450",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Ferrari Testarossa του 1984;",
+"answer": "390",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Fiat Coupé 20V Turbo;",
+"answer": "220",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Lancia Thema 8.32;",
+"answer": "215",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Maserati MC20;",
+"answer": "630",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Aston Martin One-77;",
+"answer": "760",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Koenigsegg One:1;",
+"answer": "1.360",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Mercedes SLR McLaren;",
+"answer": "626",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Audi RS6 του 2002;",
+"answer": "450",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Jaguar XJ220;",
+"answer": "542",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Honda Beat;",
+"answer": "64",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει η Porsche 911 Turbo του 1974;",
+"answer": "260",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Ford Focus RS του 2002;",
+"answer": "215",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα PS έχει το Audi Q7 V12 TDI;",
+"answer": "500",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ferrari 458 Italia",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Bugatti Veyron",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ferrari F40",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ferrari Enzo",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Alfa Romeo Giulia Quadrifoglio",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "BMW M5 E60",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Audi RS6 του 2008",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Jaguar XJ220",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Bugatti Chiron",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "McLaren 720S",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Mercedes SLR McLaren",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Ford Focus RS του 2016",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Nissan GT-R του 2007",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Toyota Supra A80",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Fiat Coupé 20V Turbo",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Mercedes CLK GTR",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο από αυτά έχει τα περισσότερα PS;",
+"answer": "Alfa Romeo 156 GTA",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "Dodge Viper του 1996",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "BMW M5 E39",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "Mercedes SLR McLaren",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "Pagani Zonda F",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "Rolls-Royce Phantom του 2003",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει τον μεγαλύτερο κινητήρα σε λίτρα;",
+"answer": "Porsche 928",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 12 κυλίνδρους;",
+"answer": "Aston Martin DB9",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 10 κυλίνδρους;",
+"answer": "BMW M5 E60",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 5 κυλίνδρους;",
+"answer": "Volvo 850",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 6 κυλίνδρους;",
+"answer": "Nissan GT-R του 2007",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 5 κυλίνδρους;",
+"answer": "Lancia Kappa 2.0 turbo",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 3 κυλίνδρους;",
+"answer": "Toyota GR Corolla",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 10 κυλίνδρους;",
+"answer": "Audi S8 του 2006",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 6 κυλίνδρους;",
+"answer": "Renault Avantime 3.0",
+"checked": true
+},
+{
+"category": "eng",
+"question": "Ποιο από αυτά έχει 12 κυλίνδρους;",
+"answer": "Ferrari F12 Berlinetta",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Panda;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Qashqai;",
+"answer": "Nissan",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Scirocco;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Jimny;",
+"answer": "Suzuki",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Corvette;",
+"answer": "Chevrolet",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Multipla;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Calibra;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Copen;",
+"answer": "Daihatsu",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Barchetta;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Fulvia;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Prelude;",
+"answer": "Honda",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Montreal;",
+"answer": "Alfa Romeo",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Avantime;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Corrado;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Quattroporte;",
+"answer": "Maserati",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Manta;",
+"answer": "Opel",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Montecarlo;",
+"answer": "Lancia",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Espada;",
+"answer": "Lamborghini",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Bora;",
+"answer": "Maserati",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Emira;",
+"answer": "Lotus",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το SVX;",
+"answer": "Subaru",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Regera;",
+"answer": "Koenigsegg",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Utopia;",
+"answer": "Pagani",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποια εταιρεία έφτιαξε το Safrane;",
+"answer": "Renault",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2021;",
+"answer": "Max Verstappen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2025;",
+"answer": "Lando Norris",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2026;",
+"answer": "Kimi Antonelli",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2005;",
+"answer": "Fernando Alonso",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2016;",
+"answer": "Nico Rosberg",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 2009;",
+"answer": "Jenson Button",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1996;",
+"answer": "Damon Hill",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1997;",
+"answer": "Jacques Villeneuve",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1998;",
+"answer": "Mika Häkkinen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1992;",
+"answer": "Nigel Mansell",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1976;",
+"answer": "James Hunt",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1978;",
+"answer": "Mario Andretti",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1982;",
+"answer": "Keke Rosberg",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1979;",
+"answer": "Jody Scheckter",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1980;",
+"answer": "Alan Jones",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1967;",
+"answer": "Denny Hulme",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1950;",
+"answer": "Nino Farina",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος πήρε τον τίτλο της Formula 1 το 1964;",
+"answer": "John Surtees",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Lewis Hamilton το 2008;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Michael Schumacher το 1994;",
+"answer": "Benetton",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Alain Prost το 1993;",
+"answer": "Williams",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Niki Lauda το 1984;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Nelson Piquet το 1983;",
+"answer": "Brabham",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Jackie Stewart το 1969;",
+"answer": "Matra",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Emerson Fittipaldi το 1974;",
+"answer": "McLaren",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια ομάδα πήρε τον τίτλο ο Jim Clark το 1965;",
+"answer": "Lotus",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Suzuka;",
+"answer": "Ιαπωνία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Spa-Francorchamps;",
+"answer": "Βέλγιο",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Interlagos;",
+"answer": "Βραζιλία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Zandvoort;",
+"answer": "Ολλανδία",
+"checked": true
+},
+{
+"category": "race",
+"question": "Σε ποια χώρα είναι η πίστα Kyalami;",
+"answer": "Νότια Αφρική",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Ayrton Senna;",
+"answer": "41",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Michael Schumacher;",
+"answer": "91",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσες νίκες στη Formula 1 έχει ο Nigel Mansell;",
+"answer": "31",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος έχει τις περισσότερες νίκες στη Formula 1 χωρίς να πάρει ποτέ τίτλο;",
+"answer": "Stirling Moss",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2003;",
+"answer": "Petter Solberg",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2024;",
+"answer": "Thierry Neuville",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1990;",
+"answer": "Carlos Sainz",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2001;",
+"answer": "Richard Burns",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1985;",
+"answer": "Timo Salonen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1984;",
+"answer": "Stig Blomqvist",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 1994;",
+"answer": "Didier Auriol",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος ήταν παγκόσμιος πρωταθλητής ράλι το 2019;",
+"answer": "Ott Tänak",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποια μάρκα πήρε ο Sébastien Ogier τους τέσσερις πρώτους τίτλους του;",
+"answer": "Volkswagen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Πόσους τίτλους WRC έχει ο Juha Kankkunen;",
+"answer": "4",
+"checked": true
+},
+{
+"category": "race",
+"question": "Με ποιο αυτοκίνητο πήρε τον τίτλο του 1982 ο Walter Röhrl;",
+"answer": "Opel Ascona 400",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα έχει τις περισσότερες νίκες στο Le Mans;",
+"answer": "Porsche",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιος οδηγός έχει τις περισσότερες νίκες στο Le Mans;",
+"answer": "Tom Kristensen",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans το 2023, το 2024 και το 2025;",
+"answer": "Ferrari",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο αυτοκίνητο κέρδισε το Le Mans του 1995;",
+"answer": "McLaren F1 GTR",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποιο αυτοκίνητο κέρδισε το Le Mans του 2000;",
+"answer": "Audi R8",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1999;",
+"answer": "BMW",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 2003;",
+"answer": "Bentley",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1959;",
+"answer": "Aston Martin",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1978;",
+"answer": "Renault Alpine",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια ήταν η πρώτη χρονιά που κέρδισε το Le Mans η Toyota;",
+"answer": "2018",
+"checked": true
+},
+{
+"category": "race",
+"question": "Ποια μάρκα κέρδισε το Le Mans του 1992 και του 1993;",
+"answer": "Peugeot",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1999;",
+"answer": "Ford Focus",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2008;",
+"answer": "Fiat 500",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2005;",
+"answer": "Toyota Prius",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2011;",
+"answer": "Nissan Leaf",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1993;",
+"answer": "Nissan Micra",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1978;",
+"answer": "Porsche 928",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1964;",
+"answer": "Rover 2000",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1998;",
+"answer": "Alfa Romeo 156",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2019;",
+"answer": "Jaguar I-Pace",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 2026;",
+"answer": "Mercedes-Benz CLA",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το Αυτοκίνητο της Χρονιάς στην Ευρώπη το 1984;",
+"answer": "Fiat Uno",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια μάρκα έχει πάρει τις περισσότερες φορές το Αυτοκίνητο της Χρονιάς στην Ευρώπη;",
+"answer": "Fiat",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνουν τα αρχικά BMW;",
+"answer": "Βαυαρικά Εργοστάσια Κινητήρων",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι δείχνει το σήμα της Maserati;",
+"answer": "Τρίαινα",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνει Volkswagen;",
+"answer": "Αυτοκίνητο του λαού",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από τι βγαίνει το όνομα Fiat;",
+"answer": "Από αρχικά, με το Τορίνο στο τέλος",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι σημαίνει Hyundai στα κορεατικά;",
+"answer": "Σύγχρονη εποχή",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι περίπου σημαίνει Kia;",
+"answer": "Ανέρχομαι από την Ασία",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από πού πήρε το όνομα Mercedes;",
+"answer": "Από την κόρη ενός πελάτη",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από πού προέρχεται το Aston στο Aston Martin;",
+"answer": "Από έναν λόφο με αγώνες",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από πού πήρε το όνομά της η Cadillac;",
+"answer": "Από τον ιδρυτή του Ντιτρόιτ",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι δουλειά έκανε ο Louis Chevrolet πριν δώσει το όνομά του στη μάρκα;",
+"answer": "Οδηγός αγώνων",
+"checked": true
+},
+{
+"category": "model",
+"question": "Τι θα πει η λέξη Toyota σε σχέση με το επώνυμο Toyoda;",
+"answer": "Γράφεται με οκτώ γραμμές, τυχερό αριθμό",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από πού βγήκε το όνομα Nissan;",
+"answer": "Από συντομογραφία στο χρηματιστήριο",
+"checked": true
+},
+{
+"category": "model",
+"question": "Από πού προέρχεται το Acura, η μάρκα της Honda;",
+"answer": "Από λατινική ρίζα που θυμίζει ακρίβεια",
+"checked": true
+},
+{
+"category": "model",
+"question": "Πώς λεγόταν η Jaguar πριν πάρει αυτό το όνομα;",
+"answer": "SS Cars",
+"checked": true
+},
+{
+"category": "model",
+"question": "Ποιανού τα αρχικά υπάρχουν στο σήμα της Lotus;",
+"answer": "Του Colin Chapman",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Tesla;",
+"answer": "2003",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Volvo;",
+"answer": "1927",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η Lexus;",
+"answer": "1989",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Alfa, πριν γίνει Alfa Romeo;",
+"answer": "1910",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ιδρύθηκε η Bentley;",
+"answer": "1919",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ενώθηκαν η Benz και η Daimler;",
+"answer": "1926",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Σε ποια πόλη ιδρύθηκε η Maserati;",
+"answer": "Μπολόνια",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Από ποια χώρα ήταν ο Bruce McLaren;",
+"answer": "Νέα Ζηλανδία",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια εταιρεία έβγαλε το πρώτο αυτοκίνητο παραγωγής με turbo, το 1962;",
+"answer": "Oldsmobile",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο αυτοκίνητο έφερε πρώτο τα φώτα λέιζερ στην Audi;",
+"answer": "R8 LMX",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο μοντέλο έφερε στην παραγωγή το common rail diesel το 1997;",
+"answer": "Alfa Romeo 156",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το πρώτο αυτοκίνητο παραγωγής με κινητήρα Wankel;",
+"answer": "NSU Spider",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο αυτοκίνητο έφερε στην παραγωγή τον V6;",
+"answer": "Lancia Aurelia",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια εταιρεία παρουσίασε V16 παραγωγής το 1930;",
+"answer": "Cadillac",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο τετρακίνητο του 1966 είχε ήδη ABS;",
+"answer": "Jensen FF",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια εταιρεία έβαλε πρώτη τέσσερα turbo σε αυτοκίνητο παραγωγής;",
+"answer": "Bugatti",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποιο ήταν το πρώτο αυτοκίνητο παραγωγής με αμάξωμα από ανθρακόνημα;",
+"answer": "McLaren F1",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσο ζύγιζε το Peel P50, το μικρότερο αυτοκίνητο παραγωγής;",
+"answer": "59 κιλά",
+"checked": true
+},
+{
+"category": "num",
+"question": "Πόσα λίτρα έφτασε ο V10 του Dodge Viper στην τελευταία γενιά;",
+"answer": "8,4",
+"checked": true
+},
+{
+"category": "num",
+"question": "Με ποια ταχύτητα κατέγραψε το ρεκόρ της η Bugatti Chiron Super Sport 300+;",
+"answer": "490 km/h",
+"checked": true
+},
+{
+"category": "num",
+"question": "Ποιο ήταν το ταχύτερο αυτοκίνητο παραγωγής πριν από τη Veyron, στις αρχές του 2005;",
+"answer": "Koenigsegg CCR",
+"checked": true
+},
+{
+"category": "num",
+"question": "Σε ποια εταιρεία ανήκει το μοντέλο Ultimate Aero που πήρε το ρεκόρ ταχύτητας το 2007;",
+"answer": "SSC",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Bugatti Veyron;",
+"answer": "2005",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Miura;",
+"answer": "1966",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Mazda MX-5;",
+"answer": "1989",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Audi Quattro;",
+"answer": "1980",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Porsche Boxster;",
+"answer": "1996",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Smart Fortwo;",
+"answer": "1998",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lamborghini Diablo;",
+"answer": "1990",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της BMW M1;",
+"answer": "1978",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή του Nissan 350Z;",
+"answer": "2002",
+"checked": true
+},
+{
+"category": "hist",
+"question": "Ποια χρονιά ξεκίνησε η παραγωγή της Lancia Stratos;",
+"answer": "1973",
+"checked": true
+},
+{
+"category": "tech",
+"question": "Τι κάνει το διαφορικό;",
+"answer": "Αφήνει τους τροχούς να γυρίζουν με άλλη ταχύτητα",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Ποια είναι η σωστή σειρά στους τέσσερις χρόνους;",
+"answer": "Εισαγωγή, συμπίεση, καύση, εξαγωγή",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι φορτίζει την μπαταρία όσο δουλεύει ο κινητήρας;",
+"answer": "Το δυναμό",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι η υπερστροφή;",
+"answer": "Χάνουν πρόσφυση οι πίσω τροχοί",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει ο καταλύτης;",
+"answer": "Μετατρέπει ρύπους σε λιγότερο βλαβερά αέρια",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Σε τι μετριέται η ροπή;",
+"answer": "Νιουτόμετρα (Nm)",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει FWD;",
+"answer": "Κίνηση στους μπροστινούς τροχούς",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει ο συμπλέκτης;",
+"answer": "Συνδέει και αποσυνδέει κινητήρα και κιβώτιο",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει ένα διαφορικό περιορισμένης ολίσθησης;",
+"answer": "Στέλνει ροπή και στον τροχό με πρόσφυση",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι η σχέση συμπίεσης;",
+"answer": "Όγκος κυλίνδρου με το έμβολο κάτω προς πάνω",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει η αντιστρεπτική ράβδος;",
+"answer": "Μειώνει την κλίση του αμαξώματος στη στροφή",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι μετρά ο αισθητήρας λάμδα;",
+"answer": "Το οξυγόνο στα καυσαέρια",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι πρόβλημα λύνει ένα turbo μεταβλητής γεωμετρίας;",
+"answer": "Την υστέρηση στις χαμηλές στροφές",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι η αναγεννητική πέδηση;",
+"answer": "Το φρενάρισμα φορτίζει την μπαταρία",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι κάνει το φίλτρο DPF;",
+"answer": "Παγιδεύει την αιθάλη του diesel",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το launch control;",
+"answer": "Σύστημα για την ταχύτερη εκκίνηση",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει το CVT σε κιβώτιο;",
+"answer": "Συνεχώς μεταβαλλόμενες σχέσεις",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το redline;",
+"answer": "Το όριο στροφών του κινητήρα",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το knock (πυράκια);",
+"answer": "Ανεξέλεγκτη ανάφλεξη μέρους του μείγματος",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι σημαίνει κινητήρας «square»;",
+"answer": "Διάμετρος και διαδρομή είναι ίσες",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Σε ποιες στροφές είναι ίσες αριθμητικά η ισχύς σε hp και η ροπή σε lb-ft;",
+"answer": "5.252",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το heel-and-toe;",
+"answer": "Φρένο και γκάζι μαζί με το ίδιο πόδι",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι είναι το unsprung weight;",
+"answer": "Το βάρος που δεν στηρίζεται στην ανάρτηση",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι δουλειά κάνει το σύστημα anti-lag;",
+"answer": "Κρατά το turbo σε στροφές χωρίς γκάζι",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Τι χρειάζεται μια ξηρή λεκάνη λαδιού (dry sump);",
+"answer": "Ξεχωριστό δοχείο λαδιού",
+"checked": false
+},
+{
+"category": "tech",
+"question": "Πόσοι κύλινδροι ανάβουν σε κάθε στροφή του στροφάλου σε έναν τετράχρονο V8;",
+"answer": "4",
+"checked": false
+}
+]

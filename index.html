@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gearhead</title>
 <meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone. The look is a dark studio in black, white and red with photorealistic 3D renders of a red sports car and of engine layouts; the logo is a red car on black with a white question mark as its badge.">
-<link rel="icon" href="icon.svg">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#09090a;--ink:#f4f4f5;--mut:#a3a3a9;--line:#29292d;--up:#141416;--red:#d9121a;--hot:#ff3a3a;--ok:#2fbf71}
@@ -21,12 +21,10 @@ svg,img{display:block;width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><main id="app"></main>
 <style>
-.brand{display:flex;align-items:center;gap:12px}
-.brand svg{width:44px;flex:none}
-.brand h1{font-size:27px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.hero h1{font-size:34px;letter-spacing:-.035em;text-align:center;padding-top:4px}
 .photo{display:block;width:calc(100% + 36px);max-width:none;margin:0 -18px;height:auto}
-.hero .photo{margin-top:10px;margin-bottom:-4px}
-.hero p{position:relative;margin:0 0 20px;color:#cfcfd4}
+.hero .photo{margin-top:2px;margin-bottom:6px}
+.hero p{position:relative;text-align:center;margin:0 0 20px;color:#cfcfd4}
 .lab{font-weight:600;margin:30px 0 4px}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
 .seg button{padding:12px 2px;color:var(--mut);border-radius:0;margin-bottom:-1px;border-bottom:2px solid transparent}
@@ -45,13 +43,17 @@ svg,img{display:block;width:100%}
 .note{font-size:15px;margin-top:12px;color:var(--mut)}.note a{color:inherit}.cats+.note{font-size:13px;margin-top:26px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mut);min-height:48px}
 .top button{padding:8px 0;min-width:48px;text-align:left}.top button:hover{color:#fff}
-.dash{display:grid;grid-template-columns:auto 1fr auto;column-gap:14px;align-items:end;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:20px}
-.lights{grid-column:1/-1;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin-bottom:18px}
-.lights i{height:10px;background:#212125;border-radius:1px}
+.dash{position:relative;margin:0 auto 16px;max-width:440px}
+.lights{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin-bottom:2px}
+.lights i{height:9px;background:#212125;border-radius:1px}
 .lights .l0{background:#f4f4f5}.lights .l1{background:#ff8a7a}.lights .l2{background:#ff2a2a;box-shadow:0 0 12px #ff2a2a99}
-.dash .gear{font-weight:300;font-size:62px;line-height:.8;letter-spacing:-.04em}
-.dash span{font-size:14px;line-height:1.35;color:var(--mut)}
-.dash b{font-size:30px;font-weight:500;line-height:.9;font-variant-numeric:tabular-nums}
+.tach{width:100%;font-family:Geologica,system-ui,sans-serif}
+.tach text{fill:#fff;text-anchor:middle;font-variant-numeric:tabular-nums}
+.tach .cap{fill:var(--mut);font-size:12.5px}
+.ends{position:absolute;inset:21px 0 auto;display:flex;justify-content:space-between;pointer-events:none;font-size:13px;line-height:1.3;color:var(--mut)}.ends span+span{text-align:right}.ends b{display:block;font-size:25px;line-height:1.05;font-weight:500;color:#fff;font-variant-numeric:tabular-nums}
+.tach{margin:auto}.hasp .dash{margin-bottom:6px}.hasp .tach{max-width:285px}.hasp .pic{aspect-ratio:1.9}
+.hot #dial{animation:pulse .5s infinite alternate}@keyframes pulse{to{filter:brightness(1.7)}}
+.up #gear{animation:shift .45s cubic-bezier(.2,.9,.3,1)}@keyframes shift{from{transform:translateY(34px);opacity:0}}
 .card h2{font-size:clamp(22px,6vw,29px);font-weight:500}
 .meta{font-size:14px;margin-bottom:8px;color:var(--mut)}
 .pic{width:100%;aspect-ratio:3/2;object-fit:contain;margin:6px 0 0;background:radial-gradient(closest-side,#1d1d21,transparent)}
@@ -81,14 +83,16 @@ try{Object.assign(P,JSON.parse(localStorage.getItem("redline1")||"{}"))}catch{}
 const save=()=>{try{localStorage.setItem("redline1",JSON.stringify(P))}catch{}};
 let G=null,raf=0,t0=0;
 const nf=n=>n.toLocaleString("el-GR"),shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const MARK=`<svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#111214"/><g transform="translate(8.500 8.900) scale(.83)"><path d="M9 66H26V82Q26 86 22 86H13Q9 86 9 82ZM91 66H74V82Q74 86 78 86H87Q91 86 91 82Z" fill="#6d7076"/>
-<path d="M20 34L9 31Q6 30.500 6 33.500V35Q6 38 9 38H18ZM80 34L91 31Q94 30.500 94 33.500V35Q94 38 91 38H82Z" fill="#e8141c"/>
-<path d="M27 19Q29.500 13 37 13H63Q70.500 13 73 19L82 38Q95 41 96 51L97.500 69Q97.500 77 90 77H10Q2.500 77 2.500 69L4 51Q5 41 18 38Z" fill="#e8141c"/>
-<path d="M33 21.500Q34 19 37 19H63Q66 19 67 21.500L73.500 35Q50 31 26.500 35Z" fill="#111214"/>
-<path d="M8 46Q21 47 32 53Q31 58 26 58.500L13 57Q8.500 56 8 52ZM92 46Q79 47 68 53Q69 58 74 58.500L87 57Q91.500 56 92 52Z" fill="#fff"/>
-<path d="M24 65.500H76L71 72H29Z" fill="#111214"/><g transform="translate(50 48.6) scale(0.76)"><path d="M-7.500 -5.500A7.500 7.500 0 1 1 3.800 1C1 2.700 0 4 0 7" fill="none" stroke="#fff" stroke-width="5"/><circle cx="0" cy="13" r="3.100" fill="#fff"/></g></g></svg>`;
+// στροφόμετρο: η βελόνα δείχνει τον χρόνο, κόκκινη ζώνη τα τελευταία 4 δευτερόλεπτα
+const CX=200,CY=182,ang=v=>(-196+v*212)*Math.PI/180,pt=(v,r)=>(CX+r*Math.cos(ang(v))).toFixed(1)+" "+(CY+r*Math.sin(ang(v))).toFixed(1),arc=(a,b,r)=>`M${pt(a,r)}A${r} ${r} 0 ${(b-a)*212>180?1:0} 1 ${pt(b,r)}`;
+const DIAL=(()=>{let t="";for(let i=0;i<=50;i++){const v=i/50,big=i%5==0,h=v>=.8;t+=`<path d="M${pt(v,164)}L${pt(v,big?144:155)}" stroke="${h?"#ff3a3a":big?"#fff":"#8b8b92"}" stroke-width="${big?3.4:1.5}"/>`;if(big){const[x,y]=pt(v,125).split(" ");t+=`<text x="${x}" y="${+y+6.5}" font-size="19" font-weight="500" style="fill:${h?"#ff4a4a":"#fff"}">${i/5}</text>`}}
+return`<defs><radialGradient id="face" gradientUnits="userSpaceOnUse" cx="200" cy="182" r="180"><stop offset="0" stop-color="#050506"/><stop offset=".55" stop-color="#0d0d0f"/><stop offset=".9" stop-color="#1d1d21"/><stop offset="1" stop-color="#0c0c0e"/></radialGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f4"/><stop offset=".35" stop-color="#6b6b72"/><stop offset="1" stop-color="#1a1a1d"/></linearGradient><radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="200" cy="182" r="166"><stop offset=".56" stop-color="#ff1a22" stop-opacity="0"/><stop offset="1" stop-color="#ff1a22" stop-opacity=".5"/></radialGradient><linearGradient id="ndl" gradientUnits="userSpaceOnUse" x1="280" x2="365" y1="0" y2="0"><stop offset="0" stop-color="#ff2a2a" stop-opacity="0"/><stop offset=".45" stop-color="#ff2a2a"/><stop offset="1" stop-color="#ffd9d2"/></linearGradient><filter id="bl" x="-50%" y="-400%" width="200%" height="900%"><feGaussianBlur stdDeviation="4"/></filter><clipPath id="cp"><path d="M0 0H400V236H0Z"/></clipPath></defs>
+<g clip-path="url(#cp)"><circle cx="200" cy="182" r="176" fill="url(#face)" stroke="url(#rim)" stroke-width="3"/><circle cx="200" cy="182" r="171" fill="none" stroke="#000" stroke-width="4"/></g><path d="${arc(.8,1,160)}" fill="none" stroke="#c40f17" stroke-width="9"/>${t}<circle cx="200" cy="182" r="88" fill="#070708" stroke="#2c2c31" stroke-width="1.5"/>`})();
+const wedge=v=>v<.004?"":`M${pt(0,166)}A166 166 0 ${v*212>180?1:0} 1 ${pt(v,166)}L${pt(v,92)}A92 92 0 ${v*212>180?1:0} 0 ${pt(0,92)}Z`,rot=v=>`rotate(${(-196+v*212).toFixed(2)} 200 182)`,sec=v=>Math.max(0,SEC*(1-v)).toFixed(1).replace(".",",");
+const tach=(v,g,p)=>`<svg class="tach" viewBox="0 0 400 237" role="img" aria-label="Στροφόμετρο χρόνου, ταχύτητα ${g}, ${nf(p)} πόντοι"><g id="dial">${DIAL}</g><path id="wedge" d="${wedge(v)}" fill="url(#glow)"/><g id="needle" transform="${rot(v)}"><path d="M288 182H362" stroke="#ff2a2a" stroke-width="9" filter="url(#bl)" opacity=".8"/><path d="M280 178.500L365 180.700V183.300L280 185.500Z" fill="url(#ndl)"/></g>
+<text class="cap" x="200" y="124">ταχύτητα</text><text id="gear" x="200" y="198" font-size="88" font-weight="500" letter-spacing="-3">${g}</text><text x="200" y="224" font-size="16" style="fill:#ff5a5a" font-weight="500">πόντοι ×${g}</text></svg><div class="ends"><span><b id="sec">${sec(v)}</b>δευτ.</span><span><b>${nf(p)}</b>πόντοι</span></div>`;
 // φωτορεαλιστικές εικόνες (Blender)
-const photo=(n,a)=>`<img class="photo" src="img/${n}.webp" width="1400" height="${n=="car"?630:660}" alt="${a}">`,engine=p=>`<img class="pic" src="img/${p}.webp" alt="Τρισδιάστατη απεικόνιση κινητήρα">`;
+const photo=(n,a)=>`<img class="photo" src="img/${n}.webp" width="${n=="logo"?944:1400}" height="${n=="logo"?520:660}" alt="${a}">`,engine=p=>`<img class="pic" src="img/${p}.webp" alt="Τρισδιάστατη απεικόνιση κινητήρα">`;
 const lit=v=>Math.min(15,Math.ceil(v*15)),lights=v=>Array.from({length:15},(_,i)=>`<i class="${i<lit(v)?"l"+(i<7?0:i<12?1:2):""}"></i>`).join("");
 function pick(n,used=[]){const lv=P.lev,all=Object.values(Q).filter(q=>(P.cat=="all"||q.c==P.cat)&&(lv=="easy"?q.d<3:lv=="pro"?q.d>1:1)&&!used.includes(q.id));
 const rank=q=>P.seen.lastIndexOf(q.id);let pool=shuf(all).sort((a,b)=>rank(a)-rank(b));
@@ -108,9 +112,9 @@ save();draw();const n=document.getElementById("next");n.focus({preventScroll:tru
 function next(){if(G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3)){G.scr="end";if(G.mode!="duo"){const k=G.mode+"-"+G.cat+"-"+G.lev;G.rec=G.pts[0]>(P.best[k]||0);if(G.rec)P.best[k]=G.pts[0];save()}}
 else{G.i++;load();G.scr=G.mode=="duo"?"pass":"q"}draw();scrollTo(0,0)}
 let shown=-1;function tick(){const e=(performance.now()-t0)/1000,n=document.getElementById("lights");if(!G||G.scr!="q"||G.pick!==null||!n)return;
-if(e>=SEC)return answer("");const k=lit(e/SEC);if(k!=shown){shown=k;n.innerHTML=lights(e/SEC)}raf=requestAnimationFrame(tick)}
+if(e>=SEC)return answer("");const v=e/SEC,k=lit(v),el=i=>document.getElementById(i);el("needle").setAttribute("transform",rot(v));el("wedge").setAttribute("d",wedge(v));el("sec").textContent=sec(v);n.parentNode.classList.toggle("hot",v>.8);if(k!=shown){shown=k;n.innerHTML=lights(e/SEC)}raf=requestAnimationFrame(tick)}
 function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);const n=l.filter(q=>P.ok[q.id]).length;return`<small>${n} / ${l.length}</small><i style="width:${(100*n/l.length).toFixed(1)}%"></i>`},b=P.best[P.mode+"-"+P.cat+"-"+P.lev];
-app.innerHTML=`<section class="hero"><div class="brand">${MARK}<h1>Gearhead</h1></div>${photo("car","Κόκκινο σπορ αυτοκίνητο σε σκούρο στούντιο")}<p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
+app.innerHTML=`<section class="hero"><h1>Gearhead</h1>${photo("logo","Κόκκινο σπορ αυτοκίνητο από μπροστά, με ένα λευκό ερωτηματικό στη θέση του σήματος")}<p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
 <button class="go" data-a="go">Ξεκίνα</button>${b&&P.mode!="duo"?`<p class="note">Ρεκόρ σου εδώ: ${nf(b)} πόντοι</p>`:""}
 <p class="lab">Παιχνίδι</p><div class="seg">${Object.entries(MODES).map(([k,v])=>`<button data-mode="${k}" aria-pressed="${P.mode==k}" class="${P.mode==k?"on":""}">${v[0]}</button>`).join("")}</div><p class="note">${MODES[P.mode][1]}</p>
 ${P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:""}
@@ -123,7 +127,7 @@ if(duo){const d=G.pts[0]-G.pts[1];h=`<h1>${d?"Νίκη για "+esc(G.names[d>0?
 else{const r=G.right[0]/tot,t=G.mode=="end"?"Τέλος αγώνα":r==1?"Απόλυτος γύρος":r>=.8?"Στο βάθρο":r>=.5?"Καλός ρυθμός":"Πίσω στα πιτς";h=`<h1>${t}</h1><div class="big">${nf(G.pts[0])}</div><p>πόντοι, με ${G.right[0]} σωστές στις ${tot}${G.rec?". Νέο ρεκόρ!":""}</p>`}
 app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}${h}<div class="acts"><button class="go" data-a="go">Παίξε ξανά</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button><button class="line" data-a="copy">Αντιγραφή αποτελέσματος</button></div>${G.miss.length?`<div class="card miss"><h2>Όσα ξέφυγαν</h2><ul>${G.miss.map(([i])=>`<li>${Q[i].q}${Q[i].p?engine(Q[i].p):""}<strong>${Q[i].a}</strong>${Q[i].w}</li>`).join("")}</ul></div>`:""}</section>`;return}
 const done=G.pick!==null,last=G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3);
-app.innerHTML=`<section class="play"><div class="top"><button data-a="quit">Έξοδος</button><span>${duo?esc(G.names[w]):G.mode=="end"?"Λάθη "+G.miss.length+" από 3":(G.i+1)+" από "+G.ids.length}</span></div><div class="dash"><div class="lights" id="lights" role="img" aria-label="Φώτα χρόνου">${lights((G.el||0)/SEC)}</div><div class="gear">${G.gear[w]}</div><span>ταχύτητα<br>πόντοι ×${G.gear[w]}</span><b>${nf(G.pts[w])}</b></div>
+app.innerHTML=`<section class="play${q.p?" hasp":""}${done&&G.got?" up":""}"><div class="top"><button data-a="quit">Έξοδος</button><span>${duo?esc(G.names[w]):G.mode=="end"?"Λάθη "+G.miss.length+" από 3":(G.i+1)+" από "+G.ids.length}</span></div><div class="dash"><div class="lights" id="lights" role="img" aria-label="Φώτα χρόνου">${lights((G.el||0)/SEC)}</div>${tach((G.el||0)/SEC,G.gear[w],G.pts[w])}</div>
 <div class="card"><p class="meta">${CATS[q.c]}, ${DN[q.d].toLowerCase()}</p><h2>${q.q}</h2>${q.p?engine(q.p):""}<div class="ans">${G.opts.map((o,i)=>{const c=done?o===q.a?"ok":o===G.pick?"no":"":"";return`<button data-o="${i}" class="${c}" ${done?"disabled":""}>${o}${c?`<span>${c=="ok"?"Σωστό":"Λάθος"}</span>`:""}</button>`}).join("")}</div>
 ${done?`<div class="why" role="status"><b>${G.got?"+"+nf(G.got)+" πόντοι":G.pick===""?"Τέλος χρόνου":"Πίσω στην 1η ταχύτητα"}</b>${q.w}</div><button class="go" id="next" data-a="next">${last?"Αποτέλεσμα":"Επόμενη"}</button>`:""}</div></section>`;
 if(!done){t0=performance.now()-(G.el||0)*1000;raf=requestAnimationFrame(tick)}}

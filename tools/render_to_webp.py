@@ -1,7 +1,7 @@
 from PIL import Image
 import numpy as np,os
 d='/home/claude/gearhead/img/';os.makedirs(d,exist_ok=True)
-for s,n,(y0,y1,f) in (('front','car',(110,740,560)),('rear','rear',(130,790,620))):
+for s,n,(y0,y1,f) in (('rear','rear',(130,790,620)),):
     a=np.asarray(Image.open(f'/tmp/r/F_{s}.png').convert('RGB')).astype(float)[y0:y1]
     y=np.arange(y0,y1)[:,None,None];a*=np.clip((y1-y)/(y1-f),0,1)**1.3
     if n=='car':

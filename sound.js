@@ -1,6 +1,6 @@
 // Ήχος V8 που συντίθεται στον browser: παλμοί καύσης, σωλήνες εξαγωγής, συντονισμοί. Χωρίς αρχεία ήχου.
 const SND=(()=>{
-let ctx,out,eng,lp,src=[],on=true,cur=1000,hold=0,last=0,timers=[];
+let ctx,out,eng,fxb,lp,src=[],on=true,cur=1000,hold=0,last=0,timers=[];
 const BASE=[1400,3300,6400];
 function loop(c,rpm,cycles){ // κλειστή λούπα: τα φίλτρα κάνουν δύο γύρους, κρατάμε τον δεύτερο
   const sr=c.sampleRate,cyc=sr*120/rpm,n=Math.round(cyc*cycles),x=[new Float32Array(n),new Float32Array(n)];
@@ -18,16 +18,16 @@ function loop(c,rpm,cycles){ // κλειστή λούπα: τα φίλτρα κ�
   const buf=c.createBuffer(1,n,sr),o=buf.getChannelData(0);for(let s=0;s<n;s++)o[s]=Math.tanh((y[s]-m)/e*1.35)*.5;return buf}
 function build(c){ctx=c;src=[];cur=1000;
   const comp=c.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=5;out=c.createGain();out.gain.value=on?.8:0;out.connect(comp).connect(c.destination);
-  eng=c.createGain();eng.gain.value=0;lp=c.createBiquadFilter();lp.type="lowpass";lp.frequency.value=1200;lp.Q.value=.6;
+  fxb=c.createGain();fxb.connect(out);eng=c.createGain();eng.gain.value=0;lp=c.createBiquadFilter();lp.type="lowpass";lp.frequency.value=1200;lp.Q.value=.6;
   const hp=c.createBiquadFilter();hp.type="highpass";hp.frequency.value=48;lp.connect(hp).connect(eng).connect(out);
   BASE.forEach((r,i)=>{const s=c.createBufferSource(),g=c.createGain();s.buffer=loop(c,r,[12,26,48][i]);s.loop=true;g.gain.value=0;s.connect(g).connect(lp);s.start();src.push([s,g])})}
 function rpm(r,tc=.05,t=ctx.currentTime){cur=r;const u=(a,b)=>Math.min(1,Math.max(0,(r-a)/(b-a))),m1=u(1900,2900),m2=u(4300,5600);
   [Math.cos(m1*Math.PI/2),Math.sin(m1*Math.PI/2)*Math.cos(m2*Math.PI/2),Math.sin(m2*Math.PI/2)].forEach((w,i)=>{src[i][1].gain.setTargetAtTime(w,t,tc);src[i][0].playbackRate.setTargetAtTime(r/BASE[i],t,tc)});
   lp.frequency.setTargetAtTime(1500+r*1.05,t,tc)}
 const vol=(v,tc,t=ctx.currentTime)=>eng.gain.setTargetAtTime(v,t,tc);
-function clear(){timers.forEach(clearTimeout);timers=[];const t=ctx.currentTime;for(const p of[eng.gain,lp.frequency,...src.flatMap(([s,g])=>[g.gain,s.playbackRate])]){const v=p.value;p.cancelScheduledValues(t);p.setValueAtTime(v,t)}}
-function burst(t,f,q,len,g){const n=ctx.sampleRate*len|0,b=ctx.createBuffer(1,n,ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.exp(-6*i/n);
-  const s=ctx.createBufferSource(),bp=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=b;bp.type="bandpass";bp.frequency.value=f;bp.Q.value=q;a.gain.value=g;s.connect(bp).connect(a).connect(out);s.start(t)}
+function clear(){fxb.gain.cancelScheduledValues(ctx.currentTime);fxb.gain.setTargetAtTime(0,ctx.currentTime,.03);fxb=ctx.createGain();fxb.connect(out);timers.forEach(clearTimeout);timers=[];const t=ctx.currentTime;for(const p of[eng.gain,lp.frequency,...src.flatMap(([s,g])=>[g.gain,s.playbackRate])]){const v=p.value;p.cancelScheduledValues(t);p.setValueAtTime(v,t)}}
+function burst(t,f,q,len,g,to=out){const n=ctx.sampleRate*len|0,b=ctx.createBuffer(1,n,ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.exp(-6*i/n);
+  const s=ctx.createBufferSource(),bp=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=b;bp.type="bandpass";bp.frequency.value=f;bp.Q.value=q;a.gain.value=g;s.connect(bp).connect(a).connect(to);s.start(t)}
 const pop=(t,g)=>{burst(t,150+Math.random()*90,.7,.13,g*2.2);burst(t,900+Math.random()*700,.8,.05,g)};
 const ready=()=>ctx&&(ctx.state=="running"||ctx.offline);
 const api={
@@ -46,6 +46,21 @@ const api={
   down(){if(!ready())return;clear();hold=0;const t=ctx.currentTime;rpm(900,.42);vol(.3,.12);[.16,.27,.33,.49,.62].forEach((d,i)=>pop(t+d+Math.random()*.03,.75-.1*i));vol(0,.28,t+.8)},
   // τέλος χρόνου: χτυπάει στον κόφτη και σβήνει
   limit(){if(!ready())return;clear();hold=0;const t=ctx.currentTime;rpm(8900,.02);for(let i=0;i<9;i++){vol(.08,.008,t+i*.075);vol(.62,.008,t+i*.075+.038)}pop(t+.7,.8);rpm(850,.35,t+.7);vol(0,.3,t+.95)},
+  // drift: κινητήρας ψηλά, λάστιχα που στριγκλίζουν, σταμάτημα στα 3,3 δευτερόλεπτα (ίδιος χρόνος με το βίντεο)
+  drift(from=0){if(!ready())return;clear();hold=1e9;const now=ctx.currentTime+.02,t=now-from,E=3.3,A=x=>Math.max(now,t+x);
+    const pl=(p,pts)=>{let v0=pts[0][1];pts.forEach(([x,v],i)=>{if(x<=from&&pts[i+1]){const[x1,v1]=pts[i+1];v0=x1>from?v+(v1-v)*(from-x)/(x1-x):v0}});p.setValueAtTime(from?0:v0,now);if(from)p.linearRampToValueAtTime(v0,now+.07);pts.forEach(([x,v])=>{if(x>from+.08)p.linearRampToValueAtTime(v,t+x)})};
+    const R=[[0,5200],[.3,6900],[.7,6100],[1.05,7200],[1.5,6300],[1.95,6800],[2.35,5200],[2.7,3600],[3.05,1900],[3.4,1150]].filter(([x],i,l)=>!l[i+1]||l[i+1][0]>from);R.forEach(([x,r],i)=>rpm(r,i?.11:.03,A(x)));vol(.42,.06,now);vol(.3,.25,A(2.5));vol(.22,.2,A(3.3));vol(0,.45,t+4.3);
+    const len=E+.5-from,n=ctx.sampleRate*len|0,nb=ctx.createBuffer(1,n,ctx.sampleRate),d=nb.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;
+    const bus=ctx.createGain(),sh=ctx.createWaveShaper(),cv=new Float32Array(257);for(let i=0;i<257;i++)cv[i]=Math.tanh((i-128)/128*2.6);sh.curve=cv;sh.connect(bus).connect(fxb);
+    // στρίγκλισμα: κύματα όσο γλιστρά, κορύφωση στο φρενάρισμα
+    pl(bus.gain,[[0,0],[.12,.17],[.5,.12],[.8,.2],[1.25,.13],[1.6,.21],[2.1,.15],[2.55,.24],[3.05,.27],[3.26,.2],[3.36,0]]);
+    const wob=(node,amt,rate)=>{const m=ctx.createBuffer(1,64,3000),w=m.getChannelData(0);for(let i=0;i<64;i++)w[i]=Math.random()*2-1;const s=ctx.createBufferSource(),a=ctx.createGain(),f=ctx.createBiquadFilter();s.buffer=m;s.loop=true;s.playbackRate.value=rate/3000;f.type="lowpass";f.frequency.value=rate;a.gain.value=amt;s.connect(f).connect(a).connect(node);s.start(now);s.stop(now+len)};
+    [[905,.34],[1128,.26],[1496,.17],[2240,.07]].forEach(([f,v],i)=>{const o=ctx.createOscillator(),a=ctx.createGain(),q=o.frequency;o.type=i%2?"triangle":"sawtooth";q.setValueAtTime(f*1.02,now);if(from<2.2)q.linearRampToValueAtTime(f*1.08,t+2.6);q.exponentialRampToValueAtTime(f*.74,t+3.34);
+      wob(o.detune,38,34+i*9);a.gain.value=v;wob(a.gain,v*.7,19+i*7);o.connect(a).connect(sh);o.start(now);o.stop(now+len)});
+    [[1050,5,1.1],[2500,2.2,.32]].forEach(([f,q,v])=>{const s=ctx.createBufferSource(),b=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=nb;b.type="bandpass";b.frequency.value=f;b.Q.value=q;a.gain.value=v;s.connect(b).connect(a).connect(sh);s.start(now)});
+    const s=ctx.createBufferSource(),b=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=nb;b.type="lowpass";b.frequency.value=320;pl(a.gain,[[0,0],[.2,.3],[2.6,.22],[3.35,0]]);s.connect(b).connect(a).connect(fxb);s.start(now);burst(t+3.33,95,.8,.22,1.1,fxb)},
+  // εισαγωγή: στροφές στα κόκκινα φώτα, εκκίνηση στα 1,25 δευτ., περνά δίπλα σου στα 2,3
+  launch(){if(!on)return;api.unlock();setTimeout(()=>{if(!ready())return;clear();hold=1e9;const t=ctx.currentTime;vol(.3,.1,t);rpm(4300,.12,t+.1);rpm(5200,.08,t+.7);vol(.65,.05,t+1.05);rpm(4200,.03,t+1.05);rpm(8600,.4,t+1.15);rpm(5600,.09,t+2.1);vol(0,.22,t+2.15)},60)},
   stop(){if(!ctx)return;clear();vol(0,.08)}};
 document.addEventListener("visibilitychange",()=>{if(ctx&&!ctx.offline)document.hidden?ctx.suspend():on&&ctx.resume()});
 return api})();

@@ -1,6 +1,7 @@
 <!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gearhead</title>
-<meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone. The look is a dark studio in black, white and red with photorealistic 3D renders of a red sports car and of engine layouts; the logo is a red car on black with a white question mark as its badge.">
+<meta name="description" content="560 ερωτήσεις για αυτοκίνητα. Απάντησε πριν χτυπήσει κόκκινο."><meta property="og:title" content="Gearhead"><meta property="og:description" content="560 ερωτήσεις για αυτοκίνητα. Απάντησε πριν χτυπήσει κόκκινο."><meta property="og:type" content="website"><meta property="og:url" content="https://arkton-gr.github.io/Gearhead/"><meta property="og:image" content="https://arkton-gr.github.io/Gearhead/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Greek car trivia quiz game. The player answers multiple-choice questions on engines, engine layouts, technology, racing, history, models and performance before a row of shift lights fills up. Correct streaks shift up gears and multiply points. Has a ten-question race, an endurance mode with three lives and a two-player duel on one phone, plus a challenge link that sends a friend the same ten questions. The look is a dark studio in black, white and red with photorealistic 3D renders of a red sports car and of engine layouts; the logo is a red car on black with a white question mark as its badge.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icon-180.png">
@@ -76,6 +77,7 @@ svg,img{display:block;width:100%}
 .duo{display:grid;grid-template-columns:1fr 1fr;margin:22px 0;border-block:1px solid var(--line)}.duo div{padding:18px 8px;color:var(--mut)}.duo div+div{border-left:1px solid var(--line)}.duo .win{color:#fff;box-shadow:inset 0 -2px var(--red)}
 .duo b{display:block;font-size:42px;font-weight:300;line-height:1.25;letter-spacing:-.03em}
 .acts{display:grid;gap:10px;margin:24px 0}
+.sub{color:var(--mut);margin-top:14px!important;text-wrap:balance}.chal{border:1px solid var(--line);background:var(--up);border-radius:4px;padding:20px 18px 18px;margin:28px 0 0;text-align:left}.chal h2{font-size:21px}.chal p{color:var(--mut);margin-top:6px}.chal .line{margin-top:10px;background:#f4f4f5;color:#111;border:0;font-weight:600}.chal .line:hover{background:#fff}.names.one{display:block}.names.one input{background:var(--bg)}.cp{width:100%;margin-top:10px;background:var(--bg);color:#fff;border:1px solid #3a3a3f;border-radius:4px;padding:12px;font:400 16px/1.4 Geologica,sans-serif}.why .vs{margin-top:12px;color:var(--mut)}.why .vs b{display:inline;font-size:16px;margin:0}
 .miss{text-align:left;margin-top:34px}.miss h2{font-weight:600!important}.miss li{padding:16px 0;border-top:1px solid var(--line);color:#cfcfd4}.miss ul{list-style:none;margin:14px 0 0;padding:0}.miss .pic{max-width:260px}.miss strong{display:block;color:#fff;font-weight:600}
 </style>
 <script src="questions.js"></script>
@@ -86,11 +88,23 @@ const MODES={race:["Αγώνας","10 ερωτήσεις, από τις εύκο
 const LEV={easy:"Χαλαρά",mid:"Κανονικά",pro:"Ειδικός"},DN=["","Εύκολη","Μέτρια","Δύσκολη"],SEC=20;
 const Q={};for(const c in BANK)for(const r of BANK[c]){const k=c+r[1]+r[2]+(r[7]||"");let h=5381;for(const x of k)h=(h*33^x.charCodeAt())>>>0;const id=c+h.toString(36);Q[id]={id,c,d:r[0],q:r[1],a:r[2],o:r.slice(2,6),w:r[6],p:r[7]}}
 const app=document.getElementById("app"),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-let P={mode:"race",cat:"all",lev:"mid",n1:"",n2:"",snd:true,best:{},ok:{},seen:[]};
+let P={mode:"race",cat:"all",lev:"mid",n1:"",n2:"",me:"",snd:true,best:{},ok:{},seen:[]};
 try{Object.assign(P,JSON.parse(localStorage.getItem("redline1")||"{}"))}catch{}
 const save=()=>{try{localStorage.setItem("redline1",JSON.stringify(P))}catch{}};
 SND.set(P.snd);
 const snd=()=>`<button class="snd" data-a="snd" aria-pressed="${P.snd}" aria-label="Ήχος"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500V14.500H7.500L12 18.500V5.500L7.500 9.500Z"/><path class="w" d="M15.500 9Q17.500 12 15.500 15M18.300 6.500Q21.800 12 18.300 17.500"/><path class="x" d="M16 9.500L21 14.500M21 9.500L16 14.500"/></svg></button>`;
+// πρόκληση με link: οι ερωτήσεις και το σκορ γράφονται μέσα στη διεύθυνση, χωρίς server
+const HOME="https://arkton-gr.github.io/Gearhead/",ST=Object.fromEntries(Object.values(Q).map(q=>[q.id.slice(q.c.length),q.id]));
+const pack=o=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const unpack=t=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt())));
+const chLink=n=>(SITE?location.origin+location.pathname:HOME)+"#c="+pack([1,n,G.right[0],G.cat,G.lev,G.ids.map(i=>i.slice(Q[i].c.length)).join("."),G.log])+"&z";
+function chRead(){const m=/^#c=([\w-]+)/.exec(location.hash);if(!m)return null;try{const[v,n,k,c,l,ids,g]=unpack(m[1]),q=ids.split(".").map(i=>ST[i]);
+if(v!==1||!CATS[c]||!LEV[l]||g.length!=q.length||!q.length||q.length>20||!g.every(x=>Number.isInteger(x)&&x>=0&&x<=2400)||!Number.isInteger(k)||k<0||k>q.length)return{bad:1};
+if(!q.every(Boolean))return{bad:1};return{n:String(n).trim().slice(0,14)||"Αντίπαλος",k,c,l,q,g,p:g.reduce((a,b)=>a+b,0)}}catch{return{bad:1}}}
+const chClear=()=>{CH=null;if(location.hash)history.replaceState(null,"",location.pathname+location.search)};
+async function send(b,text,url){if(navigator.share&&matchMedia("(pointer:coarse)").matches)try{await navigator.share({text,url});return}catch(e){if(e.name=="AbortError")return}
+const all=text+" "+url;try{await navigator.clipboard.writeText(all);b.textContent="Αντιγράφηκε. Επικόλλησέ το σε μήνυμα"}catch{let t=document.getElementById("cp");if(!t){b.insertAdjacentHTML("afterend",`<textarea id="cp" class="cp" readonly rows="4" aria-label="Κείμενο πρόκλησης"></textarea>`);t=document.getElementById("cp")}t.value=all;t.focus();t.select();b.textContent="Αντίγραψε το κείμενο από κάτω"}}
+let CH=null;
 // εγκατάσταση ως εφαρμογή (μόνο στο δικό μας site)
 const SITE=/\.github\.io$|^localhost$/.test(location.hostname),APP=matchMedia("(display-mode:standalone)").matches||navigator.standalone===true,IOS=/iPhone|iPad/.test(navigator.userAgent)||navigator.platform=="MacIntel"&&navigator.maxTouchPoints>1;
 let ask=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;if(!G)home()});addEventListener("appinstalled",()=>{ask=null;if(!G)home()});
@@ -115,7 +129,10 @@ if(lv!="mid"||n<5){return pool.slice(0,n)}
 const out=[];for(const[d,c]of[[1,Math.round(n*.3)],[2,Math.round(n*.4)],[3,n]])out.push(...pool.filter(q=>q.d==d).slice(0,Math.min(c,n-out.length)));
 for(const q of pool)if(out.length<n&&!out.includes(q))out.push(q);return out}
 function begin(){const m=P.mode,qs=(m=="end"?shuf(pick(999)).sort((a,b)=>P.seen.lastIndexOf(a.id)-P.seen.lastIndexOf(b.id)):pick(10)).sort((a,b)=>m=="end"?0:a.d-b.d);
-G={mode:m,cat:P.cat,lev:P.lev,ids:qs.map(q=>q.id),i:0,pts:[0,0],gear:[1,1],right:[0,0],miss:[],names:[P.n1.trim()||"Παίκτης 1",P.n2.trim()||"Παίκτης 2"],scr:"q"};
+G={mode:m,cat:P.cat,lev:P.lev,ids:qs.map(q=>q.id),i:0,pts:[0,0],gear:[1,1],right:[0,0],miss:[],names:[P.n1.trim()||"Παίκτης 1",P.n2.trim()||"Παίκτης 2"],scr:"q",log:[]};
+start()}
+function accept(){const c=CH;G={mode:"race",cat:c.c,lev:c.l,ids:[...c.q],i:0,pts:[0,0],gear:[1,1],right:[0,0],miss:[],names:["",""],scr:"q",log:[],ch:c};start()}
+function start(){const m=G.mode;
 G.ids.slice(0,30).forEach(i=>{if(Q[i].p)new Image().src=`img/${Q[i].p}.webp`});if(m=="duo")G.scr="pass";load();draw()}
 function load(){const q=Q[G.ids[G.i]],num=q.o.every(x=>/^[\d.,]+( km\/h| km| λίτρα)?$/.test(x)),v=x=>/^\d+\.\d{3}$/.test(x)?+x.replace(".",""):parseFloat(x.replace(",","."));
 G.opts=num?[...q.o].sort((a,b)=>v(a)-v(b)):shuf(q.o);G.pick=null;G.el=0}
@@ -123,8 +140,9 @@ const who=()=>G.mode=="duo"?G.i%2:0;
 function answer(x){if(G.pick!==null)return;cancelAnimationFrame(raf);const q=Q[G.ids[G.i]],w=who();G.el=Math.min(SEC,(performance.now()-t0)/1000);G.pick=x;P.seen=P.seen.filter(i=>i!=q.id).concat(q.id);
 if(x===q.a){G.got=Math.round((q.d*100+100*(1-G.el/SEC))*G.gear[w]/10)*10;G.pts[w]+=G.got;G.right[w]++;G.gear[w]=Math.min(6,G.gear[w]+1);P.ok[q.id]=1}
 else{G.got=0;G.gear[w]=1;G.miss.push([q.id,x])}
+(G.log||=[]).push(G.got);
 SND[x===q.a?"up":x===""?"limit":"down"]();save();draw();const n=document.getElementById("next");n.focus({preventScroll:true});n.scrollIntoView({block:"nearest",behavior:"smooth"})}
-function next(){if(G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3)){G.scr="end";if(G.mode!="duo"){const k=G.mode+"-"+G.cat+"-"+G.lev;G.rec=G.pts[0]>(P.best[k]||0);if(G.rec)P.best[k]=G.pts[0];save()}}
+function next(){if(G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3)){G.scr="end";if(G.ch)chClear();else if(G.mode!="duo"){const k=G.mode+"-"+G.cat+"-"+G.lev;G.rec=G.pts[0]>(P.best[k]||0);if(G.rec)P.best[k]=G.pts[0];save()}}
 else{G.i++;load();G.scr=G.mode=="duo"?"pass":"q"}draw();scrollTo(0,0)}
 let shown=-1;function tick(){const e=(performance.now()-t0)/1000,n=document.getElementById("lights");if(!G||G.scr!="q"||G.pick!==null||!n)return;
 if(e>=SEC)return answer("");const v=e/SEC;SND.run(v);const k=lit(v),el=i=>document.getElementById(i);el("needle").setAttribute("transform",rot(v));el("wedge").setAttribute("d",wedge(v));el("sec").textContent=sec(v);n.parentNode.classList.toggle("hot",v>.8);if(k!=shown){shown=k;n.innerHTML=lights(e/SEC)}raf=requestAnimationFrame(tick)}
@@ -135,27 +153,37 @@ app.innerHTML=`<section class="hero">${snd()}<h1>Gearhead</h1>${photo("logo","Κ
 ${P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:""}
 <p class="lab">Δυσκολία</p><div class="seg">${Object.entries(LEV).map(([k,v])=>`<button data-lev="${k}" aria-pressed="${P.lev==k}" class="${P.lev==k?"on":""}">${v}</button>`).join("")}</div>
 <p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}${cnt(k)}</button>`).join("")}</div>${inst()}<p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p>`}
-function draw(){cancelAnimationFrame(raf);if(!G)return home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";
+function invite(){if(CH.bad){app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}<h1>Η πρόκληση δεν ανοίγει</h1><p class="sub">Το link είναι κομμένο ή από παλιότερη έκδοση. Ζήτα να σου το ξαναστείλουν.</p><div class="acts"><button class="go" data-a="nochal">Στο παιχνίδι</button></div></section>`;return}
+app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}<p>Πρόκληση από</p><h1>${esc(CH.n)}</h1><div class="big">${nf(CH.p)}</div><p>πόντοι, με ${CH.k} σωστές στις ${CH.q.length}</p><p class="sub">Θα παίξεις ακριβώς τις ίδιες ερωτήσεις. ${CATS[CH.c]}, ${LEV[CH.l].toLowerCase()}.</p><div class="acts"><button class="go" data-a="accept">Δέχομαι</button><button class="line" data-a="nochal">Όχι τώρα</button></div></section>`}
+function draw(){cancelAnimationFrame(raf);if(!G)return CH?invite():home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";
 if(G.scr=="pass"){app.innerHTML=`<div class="top"><button data-a="quit">Έξοδος</button><span>Γύρος ${(G.i>>1)+1} από ${G.ids.length>>1}</span></div><section class="fin"><p>Παίζει</p><h1>${esc(G.names[w])}</h1><div class="duo">${[0,1].map(i=>`<div class="${i==w?"win":""}">${esc(G.names[i])}<b>${nf(G.pts[i])}</b>πόντοι</div>`).join("")}</div><button class="go" data-a="ready">Έτοιμος</button></section>`;return}
-if(G.scr=="end"){if(G.rec||duo)setTimeout(()=>SND.blip(2),150);const tot=G.i+1;let h;
+if(G.scr=="end"){if(G.rec||duo||G.ch&&G.pts[0]>G.ch.p)setTimeout(()=>SND.blip(2),150);const tot=G.i+1;let h;
 if(duo){const d=G.pts[0]-G.pts[1];h=`<h1>${d?"Νίκη για "+esc(G.names[d>0?0:1]):"Ισοπαλία"}</h1><div class="duo">${[0,1].map(i=>`<div class="${(i?-d:d)>0?"win":""}">${esc(G.names[i])}<b>${nf(G.pts[i])}</b>${G.right[i]} σωστές</div>`).join("")}</div>`}
+else if(G.ch){const c=G.ch,d=G.pts[0]-c.p;h=`<h1>${d>0?"Κέρδισες":d?"Νίκη για "+esc(c.n):"Ισοπαλία"}</h1><p>${d?`Διαφορά ${nf(Math.abs(d))} πόντοι`:"Ακριβώς οι ίδιοι πόντοι"}</p><div class="duo"><div class="${d>0?"win":""}">Εσύ<b>${nf(G.pts[0])}</b>${G.right[0]} σωστές</div><div class="${d<0?"win":""}">${esc(c.n)}<b>${nf(c.p)}</b>${c.k} σωστές</div></div>`}
 else{const r=G.right[0]/tot,t=G.mode=="end"?"Τέλος αγώνα":r==1?"Απόλυτος γύρος":r>=.8?"Στο βάθρο":r>=.5?"Καλός ρυθμός":"Πίσω στα πιτς";h=`<h1>${t}</h1><div class="big">${nf(G.pts[0])}</div><p>πόντοι, με ${G.right[0]} σωστές στις ${tot}${G.rec?". Νέο ρεκόρ!":""}</p>`}
-app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}${h}<div class="acts"><button class="go" data-a="go">Παίξε ξανά</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button><button class="line" data-a="copy">Αντιγραφή αποτελέσματος</button></div>${G.miss.length?`<div class="card miss"><h2>Όσα ξέφυγαν</h2><ul>${G.miss.map(([i])=>`<li>${Q[i].q}${Q[i].p?engine(Q[i].p):""}<strong>${Q[i].a}</strong>${Q[i].w}</li>`).join("")}</ul></div>`:""}</section>`;return}
+app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}${h}${G.ch?`<div class="acts"><button class="go" data-a="reply">Στείλε το αποτέλεσμα</button><button class="line" data-a="rev">Ρεβάνς με νέες ερωτήσεις</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button></div>`:`<div class="acts"><button class="go" data-a="go">Παίξε ξανά</button><button class="line" data-a="quit">Αλλαγή παιχνιδιού</button><button class="line" data-a="copy">Αντιγραφή αποτελέσματος</button></div>${G.mode=="race"&&G.log?.length==G.ids.length?`<div class="chal"><h2>Προκάλεσε έναν φίλο</h2><p>Θα παίξει τις ίδιες ${G.ids.length} ερωτήσεις και θα δει αν σε πέρασε.</p><div class="names one"><input id="me" maxlength="14" aria-label="Το όνομά σου" placeholder="Το όνομά σου" autocomplete="nickname" value="${esc(P.me)}"></div><button class="line" data-a="chal">Στείλε πρόκληση</button></div>`:""}`}${G.miss.length?`<div class="card miss"><h2>Όσα ξέφυγαν</h2><ul>${G.miss.map(([i])=>`<li>${Q[i].q}${Q[i].p?engine(Q[i].p):""}<strong>${Q[i].a}</strong>${Q[i].w}</li>`).join("")}</ul></div>`:""}</section>`;return}
 const done=G.pick!==null,last=G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3);
 app.innerHTML=`<section class="play${q.p?" hasp":""}${done&&G.got?" up":""}"><div class="top"><button data-a="quit">Έξοδος</button><span>${duo?esc(G.names[w]):G.mode=="end"?"Λάθη "+G.miss.length+" από 3":(G.i+1)+" από "+G.ids.length}</span>${snd()}</div><div class="dash"><div class="lights" id="lights" role="img" aria-label="Φώτα χρόνου">${lights((G.el||0)/SEC)}</div>${tach((G.el||0)/SEC,G.gear[w],G.pts[w])}</div>
 <div class="card"><p class="meta">${CATS[q.c]}, ${DN[q.d].toLowerCase()}</p><h2>${q.q}</h2>${q.p?engine(q.p):""}<div class="ans">${G.opts.map((o,i)=>{const c=done?o===q.a?"ok":o===G.pick?"no":"":"";return`<button data-o="${i}" class="${c}" ${done?"disabled":""}>${o}${c?`<span>${c=="ok"?"Σωστό":"Λάθος"}</span>`:""}</button>`}).join("")}</div>
-${done?`<div class="why" role="status"><b>${G.got?"+"+nf(G.got)+" πόντοι":G.pick===""?"Τέλος χρόνου":"Πίσω στην 1η ταχύτητα"}</b>${q.w}</div><button class="go" id="next" data-a="next">${last?"Αποτέλεσμα":"Επόμενη"}</button>`:""}</div></section>`;
+${done?`<div class="why" role="status"><b>${G.got?"+"+nf(G.got)+" πόντοι":G.pick===""?"Τέλος χρόνου":"Πίσω στην 1η ταχύτητα"}</b>${q.w}${G.ch?`<p class="vs">${esc(G.ch.n)} ως εδώ: <b>${nf(G.ch.g.slice(0,G.i+1).reduce((a,b)=>a+b,0))}</b></p>`:""}</div><button class="go" id="next" data-a="next">${last?"Αποτέλεσμα":"Επόμενη"}</button>`:""}</div></section>`;
 if(!done){t0=performance.now()-(G.el||0)*1000;raf=requestAnimationFrame(tick)}}
-app.addEventListener("input",e=>{if(e.target.id in{n1:1,n2:1}){P[e.target.id]=e.target.value;save()}});
+app.addEventListener("input",e=>{if(e.target.id in{n1:1,n2:1,me:1}){P[e.target.id]=e.target.value;save()}});
 app.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const D=b.dataset;
 if(D.a=="inst"){const a=ask;ask=null;if(a){a.prompt();await a.userChoice}home();return}
 if(D.a=="snd"){P.snd=!P.snd;save();SND.set(P.snd);if(P.snd)SND.unlock();b.setAttribute("aria-pressed",P.snd);return}
 if(D.a!="quit"&&D.a!="copy"&&!D.mode&&!D.lev&&!D.cat)SND.unlock();
 if(D.o)return answer(G.opts[D.o]);
 for(const k of["mode","lev","cat"])if(D[k]){P[k]=D[k];save();home();app.querySelector(`[data-${k}="${D[k]}"]`).focus({preventScroll:true});return}
-if(D.a=="go"){begin();if(G.scr=="q")SND.blip();scrollTo(0,0)}else if(D.a=="next")next();else if(D.a=="ready"){G.scr="q";SND.blip();draw()}else if(D.a=="quit"){SND.stop();G=null;draw();scrollTo(0,0)}
+if(D.a=="chal"){const n=P.me.trim();if(!n){const i=document.getElementById("me");i.placeholder="Γράψε πρώτα το όνομά σου";i.focus();return}
+await send(b,`${n} σε προκαλεί στο Gearhead: ${nf(G.pts[0])} πόντοι, ${G.right[0]} σωστές στις ${G.ids.length}. Περνάς;`,chLink(n));return}
+if(D.a=="reply"){await send(b,`Gearhead, η πρόκληση: εγώ ${nf(G.pts[0])}, ${G.ch.n} ${nf(G.ch.p)}. Ρεβάνς;`,SITE?location.origin+location.pathname:HOME);return}
+if(D.a=="accept"){accept();SND.blip();scrollTo(0,0);return}
+if(D.a=="nochal"){chClear();draw();scrollTo(0,0);return}
+if(D.a=="rev"){P.cat=G.cat;P.lev=G.lev;P.mode="race";save();begin();SND.blip();scrollTo(0,0);return}
+if(D.a=="go"){begin();if(G.scr=="q")SND.blip();scrollTo(0,0)}else if(D.a=="next")next();else if(D.a=="ready"){G.scr="q";SND.blip();draw()}else if(D.a=="quit"){SND.stop();if(G?.ch)chClear();G=null;draw();scrollTo(0,0)}
 else if(D.a=="copy"){const s=G.mode=="duo"?`Gearhead: ${G.names[0]} ${nf(G.pts[0])} - ${nf(G.pts[1])} ${G.names[1]}`:`Gearhead, ${CATS[G.cat]} (${LEV[G.lev]}): ${nf(G.pts[0])} πόντοι, ${G.right[0]} σωστές στις ${G.i+1}. Με περνάς;`;try{await navigator.clipboard.writeText(s);b.textContent="Αντιγράφηκε"}catch{b.textContent=s}}});
-const hot=window.claude?.hot,boot=d=>{if(d?.G&&d.G.ids?.every(i=>Q[i]))G=d.G;draw()};
+const hot=window.claude?.hot,boot=d=>{if(d?.G&&d.G.ids?.every(i=>Q[i]))G=d.G;if(!G)CH=chRead();draw()};
+addEventListener("hashchange",()=>{const c=chRead();if(c){SND.stop();G=null;CH=c;draw();scrollTo(0,0)}});
 hot?.snapshot?.(()=>{if(G&&G.scr=="q"&&G.pick===null)G.el=(performance.now()-t0)/1000;return{G}});
 if(hot?.ready)hot.ready(boot);else boot(hot?.data);
 }</script></body></html>

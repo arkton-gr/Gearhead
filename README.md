@@ -7,6 +7,7 @@
 - `index.html`: το παιχνίδι
 - `questions.js`: οι ερωτήσεις
 - `sound.js`: ο ήχος του κινητήρα, παράγεται στον browser
+- `img/share.jpg`: η εικόνα που φαίνεται όταν στέλνεις το link
 - `sw.js`, `manifest.webmanifest`: εγκατάσταση και λειτουργία χωρίς ίντερνετ. Μετά από αλλαγή σε εικόνες, ανέβασε τον αριθμό στο `V` του `sw.js`
 - `fonts/`: Geologica, άδεια SIL OFL 1.1
 - `img/`: φωτορεαλιστικές εικόνες αυτοκινήτου και κινητήρων
@@ -28,3 +29,7 @@
 - Formula 1: [F1DB](https://github.com/f1db/f1db), άδεια CC BY 4.0
 - Μοντέλο αυτοκινήτου: [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), © 2024 Darmstadt Graphics Group GmbH, Eric Chadwick, άδεια CC BY 4.0. Άλλαξαν το χρώμα, ο φωτισμός και αφαιρέθηκαν τα λογότυπα.
 - Εικόνες κινητήρων: δική μας παραγωγή
+
+## Πρόκληση με link
+
+Μετά από έναν Αγώνα φτιάχνεται link με τις 10 ερωτήσεις και το σκορ μέσα στη διεύθυνση (`#c=…`), χωρίς server. Αν αλλάξει το κείμενο ή η σωστή απάντηση μιας ερώτησης, τα παλιά link που την περιέχουν δεν ανοίγουν.

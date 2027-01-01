@@ -29,9 +29,9 @@
 - Τεχνικά στοιχεία: [vehicle-makes-models](https://github.com/gor3a/vehicle-makes-models), άδεια ODbL 1.0, με αρχική πηγή το autoevolution.com
 - Formula 1: [F1DB](https://github.com/f1db/f1db), άδεια CC BY 4.0
 - Μοντέλο αυτοκινήτου: [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), © 2024 Darmstadt Graphics Group GmbH, Eric Chadwick, άδεια CC BY 4.0. Άλλαξαν το χρώμα, ο φωτισμός και αφαιρέθηκαν τα λογότυπα.
+- Παλιό αυτοκίνητο στην κατηγορία Ιστορία: [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar), άδεια CC0
 - Εικόνες κινητήρων: δική μας παραγωγή
 
 ## Πρόκληση με link
 
 Μετά από έναν Αγώνα φτιάχνεται link με τις 10 ερωτήσεις και το σκορ μέσα στη διεύθυνση (`#c=…`), χωρίς server. Αν αλλάξει το κείμενο ή η σωστή απάντηση μιας ερώτησης, τα παλιά link που την περιέχουν δεν ανοίγουν.
-- Παλιό αυτοκίνητο στην κατηγορία Ιστορία: [Toy Car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar), άδεια CC0

@@ -32,7 +32,7 @@ const pop=(t,g)=>{burst(t,150+Math.random()*90,.7,.13,g*2.2);burst(t,900+Math.ra
 const ready=()=>ctx&&(ctx.state=="running"||ctx.offline);
 const api={
   build,
-  unlock(){if(!on)return;try{if(!ctx)build(new(window.AudioContext||window.webkitAudioContext)());if(ctx.state!="running")ctx.resume()}catch{}},
+  unlock(){if(!on)return;try{if(!ctx)build(new(window.AudioContext||window.webkitAudioContext)());if(ctx.state!="running"&&!ctx.offline)ctx.resume()}catch{}},
   set(v){on=v;if(ctx)out.gain.setTargetAtTime(v?.8:0,ctx.currentTime,.03)},
   // μαρσάρισμα στην εκκίνηση
   blip(n=1){if(!ctx||!on)return;clear();const t=ctx.currentTime;vol(.5,.04);for(let i=0;i<n;i++){rpm(5600,.09,t+i*.55);rpm(1100,.16,t+i*.55+.26)}hold=t+n*.55+.2;if(n>1)vol(0,.35,t+n*.55+.35)},
@@ -59,8 +59,33 @@ const api={
       wob(o.detune,38,34+i*9);a.gain.value=v;wob(a.gain,v*.7,19+i*7);o.connect(a).connect(sh);o.start(now);o.stop(now+len)});
     [[1050,5,1.1],[2500,2.2,.32]].forEach(([f,q,v])=>{const s=ctx.createBufferSource(),b=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=nb;b.type="bandpass";b.frequency.value=f;b.Q.value=q;a.gain.value=v;s.connect(b).connect(a).connect(sh);s.start(now)});
     const s=ctx.createBufferSource(),b=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=nb;b.type="lowpass";b.frequency.value=320;pl(a.gain,[[0,0],[.2,.3],[2.6,.22],[3.35,0]]);s.connect(b).connect(a).connect(fxb);s.start(now);burst(t+3.33,95,.8,.22,1.1,fxb)},
-  // εισαγωγή: στροφές στα κόκκινα φώτα, εκκίνηση στα 1,25 δευτ., περνά δίπλα σου στα 2,3
-  launch(){if(!on)return;api.unlock();setTimeout(()=>{if(!ready())return;clear();hold=1e9;const t=ctx.currentTime;vol(.3,.1,t);rpm(4300,.12,t+.1);rpm(5200,.08,t+.7);vol(.65,.05,t+1.05);rpm(4200,.03,t+1.05);rpm(8600,.4,t+1.15);rpm(5600,.09,t+2.1);vol(0,.22,t+2.15)},60)},
+  // παίζει ήχος χωρίς άγγιγμα; (οι περισσότεροι browsers δεν το επιτρέπουν)
+  async auto(){if(!on)return false;try{api.unlock();await new Promise(r=>setTimeout(r,160));return ready()}catch{return false}},
+  // εισαγωγή, με τους χρόνους του βίντεο: μίζα, 0,56 παίρνει μπρος, 1,12 σπινάρισμα, 2,08 ως 2,88 τα φώτα, 3,4 εκκίνηση, 4,3 περνά δίπλα σου
+  launch(from=0){if(!on)return;api.unlock();const go=()=>{if(!ready())return;clear();hold=1e9;const t=ctx.currentTime+.02-from,at=x=>Math.max(ctx.currentTime,t+x),fx=fxb,N=ctx.sampleRate*5|0,nb=ctx.createBuffer(1,N,ctx.sampleRate),nd=nb.getChannelData(0);for(let k=0;k<N;k++)nd[k]=Math.random()*2-1;
+    const line=(p,pts)=>{p.setValueAtTime(pts[0][1],ctx.currentTime);pts.forEach(([x,v])=>{if(x>=from)p.linearRampToValueAtTime(v,at(x))})},
+    hiss=(type,f,q,pts,to=fx)=>{const s=ctx.createBufferSource(),b=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=nb;b.type=type;b.frequency.value=f;b.Q.value=q;line(a.gain,pts);s.connect(b).connect(a).connect(to);s.start(at(0));return b},
+    thump=(x,f,g,len)=>{const o=ctx.createOscillator(),a=ctx.createGain();o.frequency.setValueAtTime(f,at(x));o.frequency.exponentialRampToValueAtTime(f*.38,at(x+len));a.gain.setValueAtTime(0,ctx.currentTime);a.gain.setValueAtTime(g,at(x));a.gain.exponentialRampToValueAtTime(.001,at(x+len));o.connect(a).connect(fx);o.start(at(x));o.stop(at(x+len))};
+    // μίζα: γκρρ-γκρρ-γκρρ
+    burst(at(.03),1900,2,.04,.5,fx);for(let k=0;k<6;k++){const x=.07+k*.082;hiss("bandpass",420,2.2,[[x,0],[x+.018,.5],[x+.05,.16],[x+.075,0]]);hiss("bandpass",1550,5,[[x,0],[x+.02,.42],[x+.07,.05],[x+.08,0]])}
+    {const o=ctx.createOscillator(),a=ctx.createGain(),b=ctx.createBiquadFilter();o.type="sawtooth";o.frequency.setValueAtTime(150,at(.06));o.frequency.linearRampToValueAtTime(205,at(.55));b.type="lowpass";b.frequency.value=900;line(a.gain,[[.05,0],[.08,.10],[.52,.12],[.57,0]]);o.connect(b).connect(a).connect(fx);o.start(at(.05));o.stop(at(.6))}
+    // παίρνει μπρος
+    thump(.56,92,.6,.45);rpm(900,.01,at(0));vol(0,.01,at(0));vol(.78,.012,at(.555));rpm(4300,.07,at(.56));rpm(1500,.13,at(.78));vol(.5,.08,at(.9));
+    // σπινάρισμα
+    rpm(6600,.13,at(1.1));vol(.7,.05,at(1.1));rpm(5600,.08,at(1.5));rpm(6900,.1,at(1.66));
+    const bus=ctx.createGain(),sh=ctx.createWaveShaper(),cv=new Float32Array(257);for(let k=0;k<257;k++)cv[k]=Math.tanh((k-128)/128*2.6);sh.curve=cv;sh.connect(bus).connect(fx);
+    line(bus.gain,[[1.12,0],[1.24,.17],[1.5,.12],[1.72,.2],[1.9,.16],[1.98,.035],[3.38,.03],[3.42,.2],[3.7,.15],[4.0,0]]);
+    [[870,.34],[1090,.26],[1460,.17],[2210,.07]].forEach(([f,v],k)=>{const o=ctx.createOscillator(),a=ctx.createGain(),m=ctx.createOscillator(),mg=ctx.createGain();o.type=k%2?"triangle":"sawtooth";line(o.frequency,[[1.1,f*.9],[1.5,f*1.05],[1.9,f],[3.4,f*.95],[3.9,f*1.15]]);m.frequency.value=23+k*7.3;mg.gain.value=f*.022;m.connect(mg).connect(o.frequency);a.gain.value=v;o.connect(a).connect(sh);for(const q of[o,m]){q.start(at(1.05));q.stop(at(4.1))}});
+    hiss("bandpass",1100,4,[[1.1,0],[1.25,1],[1.9,.8],[2,.2],[3.38,.2],[3.45,1],[4,0]],sh);
+    // κόκκινα φώτα: χτύπος και τόνος στο καθένα, ο κινητήρας περιμένει στον κόφτη
+    vol(.34,.05,at(1.92));rpm(4700,.1,at(1.95));for(let k=0;k<9;k++)rpm(k%2?4650:5350,.045,at(2.15+k*.13));
+    for(let k=0;k<5;k++){const x=2.08+k*.2;thump(x,120,.55,.16);const o=ctx.createOscillator(),a=ctx.createGain();o.type="triangle";o.frequency.value=587;line(a.gain,[[x-.001,0],[x+.006,.2],[x+.07,.13],[x+.13,0]]);o.connect(a).connect(fx);o.start(at(x-.01));o.stop(at(x+.15))}
+    // σβήνουν: φεύγει
+    thump(3.4,110,.55,.5);vol(.8,.025,at(3.38));rpm(4300,.03,at(3.39));rpm(8700,.17,at(3.46));vol(.12,.008,at(3.9));burst(at(3.91),170,.7,.12,1.4,fx);vol(.85,.012,at(3.96));rpm(6300,.02,at(3.93));rpm(8500,.16,at(3.98));
+    // πέρασμα: πέφτει ο τόνος, σφυρίζει ο αέρας
+    rpm(5900,.055,at(4.34));vol(.5,.1,at(4.42));const w=hiss("bandpass",700,.6,[[3.9,0],[4.25,.5],[4.36,.8],[4.62,.25],[5.2,0]]);line(w.frequency,[[3.9,500],[4.33,1900],[4.8,420]]);thump(4.33,70,.45,.45);
+    vol(0,.24,at(4.66));rpm(4700,.3,at(4.6));burst(at(4.95),190,.7,.14,.8,fx);burst(at(5.06),240,.7,.12,.5,fx)};
+    ready()?go():ctx&&ctx.resume().then(go,()=>{})},
   stop(){if(!ctx)return;clear();vol(0,.08)}};
 document.addEventListener("visibilitychange",()=>{if(ctx&&!ctx.offline)document.hidden?ctx.suspend():on&&ctx.resume()});
 return api})();

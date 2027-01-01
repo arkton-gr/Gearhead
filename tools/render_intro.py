@@ -61,7 +61,7 @@ def area(loc,to,sx,sy,p,col=(1,1,1)):
     o=bpy.data.objects.new('a',l);sc.collection.objects.link(o);o.location=loc
     o.rotation_euler=(mathutils.Vector(to)-mathutils.Vector(loc)).to_track_quat('-Z','Y').to_euler();o.visible_camera=False
 
-D=math.radians;FPS=30;GO=1.25;ACC=18;D0=10.2;END=GO+math.sqrt(2*D0/ACC);N=int(END*FPS)+1;CAMY=-2.45-D0
+D=math.radians;FPS=30;GO=3.4;ACC=18;D0=10.2;C1,C2=30,57;IGN=.56;BURN=1.12;END=4.63;N=int(END*FPS)+1;CAMY=-2.45-D0
 print('N',N,'END',END)
 def ss(x): x=min(1,max(0,x));return x*x*(3-2*x)
 KEY=[]
@@ -88,6 +88,8 @@ for i in range(5):
 wl=M_('line',(.62,.62,.6),0,.55)
 for loc,sc_ in[((0,-2.85,FZ+.003),(2.7,.13,1)),((-1.35,-2.1,FZ+.003),(.12,1.6,1)),((1.35,-2.1,FZ+.003),(.12,1.6,1))]:
     bpy.ops.mesh.primitive_plane_add(size=1,location=loc);bpy.context.object.scale=sc_;bpy.context.object.data.materials.append(wl)
+# μόνο για το κοντινό στον τροχό
+WL=[al((3.6,2.2,1.5),(1.05,1.4,.35),1.2,.5,1),al((1.7,4.2,.5),(1.0,1.5,.35),.5,.7,1)]
 lc=bpy.data.collections.new('carlit')
 for o in ms:
     try: lc.objects.link(o)
@@ -124,22 +126,38 @@ pit=vp=0;spF=spR=0;SUB=8
 for f in range(-6,N+2):
     for k in range(SUB):
         t=(f+k/SUB)/FPS;dt=1/FPS/SUB;x,v=state(t);a_=ACC*ss((t-GO)/.08) if t>GO else 0
-        tp=-a_*.0034-.012*ss((t-.45)/.3)*(t<GO);vp+=((tp-pit)*240-vp*13)*dt;pit+=vp*dt;spF+=v/.38*dt;spR+=max(v/.38,46*ss((t-.4)/.35))*dt
-    t=f/FPS;x,v=state(t);bz=ss((t-.45)/.2)*(1-ss((t-GO-.5)/.4))
+        tp=-a_*.0034-.010*ss((t-BURN)/.3)*(t<GO)+.012*math.sin(60*(t-IGN))*math.exp(-9*max(0,t-IGN))*(t>IGN);vp+=((tp-pit)*240-vp*13)*dt;pit+=vp*dt;spF+=v/.38*dt;spR+=max(v/.38,50*ss((t-BURN)/.45))*dt
+    t=f/FPS;x,v=state(t);bz=ss((t-IGN)/.1)*(.5+.5*ss((t-BURN)/.2))*(1-ss((t-GO-.5)/.4))
     root.location=(.006*bz*math.sin(t*83),-x,0);body.location=(0,0,.35+.004*bz*math.sin(t*131));body.rotation_euler=(pit,.004*bz*math.sin(t*97),0)
     for n,(st,sp,loc) in wh.items():
         sp.rotation_euler=(spF if 'Front' in n else spR,0,0);sp.keyframe_insert('rotation_euler',frame=f)
     for o in(root,body):o.keyframe_insert('location',frame=f);o.keyframe_insert('rotation_euler',frame=f)
     for i,(e,l) in enumerate(LAMP):
-        onn=1 if (.14+i*.17)<=t<GO else 0;e.default_value=5.5*onn;l.energy=34*onn;e.keyframe_insert('default_value',frame=f);l.keyframe_insert('energy',frame=f)
+        onn=1 if (2.08+i*.2)<=t<GO else 0;e.default_value=5.5*onn;l.energy=34*onn;e.keyframe_insert('default_value',frame=f);l.keyframe_insert('energy',frame=f)
     g_=ss((t-GO)/.22);
-    for l,e0 in STU:l.energy=e0*(.05+.55*g_);l.keyframe_insert('energy',frame=f)
-    for h in hl:h.default_value=(9*ss((t-.25)/.12)+22*g_);h.keyframe_insert('default_value',frame=f)
-    nose=D0-x;k=ss(1-(nose-.6)/9);sh=.02*g_*min(1,v/12)
-    co.location=(sh*math.sin(t*71),CAMY,.66-.22*k+sh*math.sin(t*57));aim=V3((0,-x-2.4,1.18-.70*k))
-    if nose<1.2:aim=V3((0,CAMY+3,.48))
-    co.rotation_euler=(aim-co.location).to_track_quat('-Z','Y').to_euler();cam.lens=64-6*ss((t-GO)/1.0)
-    co.keyframe_insert('location',frame=f);co.keyframe_insert('rotation_euler',frame=f);cam.keyframe_insert('lens',frame=f)
+    for l,e0 in STU:l.energy=e0*(.05+.55*g_+(.05+.10*ss((t-IGN)/.15))*(f<C1)+.05*(C1<=f<C2));l.keyframe_insert('energy',frame=f)
+    for h in hl:h.default_value=(1.0 if .40<=t<.46 else 0)*5+(10+7*math.exp(-7*max(0,t-IGN)))*(t>=IGN)*ss((t-IGN)/.05+.4)+20*g_;h.keyframe_insert('default_value',frame=f)
+    for l in RIM:l.data.energy=0 if f<C1 else 70;l.data.keyframe_insert('energy',frame=f)
+    for l,e0 in zip(WL,(150,70)):l.data.energy=e0*(C1<=f<C2)*ss((t-1)/.12+.3);l.data.keyframe_insert('energy',frame=f)
+def shot(f):
+    t=f/FPS;x,v=state(t)
+    if f<C1:
+        u=t/1.0;return V3((-1.75+.30*u,-4.25+.10*u,.86-.05*u)),V3((-.50,-2.2,.60)),60+4*u
+    if f<C2:
+        u=(t-1)/.9;j=.006*ss((t-BURN)/.3);return V3((3.05-.25*u+j*math.sin(t*83),3.35-.2*u,.30+j*math.sin(t*61))),V3((1.0,1.5-.05*u,.40)),47
+    g=ss((t-GO)/.22);k=ss((t-GO-.05)/.95);sh=.022*g*min(1,v/10);p=ss((t-1.9)/1.5)
+    pos=V3((1.72*k+sh*math.sin(t*71),CAMY-.5+.5*p,.66-.18*k+sh*math.sin(t*57)))
+    fy=-x-2.4;gap=fy-CAMY
+    if gap>1.6:aim=V3((.12*k,fy,1.02-.12*p-.5*ss(1-(gap-.6)/9)))
+    else:
+        w=ss((1.6-gap)/4.2);yaw0=math.atan2(.12*k-pos.x,1.6);yw=yaw0+(-1.75-yaw0)*w;aim=pos+V3((math.sin(yw)*2,math.cos(yw)*2,.10-.02*w))
+    return pos,aim,80-52*ss((t-GO)/1.0)
+def put(f,at):
+    p,a,l=shot(f);co.location=p;co.rotation_euler=(a-p).to_track_quat('-Z','Y').to_euler();cam.lens=l
+    co.keyframe_insert('location',frame=at);co.keyframe_insert('rotation_euler',frame=at);cam.keyframe_insert('lens',frame=at)
+for f in range(-1,N+2):
+    put(f,f)
+    if f+1 in(C1,C2):put(f,f+.49);put(f+1,f+.51)
 r=sc.render;r.engine='CYCLES';sc.cycles.samples=S;sc.cycles.use_denoising=True;sc.cycles.device='CPU';sc.cycles.max_bounces=6
 r.fps=FPS;r.resolution_x=W;r.resolution_y=H;r.resolution_percentage=100;r.use_motion_blur=True;r.motion_blur_shutter=.5;r.use_persistent_data=True
 bpy.context.view_layer.use_pass_z=True
@@ -150,9 +168,10 @@ os.makedirs(out,exist_ok=True)
 meta=[]
 for f in range(0,N):
     sc.frame_set(f);t=f/FPS;x,v=state(t);M=co.matrix_world
-    meta.append(dict(t=t,v=v,x=x,cam=[list(x) for x in M],lens=cam.lens,wheels={n:list(st.matrix_world.translation) for n,(st,sp,l) in wh.items()}))
+    meta.append(dict(t=t,shot=0 if f<C1 else 1 if f<C2 else 2,v=v,x=x,cam=[list(x) for x in M],lens=cam.lens,wheels={n:list(st.matrix_world.translation) for n,(st,sp,l) in wh.items()}))
 json.dump(meta,open(out+'/meta.json','w'))
 import time
+PAR=int(sys.argv[8]) if len(sys.argv)>8 else -1
 for f in range(F0,min(F1,N),ST):
-    if os.path.exists(f'{out}/{f:03d}.exr'):continue
+    if (f%2)!=PAR and PAR>=0 or os.path.exists(f'{out}/{f:03d}.exr'):continue
     a=time.time();sc.frame_set(f);r.filepath=f'{out}/{f:03d}.exr';bpy.ops.render.render(write_still=True);print('FRAME',f,round(time.time()-a,1),flush=True)

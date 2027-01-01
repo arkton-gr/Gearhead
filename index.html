@@ -18,11 +18,11 @@ main{max-width:640px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) m
 .inst{margin-top:28px}.inst+.note{margin-top:10px}
 h1,h2{font-weight:600;line-height:1.14;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1{font-size:clamp(30px,8.6vw,44px)}h2{font-size:24px}p{margin:0}
-button{font:500 16px/1.3 Geologica,system-ui,sans-serif;color:inherit;border:0;border-radius:4px;min-height:48px;padding:10px 14px;cursor:pointer;background:none;touch-action:manipulation;transition:background .15s,border-color .15s}
+button{font:500 16px/1.3 Geologica,system-ui,sans-serif;color:inherit;border:0;border-radius:14px;min-height:48px;padding:10px 14px;cursor:pointer;background:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s,transform .12s}
 button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.go{background:var(--red);color:#fff;width:100%;font-size:18px;font-weight:600;min-height:58px}
-.go:hover{background:#ee1a22}
-.line{border:1px solid #3a3a3f;width:100%}.line:hover{background:var(--up)}
+.go{background:linear-gradient(#ee2129,#b90d14);box-shadow:inset 0 1px 0 #ff7a7a8c,0 10px 26px -12px #e0141caa;color:#fff;width:100%;font-size:18px;font-weight:600;min-height:60px;border-radius:30px}
+.go:hover{background:linear-gradient(#fb333b,#c81118)}.go:active,.line:active{transform:scale(.975)}
+.line{background:#1b1b1f;width:100%;min-height:54px;border-radius:27px}.line:hover{background:#26262b}
 [hidden]{display:none!important}
 svg,img{display:block;width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -33,22 +33,40 @@ svg,img{display:block;width:100%}
 .photo{display:block;width:calc(100% + 36px);max-width:none;margin:0 -18px;height:auto}
 .hero .photo{margin-top:2px;margin-bottom:6px}
 .hero p{position:relative;text-align:center;margin:0 0 20px;color:#cfcfd4}
-.lab{font-weight:600;margin:30px 0 4px}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.seg button{padding:12px 2px;color:var(--mut);border-radius:0;margin-bottom:-1px;border-bottom:2px solid transparent}
-.seg button:hover{color:#fff}
-.seg .on{color:#fff;font-weight:600;border-color:var(--red)}
-.cats{border-top:1px solid var(--line);margin-top:8px}
-.cats button{position:relative;width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;min-height:56px;padding:12px 2px;border-radius:0;border-bottom:1px solid var(--line);color:#cfcfd4}
-.cats button:hover{background:var(--up)}
-.cats small{font-size:14px;font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
-.cats i{position:absolute;left:0;bottom:-1px;height:1px;background:var(--hot)}
-.cats .on{color:#fff;font-weight:600;padding-left:16px;background:linear-gradient(90deg,#2a0b0d,transparent 75%)}
-.cats .on::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;background:var(--red)}
+.lab{font-weight:600;font-size:18px;margin:32px 0 10px}
+.start{position:relative;display:block;width:136px;height:136px;margin:2px auto 20px;padding:0;border-radius:50%;font-size:20px;font-weight:600;letter-spacing:-.01em;color:#fff;
+background:radial-gradient(circle at 50% 24%,#ff4a50,#dc161e 46%,#8f070c) content-box,conic-gradient(from 20deg,#6d6d74,#f1f1f3 12%,#5b5b61 24%,#2c2c30 38%,#a9a9b0 52%,#f4f4f6 62%,#55555b 74%,#2a2a2e 88%,#6d6d74) border-box;
+border:5px solid transparent;padding:7px;box-shadow:0 0 0 7px #0d0d0f,0 0 0 8px #2d2d31,0 0 54px 4px #d9121a73}
+.start::before{content:"";position:absolute;inset:0;border-radius:50%;border:7px solid #0b0b0c;box-shadow:inset 0 2px 3px #ffb0b08c,inset 0 -9px 16px #4d000599}
+.start span{position:relative}
+.start:hover{box-shadow:0 0 0 7px #0d0d0f,0 0 0 8px #2d2d31,0 0 70px 10px #ff2a32a0}
+.start:active{transform:scale(.95)}.start:active::before{box-shadow:inset 0 5px 12px #3d0004}
+.rec:empty{display:none}.hero .rec{text-align:center;margin:-4px 0 18px;color:var(--mut);font-size:15px}.rec b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;border-radius:22px;background:#151518;box-shadow:inset 0 1px 3px #000,0 1px 0 #ffffff12}
+.seg::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:17px;background:linear-gradient(#3b3b41,#29292e);box-shadow:inset 0 1px 0 #ffffff2e,0 5px 14px -3px #000;transform:translateX(calc(var(--i)*100%));transition:transform .32s cubic-bezier(.3,1.25,.45,1)}
+.seg button{position:relative;padding:9px 2px;color:var(--mut);border-radius:17px;font-size:15px;transition:color .2s}
+.seg button:hover,.seg .on{color:#fff}.seg .on{font-weight:600}
+.seg svg{width:26px;margin:2px auto 5px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:color .2s}.seg .on svg{color:var(--hot)}
+.rev{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;margin:10px 4px 12px}
+.rev i{height:9px;border-radius:2px;background:#212125;transition:background .12s calc(var(--n)*16ms),box-shadow .12s calc(var(--n)*16ms)}
+.rev .l0{background:#f4f4f5}.rev .l1{background:#ff8a7a}.rev .l2{background:#ff2a2a;box-shadow:0 0 12px #ff2a2a99}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.cats button{position:relative;aspect-ratio:1;padding:0;border-radius:20px;overflow:hidden;text-align:left;background:#111113;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end}
+.cats img{position:absolute;inset:0 0 auto;height:auto;-webkit-mask:linear-gradient(#000 55%,transparent 96%);mask:linear-gradient(#000 55%,transparent 96%);z-index:-2;opacity:.8;transition:opacity .25s,transform .5s cubic-bezier(.2,.8,.3,1)}
+.cats button::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,#0a0a0cd0 62%,#0a0a0c 72%)}
+.cats button::after{content:"";position:absolute;inset:0;border-radius:20px;box-shadow:inset 0 0 0 1px #ffffff1c;transition:box-shadow .2s}
+.cats button:hover img{opacity:1}.cats button:active{transform:scale(.97)}
+.cats .on img{opacity:1;transform:scale(1.05)}.cats .on::after{box-shadow:inset 0 0 0 2.5px var(--hot)}
+.cats b{font-size:16px;font-weight:600;line-height:1.2;padding:0 13px}
+.cats small{font-size:13px;font-weight:400;line-height:1.3;color:#bdbdc3;font-variant-numeric:tabular-nums;padding:3px 13px 9px}
+.cats u{display:block;height:3px;margin:0 13px 12px;border-radius:2px;background:#ffffff26;overflow:hidden}.cats u i{display:block;height:100%;background:var(--hot)}
+@media (max-width:359px){.cats b{font-size:14.5px}}
+.dock{position:fixed;z-index:5;left:0;right:0;bottom:0;padding:26px max(18px,env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:linear-gradient(transparent,#09090ae6 46%);transform:translateY(110%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.3,1),visibility .3s}
+.dock.up{transform:none;visibility:visible}.dock .go{display:flex;justify-content:space-between;align-items:center;gap:14px;max-width:604px;margin:auto;padding:10px 24px;text-align:left}.dock small{font-size:14px;font-weight:400;color:#ffd9d9;text-align:right;line-height:1.25}.home{padding-bottom:84px}
 .names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.names input{font:400 16px Geologica,sans-serif;height:50px;border:1px solid #3a3a3f;border-radius:4px;padding:0 14px;width:100%;background:var(--up);color:#fff}
+.names input{font:400 16px Geologica,sans-serif;height:50px;border:1px solid #3a3a3f;border-radius:14px;padding:0 16px;width:100%;background:var(--up);color:#fff}
 .names input::placeholder{color:var(--mut)}
-.note{font-size:15px;margin-top:12px;color:var(--mut)}.note a{color:inherit}.cats+.note{font-size:13px;margin-top:26px}
+.note{font-size:15px;margin-top:12px;color:var(--mut)}.note a{color:inherit}.home>.note:last-child{font-size:13px;margin-top:26px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mut);min-height:48px}
 .top button{padding:8px 0;min-width:48px;text-align:left}.top button:hover{color:#fff}
 .dash{position:relative;margin:0 auto 16px;max-width:440px}
@@ -66,8 +84,8 @@ svg,img{display:block;width:100%}
 .meta{font-size:14px;margin-bottom:8px;color:var(--mut)}
 .pic{width:100%;aspect-ratio:3/2;object-fit:contain;margin:6px 0 0;background:radial-gradient(closest-side,#1d1d21,transparent)}
 .ans{display:grid;gap:10px;margin-top:22px}
-.ans button{border:1px solid #37373c;background:var(--up);text-align:left;min-height:56px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:400}
-.ans button:not(:disabled):hover{border-color:#77777f}
+.ans button{border:1px solid #2f2f34;background:linear-gradient(#1d1d21,#151518);text-align:left;min-height:58px;padding:12px 18px;border-radius:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:400}
+.ans button:not(:disabled):hover{border-color:#77777f}.ans button:not(:disabled):active{transform:scale(.985);border-color:#fff}
 .ans button:disabled{cursor:default;color:#8d8d94;border-color:var(--line);background:none}
 .ans .ok{border-color:var(--ok)!important;background:#0d2a1b!important;color:#fff!important;font-weight:600}.ans .ok span{color:#5fe09b}
 .ans .no{border-color:#8c1a1f!important;background:#270c0e!important;color:#fff!important}.ans .no span{color:#ff8a8a}
@@ -85,7 +103,7 @@ svg,img{display:block;width:100%}
 .duo{display:grid;grid-template-columns:1fr 1fr;margin:22px 0;border-block:1px solid var(--line)}.duo div{padding:18px 8px;color:var(--mut)}.duo div+div{border-left:1px solid var(--line)}.duo .win{color:#fff;box-shadow:inset 0 -2px var(--red)}
 .duo b{display:block;font-size:42px;font-weight:300;line-height:1.25;letter-spacing:-.03em}
 .acts{display:grid;gap:10px;margin:24px 0}
-.sub{color:var(--mut);margin-top:14px!important;text-wrap:balance}.chal{border:1px solid var(--line);background:var(--up);border-radius:4px;padding:20px 18px 18px;margin:28px 0 0;text-align:left}.chal h2{font-size:21px}.chal p{color:var(--mut);margin-top:6px}.chal .line{margin-top:10px;background:#f4f4f5;color:#111;border:0;font-weight:600}.chal .line:hover{background:#fff}.names.one{display:block}.names.one input{background:var(--bg)}.cp{width:100%;margin-top:10px;background:var(--bg);color:#fff;border:1px solid #3a3a3f;border-radius:4px;padding:12px;font:400 16px/1.4 Geologica,sans-serif}.why .vs{margin-top:12px;color:var(--mut)}.why .vs b{display:inline;font-size:16px;margin:0}
+.sub{color:var(--mut);margin-top:14px!important;text-wrap:balance}.chal{border:1px solid var(--line);background:var(--up);border-radius:22px;padding:20px 18px 18px;margin:28px 0 0;text-align:left}.chal h2{font-size:21px}.chal p{color:var(--mut);margin-top:6px}.chal .line{margin-top:10px;background:#f4f4f5;color:#111;border:0;font-weight:600}.chal .line:hover{background:#fff}.names.one{display:block}.names.one input{background:var(--bg)}.cp{width:100%;margin-top:10px;background:var(--bg);color:#fff;border:1px solid #3a3a3f;border-radius:14px;padding:12px;font:400 16px/1.4 Geologica,sans-serif}.why .vs{margin-top:12px;color:var(--mut)}.why .vs b{display:inline;font-size:16px;margin:0}
 .miss{text-align:left;margin-top:34px}.miss h2{font-weight:600!important}.miss li{padding:16px 0;border-top:1px solid var(--line);color:#cfcfd4}.miss ul{list-style:none;margin:14px 0 0;padding:0}.miss .pic{max-width:260px}.miss strong{display:block;color:#fff;font-weight:600}
 </style>
 <script src="questions.js"></script>
@@ -169,13 +187,22 @@ function next(){if(G.i+1>=G.ids.length||(G.mode=="end"&&G.miss.length>=3)){G.scr
 else{G.i++;load();G.scr=G.mode=="duo"?"pass":"q"}draw();scrollTo(0,0)}
 let shown=-1;function tick(){const e=(performance.now()-t0)/1000,n=document.getElementById("lights");if(!G||G.scr!="q"||G.pick!==null||!n)return;
 if(e>=SEC)return answer("");const v=e/SEC;SND.run(v);const k=lit(v),el=i=>document.getElementById(i);el("needle").setAttribute("transform",rot(v));el("wedge").setAttribute("d",wedge(v));el("sec").textContent=sec(v);n.parentNode.classList.toggle("hot",v>.8);if(k!=shown){shown=k;n.innerHTML=lights(e/SEC)}raf=requestAnimationFrame(tick)}
-function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);const n=l.filter(q=>P.ok[q.id]).length;return`<small>${n} / ${l.length}</small><i style="width:${(100*n/l.length).toFixed(1)}%"></i>`},b=P.best[P.mode+"-"+P.cat+"-"+P.lev];
-app.innerHTML=`<section class="hero">${snd()}<h1>Gearhead</h1>${photo("logo","Κόκκινο σπορ αυτοκίνητο από μπροστά, με ένα λευκό ερωτηματικό στη θέση του σήματος")}<p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
-<button class="go" data-a="go">Ξεκίνα</button>${b&&P.mode!="duo"?`<p class="note">Ρεκόρ σου εδώ: ${nf(b)} πόντοι</p>`:""}
-<p class="lab">Παιχνίδι</p><div class="seg">${Object.entries(MODES).map(([k,v])=>`<button data-mode="${k}" aria-pressed="${P.mode==k}" class="${P.mode==k?"on":""}">${v[0]}</button>`).join("")}</div><p class="note">${MODES[P.mode][1]}</p>
-${P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:""}
-<p class="lab">Δυσκολία</p><div class="seg">${Object.entries(LEV).map(([k,v])=>`<button data-lev="${k}" aria-pressed="${P.lev==k}" class="${P.lev==k?"on":""}">${v}</button>`).join("")}</div>
-<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button data-cat="${k}" aria-pressed="${P.cat==k}" class="${P.cat==k?"on":""}">${v}${cnt(k)}</button>`).join("")}</div>${inst()}<p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p>`}
+const ICO={race:'<path d="M5 21.5V3.5M5 4.5c4-2 7.5 1.8 14 0v9.5c-6.500 1.800-10-2-14 0M5 9.200c4-2 7.500 1.800 14 0M12 4.800v9.500"/>',end:'<path d="M12 12c-2.200-3-3.800-4.500-6-4.500a4.500 4.500 0 0 0 0 9c2.200 0 3.800-1.500 6-4.500s3.800-4.500 6-4.500a4.500 4.500 0 0 1 0 9c-2.200 0-3.800-1.500-6-4.500z"/>',duo:'<path d="M10.500 11.500c0-3-1.700-5-4.300-5S2 8.800 2 12v3.500a1.500 1.500 0 0 0 1.500 1.500H9M10.500 11.500H6.800a1.300 1.300 0 0 0 0 2.700h3.700M13.500 11.500c0-3 1.700-5 4.300-5S22 8.800 22 12v3.500a1.500 1.500 0 0 1-1.500 1.500H15M13.500 11.500h3.700a1.300 1.300 0 0 1 0 2.700h-3.700"/>'};
+const ix=k=>Object.keys(k=="mode"?MODES:LEV).indexOf(P[k]),revs=()=>{const n=[5,10,15][ix("lev")];return Array.from({length:15},(_,i)=>`<i class="${i<n?"l"+(i/5|0):""}" style="--n:${i}"></i>`).join("")},
+best=()=>{const b=P.best[P.mode+"-"+P.cat+"-"+P.lev];return b&&P.mode!="duo"?`Ρεκόρ σου εδώ: <b>${nf(b)}</b> πόντοι`:""},picked=()=>`${CATS[P.cat]}<br>${MODES[P.mode][0]}, ${LEV[P.lev].toLowerCase()}`,
+names=()=>P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-label="Όνομα πρώτου παίκτη" placeholder="Παίκτης 1" value="${esc(P.n1)}"><input id="n2" maxlength="14" aria-label="Όνομα δεύτερου παίκτη" placeholder="Παίκτης 2" value="${esc(P.n2)}"></div>`:"";
+let eye;
+function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);const n=l.filter(q=>P.ok[q.id]).length;return`<small>${nf(n)} από ${nf(l.length)}</small><u><i style="width:${(100*n/l.length).toFixed(1)}%"></i></u>`},on=(k,v)=>`data-${k}="${v}" aria-pressed="${P[k]==v}" class="${P[k]==v?"on":""}"`;
+app.innerHTML=`<div class="home"><section class="hero">${snd()}<h1>Gearhead</h1>${photo("logo","Κόκκινο σπορ αυτοκίνητο από μπροστά, με ένα λευκό ερωτηματικό στη θέση του σήματος")}
+<button class="start" data-a="go"><span>Ξεκίνα</span></button><p class="rec" id="best">${best()}</p><p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>
+<p class="lab">Παιχνίδι</p><div class="seg" style="--i:${ix("mode")}">${Object.entries(MODES).map(([k,v])=>`<button ${on("mode",k)}><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>${v[0]}</button>`).join("")}</div><p class="note" id="mnote">${MODES[P.mode][1]}</p><div id="names">${names()}</div>
+<p class="lab">Δυσκολία</p><div class="rev" id="rev" aria-hidden="true">${revs()}</div><div class="seg" style="--i:${ix("lev")}">${Object.entries(LEV).map(([k,v])=>`<button ${on("lev",k)}>${v}</button>`).join("")}</div>
+<p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button ${on("cat",k)}><img src="img/c-${k}.webp" width="480" height="352" alt=""><b>${v}</b>${cnt(k)}</button>`).join("")}</div>${inst()}<p class="note">Τεχνικά στοιχεία: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a> (ODbL, από autoevolution.com). Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0). Μοντέλο αυτοκινήτου: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές.</p></div><div class="dock" id="dock"><button class="go" data-a="go">Ξεκίνα<small id="picked">${picked()}</small></button></div>`;
+eye?.disconnect();eye=new IntersectionObserver(([x])=>document.getElementById("dock")?.classList.toggle("up",!x.isIntersecting&&x.boundingClientRect.top<0));eye.observe(app.querySelector(".start"))}
+// αλλαγή επιλογής χωρίς να ξαναστηθεί η σελίδα, ώστε να φαίνεται η κίνηση
+function choose(k,v){P[k]=v;save();app.querySelectorAll(`[data-${k}]`).forEach(b=>{const y=b.dataset[k]==v;b.classList.toggle("on",y);b.setAttribute("aria-pressed",y);if(k!="cat")b.parentNode.style.setProperty("--i",ix(k))});
+const el=i=>document.getElementById(i);el("best").innerHTML=best();el("picked").innerHTML=picked();if(k=="mode"){el("mnote").textContent=MODES[v][1];el("names").innerHTML=names()}
+if(k=="lev"){const n=[5,10,15][ix(k)];[...el("rev").children].forEach((x,i)=>x.className=i<n?"l"+(i/5|0):"")}}
 function invite(){if(CH.bad){app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}<h1>Η πρόκληση δεν ανοίγει</h1><p class="sub">Το link είναι κομμένο ή από παλιότερη έκδοση. Ζήτα να σου το ξαναστείλουν.</p><div class="acts"><button class="go" data-a="nochal">Στο παιχνίδι</button></div></section>`;return}
 app.innerHTML=`<section class="fin">${photo("rear","Το αυτοκίνητο από πίσω")}<p>Πρόκληση από</p><h1>${esc(CH.n)}</h1><div class="big">${nf(CH.p)}</div><p>πόντοι, με ${CH.k} σωστές στις ${CH.q.length}</p><p class="sub">Θα παίξεις ακριβώς τις ίδιες ερωτήσεις. ${CATS[CH.c]}, ${LEV[CH.l].toLowerCase()}.</p><div class="acts"><button class="go" data-a="accept">Δέχομαι</button><button class="line" data-a="nochal">Όχι τώρα</button></div></section>`}
 function draw(){cancelAnimationFrame(raf);if(!G)return CH?invite():home();const w=who(),q=Q[G.ids[G.i]],duo=G.mode=="duo";
@@ -197,7 +224,7 @@ if(D.a=="inst"){const a=ask;ask=null;if(a){a.prompt();await a.userChoice}home();
 if(D.a=="snd"){P.snd=!P.snd;save();SND.set(P.snd);if(P.snd)SND.unlock();b.setAttribute("aria-pressed",P.snd);return}
 if(D.a!="quit"&&D.a!="copy"&&!D.mode&&!D.lev&&!D.cat)SND.unlock();
 if(D.o)return answer(G.opts[D.o]);
-for(const k of["mode","lev","cat"])if(D[k]){P[k]=D[k];save();home();app.querySelector(`[data-${k}="${D[k]}"]`).focus({preventScroll:true});return}
+for(const k of["mode","lev","cat"])if(D[k])return choose(k,D[k]);
 if(D.a=="chal"){const n=P.me.trim();if(!n){const i=document.getElementById("me");i.placeholder="Γράψε πρώτα το όνομά σου";i.focus();return}
 await send(b,`${n} σε προκαλεί στο Gearhead: ${nf(G.pts[0])} πόντοι, ${G.right[0]} σωστές στις ${G.ids.length}. Περνάς;`,chLink(n));return}
 if(D.a=="reply"){await send(b,`Gearhead, η πρόκληση: εγώ ${nf(G.pts[0])}, ${G.ch.n} ${nf(G.ch.p)}. Ρεβάνς;`,SITE?location.origin+location.pathname:HOME);return}

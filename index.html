@@ -29,7 +29,7 @@ svg,img{display:block;width:100%}
 .snd{flex:none;width:48px;min-width:48px;padding:12px!important;color:#cfcfd4}.snd svg{width:24px}.snd .x,.snd[aria-pressed=false] .w{display:none}.snd[aria-pressed=false] .x{display:block}.snd[aria-pressed=false]{color:#8b8b92}
 </style></head><body><main id="app"></main>
 <style>
-.hero{position:relative}.hero .snd{position:absolute;right:-12px;top:-2px;z-index:1}.play .top .snd{margin:0 -12px 0 -2px}.play .top span{margin-left:auto}.hero h1{font-size:34px;letter-spacing:-.035em;text-align:center;padding-top:4px}
+.hero{position:relative}.hero .snd{position:absolute;right:-12px;top:-2px;z-index:1}.play .top .snd{margin:0 -12px 0 -2px}.play .top span{margin-left:auto}.hero h1{touch-action:manipulation;user-select:none;-webkit-user-select:none;font-size:34px;letter-spacing:-.035em;text-align:center;padding-top:4px}
 .photo{display:block;width:calc(100% + 36px);max-width:none;margin:0 -18px;height:auto}
 .hero .photo{margin-top:2px;margin-bottom:6px}
 .hero p{position:relative;text-align:center;margin:0 0 20px;color:#cfcfd4}
@@ -258,7 +258,7 @@ app.innerHTML=`<div class="home"><section class="hero">${snd()}<h1>Gearhead</h1>
 <p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button ${on("cat",k)}><img src="img/c-${k}.webp" width="480" height="352" alt=""><b>${v}</b>${cnt(k)}</button>`).join("")}</div>${inst()}<details class="src" ontoggle="if(this.open)this.scrollIntoView({block:'end',behavior:'smooth'})"><summary>Πηγές και άδειες</summary><dl><dt>Τεχνικά στοιχεία</dt><dd><a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a>, από autoevolution.com (ODbL)</dd><dt>Formula 1</dt><dd><a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0)</dd><dt>Μοντέλο αυτοκινήτου</dt><dd><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές</dd></dl></details></div><div class="dock" id="dock"><button class="go" data-a="go">Ξεκίνα<small id="picked">${picked()}</small></button></div>`;
 eye?.disconnect();eye=new IntersectionObserver(([x])=>document.getElementById("dock")?.classList.toggle("up",!x.isIntersecting&&x.boundingClientRect.top<0));eye.observe(app.querySelector(".start"))}
 // Αγώνας της ημέρας: οι ίδιες 10 ερωτήσεις για όλους. Απαντήσεις, χρόνος και πόντοι μένουν στον server
-const API="https://goqmjxzoewxltzyyufvr.supabase.co",KEY="sb_publishable_7InxjX4RziOwfU0F6acjSg_G2TrZGbE",DAYON=SITE&&(()=>{try{if(/[?&]agonas\b/.test(location.search))localStorage.gh_day=1;return!!localStorage.gh_day}catch{return false}})();
+const API="https://goqmjxzoewxltzyyufvr.supabase.co",KEY="sb_publishable_7InxjX4RziOwfU0F6acjSg_G2TrZGbE";let taps=[],DAYON=SITE&&(()=>{try{if(/[?&]agonas\b/.test(location.search))localStorage.gh_day=1;return!!localStorage.gh_day}catch{return false}})();
 let S=null,DAY=0,ST8=null,BRD=null,WK=0,MSG="",fresh=null;try{S=JSON.parse(localStorage.getItem("gh_s"))}catch{}
 const keep=s=>{S=s&&{a:s.access_token,r:s.refresh_token,x:Date.now()+(s.expires_in-60)*1e3};try{S?localStorage.setItem("gh_s",JSON.stringify(S)):localStorage.removeItem("gh_s")}catch{}},
 ERR={net:"Δεν υπάρχει σύνδεση. Δοκίμασε ξανά.",nick_bad:"Από 3 ως 16 χαρακτήρες: γράμματα, αριθμοί, κενό, τελεία ή παύλα.",nick_taken:"Το έχει ήδη άλλος. Δοκίμασε κάτι άλλο.",closed:"Ο αγώνας δεν έχει ανοίξει ακόμα.",no_hints:"Δεν έχεις hints για τον αγώνα.",busy:"Πολλές προσπάθειες μαζί. Δοκίμασε σε λίγη ώρα."},why=e=>ERR[e.message]||"Κάτι πήγε στραβά. Δοκίμασε ξανά.";
@@ -331,6 +331,8 @@ if(!done){lt=performance.now();t0=lt-(G.el||0)*1000;raf=requestAnimationFrame(ti
 app.addEventListener("input",e=>{if(e.target.id in{n1:1,n2:1,me:1}){P[e.target.id]=e.target.value;save()}});
 app.addEventListener("submit",e=>e.preventDefault());
 app.addEventListener("click",async e=>{if(skip){if(app.querySelector(".run")){skip();return}skip=null}
+// δοκιμή: πέντε γρήγορα πατήματα στον τίτλο της αρχικής εμφανίζουν τον Αγώνα της ημέρας, και μέσα στην εγκατεστημένη εφαρμογή
+if(SITE&&!DAYON&&e.target.closest(".hero h1")){const t=Date.now();taps=taps.filter(x=>t-x<3e3).concat(t);if(taps.length>=5){try{localStorage.gh_day=1}catch{}DAYON=true;home()}return}
 const b=e.target.closest("button");if(!b)return;const D=b.dataset;
 if(D.a=="inst"){const a=ask;ask=null;if(a){a.prompt();await a.userChoice}home();return}
 if(D.a=="snd"){P.snd=!P.snd;save();SND.set(P.snd);if(P.snd)SND.unlock();b.setAttribute("aria-pressed",P.snd);return}

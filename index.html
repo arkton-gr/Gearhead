@@ -34,14 +34,14 @@ svg,img{display:block;width:100%}
 .hero .photo{margin-top:2px;margin-bottom:6px}
 .hero p{position:relative;text-align:center;margin:0 0 20px;color:#cfcfd4}
 .lab{font-weight:600;font-size:18px;margin:32px 0 10px}
-.start{position:relative;display:block;width:136px;height:136px;margin:2px auto 20px;padding:0;border-radius:50%;font-size:20px;font-weight:600;letter-spacing:-.01em;color:#fff;
+.start{position:relative;display:block;width:136px;height:136px;margin:2px auto 32px;padding:0;border-radius:50%;font-size:20px;font-weight:600;letter-spacing:-.01em;color:#fff;
 background:radial-gradient(circle at 50% 24%,#ff4a50,#dc161e 46%,#8f070c) content-box,conic-gradient(from 20deg,#6d6d74,#f1f1f3 12%,#5b5b61 24%,#2c2c30 38%,#a9a9b0 52%,#f4f4f6 62%,#55555b 74%,#2a2a2e 88%,#6d6d74) border-box;
 border:5px solid transparent;padding:7px;box-shadow:0 0 0 7px #0d0d0f,0 0 0 8px #2d2d31,0 0 54px 4px #d9121a73}
 .start::before{content:"";position:absolute;inset:0;border-radius:50%;border:7px solid #0b0b0c;box-shadow:inset 0 2px 3px #ffb0b08c,inset 0 -9px 16px #4d000599}
 .start span{position:relative}
 .start:hover{box-shadow:0 0 0 7px #0d0d0f,0 0 0 8px #2d2d31,0 0 70px 10px #ff2a32a0}
 .start:active{transform:scale(.95)}.start:active::before{box-shadow:inset 0 5px 12px #3d0004}
-.rec:empty{display:none}.hero .rec{text-align:center;margin:-4px 0 18px;color:var(--mut);font-size:15px}.rec b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.rec:empty{display:none}.hero .rec{text-align:center;margin:-14px 0 20px;color:var(--mut);font-size:15px}.rec b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
 .seg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;border-radius:22px;background:#151518;box-shadow:inset 0 1px 3px #000,0 1px 0 #ffffff12}
 .seg::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:17px;background:linear-gradient(#3b3b41,#29292e);box-shadow:inset 0 1px 0 #ffffff2e,0 5px 14px -3px #000;transform:translateX(calc(var(--i)*100%));transition:transform .32s cubic-bezier(.3,1.25,.45,1)}
 .seg button{position:relative;padding:9px 2px;color:var(--mut);border-radius:17px;font-size:15px;transition:color .2s}
@@ -252,7 +252,7 @@ names=()=>P.mode=="duo"?`<div class="names"><input id="n1" maxlength="14" aria-l
 let eye;
 function home(){const cnt=c=>{const l=Object.values(Q).filter(q=>c=="all"||q.c==c);const n=l.filter(q=>P.ok[q.id]).length;return`<small>${nf(n)} από ${nf(l.length)}</small><u><i style="width:${(100*n/l.length).toFixed(1)}%"></i></u>`},on=(k,v)=>`data-${k}="${v}" aria-pressed="${P[k]==v}" class="${P[k]==v?"on":""}"`;
 app.innerHTML=`<div class="home"><section class="hero">${snd()}<h1>Gearhead</h1>${photo("logo","Κόκκινο σπορ αυτοκίνητο από μπροστά, με ένα λευκό ερωτηματικό στη θέση του σήματος")}
-<button class="start" data-a="go"><span>Ξεκίνα</span></button><p class="rec" id="best">${best()}</p><p>Απάντησε πριν ανάψουν όλα τα φώτα. Κάθε σωστή ανεβάζει ταχύτητα και πολλαπλασιάζει τους πόντους.</p></section>${dayCard()}${stats()}
+<button class="start" data-a="go"><span>Ξεκίνα</span></button><p class="rec" id="best">${best()}</p></section>${dayCard()}${stats()}
 <p class="lab">Παιχνίδι</p><div class="seg" style="--i:${ix("mode")}">${Object.entries(MODES).map(([k,v])=>`<button ${on("mode",k)}><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>${v[0]}</button>`).join("")}</div><p class="note" id="mnote">${MODES[P.mode][1]}</p><div id="names">${names()}</div>
 <p class="lab">Δυσκολία</p><div class="rev" id="rev" aria-hidden="true">${revs()}</div><div class="seg" style="--i:${ix("lev")}">${Object.entries(LEV).map(([k,v])=>`<button ${on("lev",k)}>${v}</button>`).join("")}</div>
 <p class="lab">Κατηγορία</p><div class="cats">${Object.entries(CATS).map(([k,v])=>`<button ${on("cat",k)}><img src="img/c-${k}.webp" width="480" height="352" alt=""><b>${v}</b>${cnt(k)}</button>`).join("")}</div>${inst()}<details class="src" ontoggle="if(this.open)this.scrollIntoView({block:'end',behavior:'smooth'})"><summary>Πηγές, άδειες και απόρρητο</summary><dl><dt>Τεχνικά στοιχεία</dt><dd><a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a>, από autoevolution.com (ODbL)</dd><dt>Formula 1</dt><dd><a href="https://github.com/f1db/f1db">F1DB</a> (CC BY 4.0)</dd><dt>Μοντέλο αυτοκινήτου</dt><dd><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Eric Chadwick / Darmstadt Graphics Group (CC BY 4.0), με αλλαγές</dd><dt>Τα δεδομένα σου</dt><dd><a href="privacy.html">Πολιτική απορρήτου</a> και <a href="terms.html">όροι χρήσης</a></dd></dl></details></div><div class="dock" id="dock"><button class="go" data-a="go">Ξεκίνα<small id="picked">${picked()}</small></button></div>`;

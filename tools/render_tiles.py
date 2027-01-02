@@ -66,8 +66,32 @@ for i,o in enumerate([o for o in sc.objects if o.type=='LIGHT']):
 if view=='wheel': area((-4,-3.5,.9),(-1.1,-1.48,.38),.8,.8,45)
 if view=='wheelin':
     area((0,-.2,1.08),(0,-1.05,.6),.9,.25,5);area((-.6,-.7,1.0),(0,-1,.65),.2,.5,3,(1,.05,.05));area((.6,-.7,1.0),(0,-1,.65),.2,.5,3,(1,.05,.05))
+if view=='film':   # κλακέτα μπροστά από το αυτοκίνητο
+    def m2(n,c,r=.35,me=0):
+        m=bpy.data.materials.new(n);m.use_nodes=True;b=m.node_tree.nodes['Principled BSDF'];b.inputs['Base Color'].default_value=(*c,1);b.inputs['Roughness'].default_value=r;b.inputs['Metallic'].default_value=me;return m
+    K,Wh,Me=m2('ck',(.012,.012,.014),.3),m2('cw',(.8,.8,.78),.4),m2('cm',(.5,.5,.52),.25,1)
+    root=bpy.data.objects.new('clap',None);sc.collection.objects.link(root)
+    def poly(pts,y0,y1,m,par=root,bev=0):
+        n=len(pts);v=[(x,y0,z) for x,z in pts]+[(x,y1,z) for x,z in pts]
+        me=bpy.data.meshes.new('p');me.from_pydata(v,[],[tuple(range(n)),tuple(range(2*n-1,n-1,-1))]+[(i,i+n,(i+1)%n+n,(i+1)%n) for i in range(n)]);me.materials.append(m)
+        o=bpy.data.objects.new('p',me);sc.collection.objects.link(o);o.parent=par
+        if bev: d=o.modifiers.new('b','BEVEL');d.width=bev;d.segments=3
+        return o
+    box=lambda x0,z0,x1,z1:[(x0,z0),(x1,z0),(x1,z1),(x0,z1)]
+    poly(box(0,0,.62,.42),0,.02,K,bev=.006)
+    for z in(.30,.20,.10): poly(box(.03,z-.0025,.59,z+.0025),-.001,.004,Wh)
+    for x,z0,z1 in((.22,.20,.30),(.41,.20,.30),(.31,.02,.10)): poly(box(x-.0025,z0,x+.0025,z1),-.001,.004,Wh)
+    def bar(par):
+        poly(box(0,0,.62,.075),0,.022,K,par,.004)
+        for i in range(5):
+            x=.035+i*.125;poly([(x,.004),(x+.06,.004),(x+.095,.071),(x+.035,.071)],-.0015,.003,Wh,par)
+    b0=bpy.data.objects.new('b0',None);sc.collection.objects.link(b0);b0.parent=root;b0.location=(0,0,.43);bar(b0)
+    b1=bpy.data.objects.new('b1',None);sc.collection.objects.link(b1);b1.parent=root;b1.location=(0,0,.512);b1.rotation_euler=(0,math.radians(-19),0);bar(b1)
+    poly([(0,.40),(.075,.43),(.075,.55),(.0,.56)],-.004,-.001,Me)
+    root.location=(-2.02,-4.15,0);root.rotation_euler=(math.radians(-6),0,math.radians(-8))
+    area((-3.2,-5.6,1.4),(-1.7,-4.15,.35),.7,.7,30);area((-.5,-3.6,1.1),(-1.6,-4.1,.45),.25,.8,14,(1,.12,.08))
 cam=bpy.data.cameras.new('c');co=bpy.data.objects.new('c',cam);sc.collection.objects.link(co);sc.camera=co
-V={'wheel':((-3.3,-3.1,.5),(-1.0,-1.42,.30),98),'light':((-1.9,-4.6,.95),(-.50,-2.15,.54),112),'wheelin':((.02,.15,.93),(0,-1.1,.66),34),'tail':((1.9,4.4,1.25),(.35,1.5,.86),85),'side':((-9.5,-.25,.7),(0,-.25,.42),68)}[view]
+V={'film':((-1.75,-7.6,.72),(-.72,-2.0,.16),50),'wheel':((-3.3,-3.1,.5),(-1.0,-1.42,.30),98),'light':((-1.9,-4.6,.95),(-.50,-2.15,.54),112),'wheelin':((.02,.15,.93),(0,-1.1,.66),34),'tail':((1.9,4.4,1.25),(.35,1.5,.86),85),'side':((-9.5,-.25,.7),(0,-.25,.42),68)}[view]
 co.location=V[0];co.rotation_euler=(mathutils.Vector(V[1])-mathutils.Vector(V[0])).to_track_quat('-Z','Y').to_euler();cam.lens=V[2]
 r=sc.render;r.engine='CYCLES';sc.cycles.samples=S;sc.cycles.use_denoising=True;sc.cycles.device='CPU';sc.cycles.max_bounces=8
 r.resolution_x=W;r.resolution_y=H;r.resolution_percentage=100;r.image_settings.file_format='PNG';r.filepath=out

@@ -10,6 +10,8 @@ T={'eng':part('R',400,(70,-20)),'pic':part('V12',560,(-10,-45)),'tech':fit(Image
 T['hist']=ImageEnhance.Brightness(ImageOps.colorize(ImageOps.autocontrast(fit(Image.open(R+'toy.png')).convert('L'),cutoff=(0,.4)),(9,9,10),(238,234,226),(112,109,105))).enhance(1.15)
 im=Image.open(R+'race.png').convert('RGB');T['race']=fit(im.crop((40,318,568,705)))
 im=Image.open(G+'rear.webp').convert('RGB');T['all']=fit(im.crop((380,20,1280,660)))
+# ο φαρδύς «film» μένει εκτός T: render_tiles.py 980 480 110 T_film.png film
+Image.open(R+'film.png').convert('RGB').save(G+'c-film.webp',quality=84,method=6)
 for k,v in T.items():v.save(f'{G}c-{k}.webp',quality=82,method=6)
 W=Image.new('RGB',(1000,1480))
 for i,k in enumerate(T):W.paste(T[k],(i%2*490,i//2*362))

@@ -14,6 +14,7 @@
 - `img/`: φωτορεαλιστικές εικόνες αυτοκινήτου και κινητήρων
 - `logo.png`: το λογότυπο
 - `tools/render_logo.py`, `tools/make_logo.py`: το λογότυπο
+- `tools/render_garage.py`, `tools/make_garage.py`: τα χρώματα, οι ζάντες και τα φώτα του γκαράζ
 - `tools/render_car.py`, `tools/render_engine.py`: η παραγωγή των εικόνων με Blender (`pip install bpy`)
 - `tools/`: τα προγράμματα που έφτιαξαν και έλεγξαν τις νέες ερωτήσεις
 - `tools/checked.json`: ποιες ερωτήσεις έχουν ελεγχθεί με εξωτερική πηγή (`checked: true`)
